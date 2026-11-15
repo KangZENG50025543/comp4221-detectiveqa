@@ -90,3 +90,34 @@
 !/scripts/build_assisted_review.py
 !/reports/AI初评与人工复核_20261111.txt
 !/reports/assisted_review_summary_20261111.json
+
+# Verified human review aggregates and frozen development API code.
+!/scripts/import_assisted_review.py
+!/tests/test_import_assisted_review.py
+!/scripts/prepare_answer_api.py
+!/src/answer_api.py
+!/scripts/run_answer_api.py
+!/tests/test_answer_api.py
+!/scripts/score_answer_api.py
+!/tests/test_score_answer_api.py
+!/requirements-test.txt
+!/reports/human_verification_summary_20261116.json
+!/reports/human_notes_audit_20261116.json
+!/reports/人工复核结果_20261116.txt
+
+!/reports/api_development_protocol_20261116.json
+!/reports/api_development_execution_lock_20261116.json
+!/reports/api_development_manifest_20261116.json
+!/reports/validation_20261116.json
+
+!/reports/heldout_group_screen_20261116.json
+
+# Completed API development: metadata only, never prompts, secrets or raw answers.
+!/reports/api_development_summary_20261116.json
+!/reports/api_development_responses_lock_20261116.json
+!/reports/api_development_paired_20261116.json
+!/reports/api_review_queue_20261116.json
+!/reports/DeepSeek开发实验与下一步_20261116.txt
+!/reports/current_plan_20261116.json
+
+!/reports/api_citation_boundary_audit_20261116.json

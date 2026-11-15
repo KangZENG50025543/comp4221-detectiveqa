@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-16",
+  "reviewer_type": "AI",
+  "scope": "Only the two exact citation-match failures; not a semantic-support rating.",
+  "items": [
+    {
+      "qid": "quality:51274_8Q2YNHG5_2",
+      "condition": "A",
+      "request_id": "dev_b219c7f58be96d99bb4a",
+      "cited_pid": 491,
+      "neighbor_pid": 490,
+      "finding": "The quoted opening adds I from the preceding paragraph; the cited paragraph begins with would when. Cross-paragraph joining fails the single-pid substring rule.",
+      "output_sha256": "77fb2df6a49bfcbddba24d683b41d6fd19a95273f629c402fe60ffa499d3aa02"
+    },
+    {
+      "qid": "quality:51274_8Q2YNHG5_2",
+      "condition": "B",
+      "request_id": "dev_9eba41ae19c43771eaa4",
+      "cited_pid": 551,
+      "neighbor_pid": 550,
+      "finding": "The quote starts with time traveling, while time belongs to the end of the preceding paragraph. Cross-paragraph joining fails the single-pid substring rule.",
+      "output_sha256": "a72dac2f6d058f669472f772b0ad549f234f7e7bf870fc7853b96ae1cc8ddd2f"
+    }
+  ],
+  "gold_accessed": false,
+  "original_metrics_modified": false,
+  "human_ratings": null,
+  "items_sha256": "cf38b472b8f5db0bb94ac4a369933ff88454e3e62620898f08cba39521861e62"
+}

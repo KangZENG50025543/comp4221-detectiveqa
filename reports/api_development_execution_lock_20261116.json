@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "f02c5570f00477d5075e9bd4283add301fc3e139baaf5272c9844a7aee7a30f4",
+  "code_hashes": {
+    "src/answer_api.py": "e0511045bf04a4b4888704ce9041d12ba34df5c2e3817744209a7f29f3ec9acd",
+    "scripts/run_answer_api.py": "ba94034844f13fad579601efba1cf3671147ffdbd96d7b6287ed49343c610442",
+    "src/answer_diagnostic.py": "abdf9f2bab18c347a8dd6b9f3226d763595b595b8219f23bde9947633901b780"
+  },
+  "python_version": "3.12.7",
+  "requests_version": "2.32.5"
+}

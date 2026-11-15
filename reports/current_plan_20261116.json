@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-16",
+  "current_stage": "fixed_api_development_completed_new_response_review_pending",
+  "completed": {
+    "human_verified_old_responses": 36,
+    "accepted_ai_ratings": 34,
+    "corrected_ai_ratings": 2,
+    "notes": 15,
+    "fixed_api_development_questions": 56,
+    "fixed_api_development_requests": 224,
+    "tests_passed": 80
+  },
+  "next_steps": [
+    {
+      "stage": "new_response_semantic_review",
+      "status": "queued",
+      "questions": 20,
+      "file": "reports/api_review_queue_20261116.json",
+      "previous_human_ratings_reused": false
+    },
+    {
+      "stage": "freeze_formal_policy",
+      "status": "pending",
+      "work": "Preserve submitted forced-choice main experiment; predeclare supplementary abstention and quality-flag sensitivity analyses."
+    },
+    {
+      "stage": "freeze_exposure_safe_groups",
+      "status": "pending",
+      "old_test_questions": 100,
+      "questions_in_previously_exposed_book_groups": 56,
+      "remaining_candidates": 44,
+      "candidates_verified_clean": false,
+      "work": "Check translations, variants, duplicates using metadata; preserve old split and record exclusions; enforce exposure checks in formal runner."
+    },
+    {
+      "stage": "heldout_evaluation",
+      "status": "not_started"
+    }
+  ],
+  "financial_state": {
+    "answer_api_attempts": 224,
+    "peak_rate_upper_estimate_cny": 1.18244376,
+    "actual_bill_cny": null,
+    "batch_budget_cny": 10,
+    "project_budget_cny": 300,
+    "project_attempt_cap": 800
+  },
+  "independent_human_blind_review": false,
+  "new_deepseek_human_ratings": null,
+  "submitted_proposal_modified": false,
+  "formal_protocol_frozen": false,
+  "new_heldout_inference": false
+}

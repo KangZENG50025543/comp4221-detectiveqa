@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-16",
+  "status": "metadata_only_preliminary_screen_not_clean_holdout",
+  "test_total": 100,
+  "previously_attempted_test_questions": 10,
+  "exposed_book_ids": [
+    121,
+    79,
+    137,
+    140,
+    151,
+    145,
+    136,
+    134,
+    198,
+    126
+  ],
+  "questions_in_exposed_books": 56,
+  "candidate_questions": 44,
+  "candidate_book_ids": [
+    117,
+    128,
+    144,
+    150,
+    203,
+    219,
+    241,
+    252
+  ],
+  "translation_variant_duplicate_checks": "pending",
+  "split_modified": false,
+  "test_question_text_read": false,
+  "test_gold_read": false,
+  "source_hashes": {
+    "configs\\split.json": "4433ac431e3b08298196e60f627d079800f195fd8bc2aeb39fdd95c092615ea4",
+    "dataset_scout_20261013\\exposure_registry.json": "5bb64e96ea930efc27d42b03e9aa6fef520f20b89d6bb6b674085dc02d64b8b4"
+  }
+}

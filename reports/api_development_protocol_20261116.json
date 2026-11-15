@@ -1,0 +1,106 @@
+{
+  "prepared_utc": "2026-11-15T17:19:10.910351+00:00",
+  "status": "development_api_pilot_frozen",
+  "provider": "deepseek",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "source_split": "dev",
+  "max_attempts": 800,
+  "project_budget_cny": 300,
+  "pilot_budget_cny": 10,
+  "reserve_cny_per_attempt": 5,
+  "max_tokens": 512,
+  "pricing": {
+    "currency": "CNY",
+    "input_cache_hit_per_million": 0.04,
+    "input_cache_miss_per_million": 2,
+    "output_per_million": 8,
+    "verified_date": "2026-11-16",
+    "source_url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+    "advertised_version": "DeepSeek-V4.1-Flash-1017",
+    "cost_policy": "Use peak rates as an upper estimate from returned usage; actual account bill not inferred. Off-peak rates are lower."
+  },
+  "questions": 56,
+  "requests": 224,
+  "smoke_request_ids": [
+    "dev_007310df1e1087c1bea9",
+    "dev_79dacca2f28f49a97ae8",
+    "dev_418f0b439797af4928f2",
+    "dev_2cd6cbacc56abf1d9323",
+    "dev_ed201980fb0bd6a6193a",
+    "dev_ab753ac30abc3d76eb95",
+    "dev_7be3f30dbc2165f6edfa",
+    "dev_656bcf38238694eab09a",
+    "dev_49eb3934f18e155a38ce",
+    "dev_ab661f2c4df44713129b",
+    "dev_f75883811cf4a3b82e5f",
+    "dev_75aabbfb928f956e8b5a"
+  ],
+  "phases": {
+    "smoke": {
+      "questions": 3,
+      "requests": 12
+    },
+    "development": {
+      "questions": 53,
+      "requests": 212
+    }
+  },
+  "conditions": {
+    "A": "Original dense top5",
+    "B": "Original min(10,N) rerank top5",
+    "C": "Original min(50,N) rerank top5",
+    "N": "No context; same question/options/prompt"
+  },
+  "source_hashes": {
+    "runs\\dev_retrieval_20261111_01\\retrieval_records.jsonl": "2bf742525d0b8a2dad0ecd3e641dc99e9e5b32553835b5b31a9a884e4501323d",
+    "runs\\cross_dataset_dev_20261111_01\\retrieval\\retrieval_records.jsonl": "fe45a3885ec4baac37bf877152344c49cc03f691b0fda8634ddf67bf0a3ae41b",
+    "data\\processed\\dev_inputs.jsonl": "43cb438783ab46f54330cc4f8260c96b88c8bceda96ad7f4992f8b51d6a81d15",
+    "runs\\cross_dataset_dev_20261111_01\\prepared\\inputs.jsonl": "2355d136011b6a25d8b8325dafc5037c3b4153d946d5998798e8cb5e40716912",
+    "configs\\split.json": "4433ac431e3b08298196e60f627d079800f195fd8bc2aeb39fdd95c092615ea4",
+    "runs\\cross_dataset_dev_20261111_01\\human_review\\manifest.json": "d60c0998c656876a810c3f0ecb7e8c80988baf8f658400c052115458214f5831",
+    "runs\\answer_diagnostic_dev_20261111_01\\protocol.json": "013d2bdcb585935d1456fa5247779ff0211c52e52b3f3f4ccd8b13db69b1bc0f",
+    "runs\\answer_diagnostic_dev_20261111_01\\input.lock.json": "48824b54689e5799ae83d0530f0d3ac2ef359f1c5950a80bf1d71f78277a9101",
+    "scripts\\prepare_answer_api.py": "1021e3eb62783a3882a7cebeb41063f826bc5851b0b25493d878c9d33eff3c1d",
+    "scripts\\prepare_answer_diagnostic.py": "4bc36d4754bbc1907fe3d29babd87769e5d1818942b3db5819cb0fb78ce0b4e2",
+    "src\\retrieval.py": "f60921ed484d4679353483ebc327965c83e6e61c9af043aefba62c6db3703419",
+    "data\\processed\\books\\118.json": "ace866aa10f90a9a8a3754cc492e04d37c2a20e957bce0b89ce881253417734e",
+    "data\\processed\\books\\209.json": "deb9cf27849c4911414aa925e4cc804ec4f16a215119b786c41dbd54378d34ea",
+    "data\\processed\\books\\124.json": "6554d438ad0589ffb38217e2802da400aa39ca27d7f8734ad0c9e04a9484b7b3",
+    "data\\processed\\books\\142.json": "ef5d3864d302ba07233149aa0c51cab4c247da9b45e7b21a332054a8fca74ec0",
+    "data\\processed\\books\\27.json": "54af600d8ac07914572d20570fc206b39d7d2ae5a62ebad4b1f505bbc9746d09"
+  },
+  "gold_hashes": {
+    "data\\restricted\\dev_gold.jsonl": "5fb9152c6f7db38c9d74e0e4c3487d6beae0e45501e24711a82352006c5ae1e7",
+    "runs\\cross_dataset_dev_20261111_01\\prepared\\gold.jsonl": "de236387f0db8bf00f5d9c6ee3fc40f3091d013a000c0c6a0cbbbd63a9aa5edb"
+  },
+  "prepared_hashes": {
+    "requests.jsonl": "ee8166a72ad6df797bac3abaa85cd4cbdabf012d9cb01f9ee14bcf5af27c920a",
+    "items.jsonl": "cf38b472b8f5db0bb94ac4a369933ff88454e3e62620898f08cba39521861e62",
+    "request_manifest.json": "7555d112e6ed09b6da646b0829eb9c3c22160c59818541a1edf85448b0b393fb"
+  },
+  "decoding": {
+    "temperature": 0,
+    "thinking": "disabled",
+    "max_tokens": 512,
+    "response_format": "json_object",
+    "stream": false
+  },
+  "reported_backend_revision": null,
+  "reported_system_fingerprint": null,
+  "seed": null,
+  "answer_policy": "Abstention permitted, counted incorrect in full-denominator scoring; report coverage separately. This development pilot extends the earlier agent diagnostic and differs from the submitted forced-choice wording; final evaluation policy remains unfrozen.",
+  "budget_reservation_explanation": "5 CNY is a conservative budget reservation, not estimated or actual spending. With the documented 1M context and 512 output limit, peak token prices yield a smaller token-only maximum; reservation covers uncertainty and is retained if usage is missing.",
+  "failures": "One attempt per request; no automatic semantic repair or retries. Preserve failures and original request count.",
+  "gold_policy": "Byte hashes only before execution. Scoring must occur after response locks; reference labels never enter prompts.",
+  "known_quality_flags": "Retain every existing development case. Human question flags and AI audits are diagnostic annotations, not post-result removal criteria.",
+  "formal_protocol_modified": false,
+  "heldout_evaluation_enabled": false,
+  "paid_requests_sent_by_preparation": 0,
+  "limitations": [
+    "Provider model alias is not an immutable checkpoint. Save actual returned model/fingerprint; report changes.",
+    "Temperature 0 does not prove deterministic backend behavior.",
+    "Earlier development exposure persists; this is not independent heldout validation.",
+    "BGE source token counts and UTF-8 byte counts are not billed model tokens."
+  ]
+}

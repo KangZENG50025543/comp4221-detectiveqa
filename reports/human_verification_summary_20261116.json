@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "review_mode": "ai_assisted_human_verification",
+  "question_count": 12,
+  "item_count": 36,
+  "validated_counts": {
+    "confirmed": 36,
+    "uncertain": 0,
+    "pending": 0
+  },
+  "accepted": 34,
+  "corrected": 2,
+  "items_with_final_notes": 15,
+  "changed_rating_fields": 2,
+  "changes": [
+    {
+      "item_id": "case03_X",
+      "fields": {
+        "possible_question_issue": {
+          "ai": "no",
+          "human": "yes"
+        }
+      }
+    },
+    {
+      "item_id": "case03_Y",
+      "fields": {
+        "possible_question_issue": {
+          "ai": "no",
+          "human": "yes"
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "dataset": "detectiveqa",
+      "condition": "A",
+      "n": 4,
+      "answered": 3,
+      "abstained": 1,
+      "accuracy_or_em_among_answered": 1.0,
+      "correct_or_em_sum": 3.0,
+      "accuracy_or_em_all": 0.75,
+      "human_answer_support": {
+        "full": 2,
+        "partial": 1,
+        "not_applicable": 1
+      },
+      "question_issue_flags": {
+        "no": 2,
+        "yes": 2
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "full",
+          "exact_match": 1.0,
+          "count": 2
+        },
+        {
+          "answer_support": "not_applicable",
+          "exact_match": 0.0,
+          "count": 1
+        },
+        {
+          "answer_support": "partial",
+          "exact_match": 1.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "dataset": "detectiveqa",
+      "condition": "C",
+      "n": 4,
+      "answered": 4,
+      "abstained": 0,
+      "accuracy_or_em_among_answered": 0.75,
+      "correct_or_em_sum": 3.0,
+      "accuracy_or_em_all": 0.75,
+      "human_answer_support": {
+        "none": 2,
+        "full": 1,
+        "partial": 1
+      },
+      "question_issue_flags": {
+        "no": 2,
+        "yes": 2
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "full",
+          "exact_match": 1.0,
+          "count": 1
+        },
+        {
+          "answer_support": "none",
+          "exact_match": 0.0,
+          "count": 1
+        },
+        {
+          "answer_support": "none",
+          "exact_match": 1.0,
+          "count": 1
+        },
+        {
+          "answer_support": "partial",
+          "exact_match": 1.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "dataset": "detectiveqa",
+      "condition": "N",
+      "n": 4,
+      "answered": 0,
+      "abstained": 4,
+      "accuracy_or_em_among_answered": null,
+      "correct_or_em_sum": 0.0,
+      "accuracy_or_em_all": 0.0,
+      "human_answer_support": {
+        "not_applicable": 4
+      },
+      "question_issue_flags": {
+        "unclear": 4
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "not_applicable",
+          "exact_match": 0.0,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "dataset": "musique",
+      "condition": "A",
+      "n": 4,
+      "answered": 4,
+      "abstained": 0,
+      "accuracy_or_em_among_answered": 0.5,
+      "correct_or_em_sum": 2.0,
+      "accuracy_or_em_all": 0.5,
+      "human_answer_support": {
+        "full": 1,
+        "partial": 3
+      },
+      "question_issue_flags": {
+        "yes": 3,
+        "no": 1
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "full",
+          "exact_match": 1.0,
+          "count": 1
+        },
+        {
+          "answer_support": "partial",
+          "exact_match": 0.0,
+          "count": 2
+        },
+        {
+          "answer_support": "partial",
+          "exact_match": 1.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "dataset": "musique",
+      "condition": "C",
+      "n": 4,
+      "answered": 4,
+      "abstained": 0,
+      "accuracy_or_em_among_answered": 0.5,
+      "correct_or_em_sum": 2.0,
+      "accuracy_or_em_all": 0.5,
+      "human_answer_support": {
+        "full": 1,
+        "partial": 3
+      },
+      "question_issue_flags": {
+        "yes": 3,
+        "no": 1
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "full",
+          "exact_match": 1.0,
+          "count": 1
+        },
+        {
+          "answer_support": "partial",
+          "exact_match": 0.0,
+          "count": 2
+        },
+        {
+          "answer_support": "partial",
+          "exact_match": 1.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "dataset": "musique",
+      "condition": "N",
+      "n": 4,
+      "answered": 2,
+      "abstained": 2,
+      "accuracy_or_em_among_answered": 0.5,
+      "correct_or_em_sum": 1.0,
+      "accuracy_or_em_all": 0.25,
+      "human_answer_support": {
+        "none": 2,
+        "not_applicable": 2
+      },
+      "question_issue_flags": {
+        "yes": 2,
+        "unclear": 1,
+        "no": 1
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "none",
+          "exact_match": 0.0,
+          "count": 1
+        },
+        {
+          "answer_support": "none",
+          "exact_match": 1.0,
+          "count": 1
+        },
+        {
+          "answer_support": "not_applicable",
+          "exact_match": 0.0,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "dataset": "quality",
+      "condition": "A",
+      "n": 4,
+      "answered": 4,
+      "abstained": 0,
+      "accuracy_or_em_among_answered": 1.0,
+      "correct_or_em_sum": 4.0,
+      "accuracy_or_em_all": 1.0,
+      "human_answer_support": {
+        "full": 4
+      },
+      "question_issue_flags": {
+        "no": 4
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "full",
+          "exact_match": 1.0,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "dataset": "quality",
+      "condition": "C",
+      "n": 4,
+      "answered": 4,
+      "abstained": 0,
+      "accuracy_or_em_among_answered": 1.0,
+      "correct_or_em_sum": 4.0,
+      "accuracy_or_em_all": 1.0,
+      "human_answer_support": {
+        "full": 4
+      },
+      "question_issue_flags": {
+        "no": 4
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "full",
+          "exact_match": 1.0,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "dataset": "quality",
+      "condition": "N",
+      "n": 4,
+      "answered": 0,
+      "abstained": 4,
+      "accuracy_or_em_among_answered": null,
+      "correct_or_em_sum": 0.0,
+      "accuracy_or_em_all": 0.0,
+      "human_answer_support": {
+        "not_applicable": 4
+      },
+      "question_issue_flags": {
+        "unclear": 4
+      },
+      "support_accuracy_cross_table": [
+        {
+          "answer_support": "not_applicable",
+          "exact_match": 0.0,
+          "count": 4
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "collaboration": "User reports joint group review; export records operator identifiers only.",
+    "recorded_operator_count": 1,
+    "independent_blind_review": false,
+    "independent_interrater_agreement": null
+  },
+  "denominators": {
+    "all_items": 36,
+    "all_questions": 12,
+    "abstained_items": 11,
+    "answer_support_not_applicable_excluded_from_full_support": true
+  },
+  "limitations": [
+    "Small fixed diagnostic sample; descriptive results only.",
+    "Existing exact-match metrics and reference answers preserved; human support does not replace answer correctness.",
+    "No independent two-reviewer agreement can be inferred."
+  ],
+  "overall_human_ratings": {
+    "answer_support": {
+      "not_applicable": 11,
+      "full": 13,
+      "none": 4,
+      "partial": 8
+    },
+    "explanation_support": {
+      "full": 23,
+      "partial": 13
+    },
+    "citation_entailment": {
+      "no_citations": 13,
+      "full": 10,
+      "partial": 13
+    },
+    "possible_question_issue": {
+      "unclear": 9,
+      "no": 15,
+      "yes": 12
+    }
+  },
+  "question_issue_items": [
+    {
+      "item_id": "case01_X",
+      "flag": "unclear"
+    },
+    {
+      "item_id": "case02_Y",
+      "flag": "unclear"
+    },
+    {
+      "item_id": "case03_X",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case03_Y",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case03_Z",
+      "flag": "unclear"
+    },
+    {
+      "item_id": "case04_X",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case04_Y",
+      "flag": "unclear"
+    },
+    {
+      "item_id": "case04_Z",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case05_X",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case05_Y",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case05_Z",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case06_X",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case06_Y",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case06_Z",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case07_X",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case07_Y",
+      "flag": "unclear"
+    },
+    {
+      "item_id": "case07_Z",
+      "flag": "yes"
+    },
+    {
+      "item_id": "case09_X",
+      "flag": "unclear"
+    },
+    {
+      "item_id": "case10_X",
+      "flag": "unclear"
+    },
+    {
+      "item_id": "case11_X",
+      "flag": "unclear"
+    },
+    {
+      "item_id": "case12_Z",
+      "flag": "unclear"
+    }
+  ],
+  "source_export_sha256": "8c8acf2e5641bf4f5ff19cda0b3bcb58a940ce4bc29274d927c17887fecc91d2",
+  "source_artifact_sha256": {
+    "responses.lock.json": "5cfbd1d8b8e1c28348fd0367c0c57871a99849ff7b7656d9d36314c9b6f8f0d7",
+    "condition_key.json": "542f693af35b990568514542b4424125807a37b88f910f0faa0fc48c3c2df59b",
+    "answer_metrics.jsonl": "9ef4c5ecf5b976da2f53c8f9e13d55dab2f358f324b9eab93e883b4c23e359a8"
+  }
+}

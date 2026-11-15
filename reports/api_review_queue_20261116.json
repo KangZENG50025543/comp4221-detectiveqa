@@ -1,0 +1,309 @@
+{
+  "status": "pending_new_review",
+  "sampling": "Union of prior fixed review questions, C/A outcome differences and citation-presence flags; outcome-aware diagnostics, not an unbiased support-rate sample.",
+  "questions": 20,
+  "items": [
+    {
+      "qid": "zh-human-118-4",
+      "dataset": "detectiveqa",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "A": "dev_007310df1e1087c1bea9",
+        "N": "dev_79dacca2f28f49a97ae8",
+        "B": "dev_418f0b439797af4928f2",
+        "C": "dev_2cd6cbacc56abf1d9323"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "musique:2hop__351275_75487",
+      "dataset": "musique",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "C": "dev_ed201980fb0bd6a6193a",
+        "N": "dev_ab753ac30abc3d76eb95",
+        "A": "dev_7be3f30dbc2165f6edfa",
+        "B": "dev_656bcf38238694eab09a"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "quality:40965_7AWX7OE9_6",
+      "dataset": "quality",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "N": "dev_49eb3934f18e155a38ce",
+        "A": "dev_ab661f2c4df44713129b",
+        "C": "dev_f75883811cf4a3b82e5f",
+        "B": "dev_75aabbfb928f956e8b5a"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "zh-human-209-2",
+      "dataset": "detectiveqa",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "C": "dev_6d492227e56e38f15f76",
+        "N": "dev_e943be53cdeaf11dd597",
+        "B": "dev_eaa07429704ce243dd12",
+        "A": "dev_98f5a2cbfe3e48ec1611"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "musique:2hop__257831_123283",
+      "dataset": "musique",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "B": "dev_91045c589971c0d5e551",
+        "N": "dev_6c0677d30c70d04602cc",
+        "C": "dev_e512eb1ebcfe5f9f636d",
+        "A": "dev_846babca87a809fa3a0e"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "musique:2hop__132929_120537",
+      "dataset": "musique",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "A": "dev_f4e19bcd1a4fc437b977",
+        "B": "dev_f7de15770b5c1c263668",
+        "C": "dev_0cabba38e85e99352970",
+        "N": "dev_e523c036db45cb9323bd"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "musique:2hop__56806_7298",
+      "dataset": "musique",
+      "reasons": [
+        "C and A differ in exact-match outcome; descriptive case analysis, not a representative sample."
+      ],
+      "request_ids": {
+        "C": "dev_ea47532ba18569a82753",
+        "B": "dev_db0e7def5f0d1bd5d5bb",
+        "A": "dev_1c2e2e525304d40a0d96",
+        "N": "dev_94dc145397275c84b891"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "musique:4hop1__802394_153080_159767_81096",
+      "dataset": "musique",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "B": "dev_f29cfb1029a64a9d4344",
+        "A": "dev_0acccc25ba6293b60d4d",
+        "C": "dev_5991c358e325a1c74343",
+        "N": "dev_b0f06906f13c51c7f6d0"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "musique:3hop1__241001_568433_47686",
+      "dataset": "musique",
+      "reasons": [
+        "C and A differ in exact-match outcome; descriptive case analysis, not a representative sample."
+      ],
+      "request_ids": {
+        "B": "dev_2ddf88db581d65849550",
+        "A": "dev_01fb29ad2c747581e3d8",
+        "C": "dev_86fd66a5c9294bcb39c1",
+        "N": "dev_16c44014980249c2ddf8"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "musique:2hop__88372_83837",
+      "dataset": "musique",
+      "reasons": [
+        "C and A differ in exact-match outcome; descriptive case analysis, not a representative sample."
+      ],
+      "request_ids": {
+        "B": "dev_6d10a5a558dd4b7d2395",
+        "A": "dev_cecb210c88519b49d8d0",
+        "C": "dev_4a7126ac2aadf4ffd755",
+        "N": "dev_3263539f42bcef817bac"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "quality:99911_QGCJUM40_5",
+      "dataset": "quality",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "B": "dev_bfd654e0cc5c2809fe6c",
+        "C": "dev_deda394ca7053f047220",
+        "N": "dev_b6c30a044a1cc62be1db",
+        "A": "dev_a40c3d1f45ec8af65d80"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "zh-human-124-3",
+      "dataset": "detectiveqa",
+      "reasons": [
+        "C and A differ in exact-match outcome; descriptive case analysis, not a representative sample."
+      ],
+      "request_ids": {
+        "B": "dev_92999e9929ebe150f052",
+        "C": "dev_839f27c41a32d8027ef4",
+        "N": "dev_e147460b227bcffe21fb",
+        "A": "dev_6a0f6b83ec7acf03fc1b"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "quality:51461_OV4JLLBG_4",
+      "dataset": "quality",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "C": "dev_72a50395aeb9d6f07e2a",
+        "B": "dev_2c20c78b5f71aa3072ff",
+        "A": "dev_5b618946f6ba3b179286",
+        "N": "dev_4dad77b810a6495fb9f4"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "quality:22346_3ZEMUJFW_9",
+      "dataset": "quality",
+      "reasons": [
+        "C and A differ in exact-match outcome; descriptive case analysis, not a representative sample."
+      ],
+      "request_ids": {
+        "N": "dev_12551b788625e915ead8",
+        "A": "dev_9b23d1eb6d43acaebc31",
+        "B": "dev_3a3693b9f174de7be058",
+        "C": "dev_3dbb7cb480d21a072785"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "zh-human-118-3",
+      "dataset": "detectiveqa",
+      "reasons": [
+        "C and A differ in exact-match outcome; descriptive case analysis, not a representative sample."
+      ],
+      "request_ids": {
+        "A": "dev_59333ef2daa2c5e63c35",
+        "C": "dev_771f74f306bd6f36cdb9",
+        "N": "dev_add22c7fcede952bf3d6",
+        "B": "dev_d741743cf506c002b145"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "quality:51274_8Q2YNHG5_2",
+      "dataset": "quality",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments.",
+        "At least one citation fails exact visible-fragment checks; inspect context and formatting."
+      ],
+      "request_ids": {
+        "A": "dev_b219c7f58be96d99bb4a",
+        "B": "dev_9eba41ae19c43771eaa4",
+        "C": "dev_debff5662e6a817461dd",
+        "N": "dev_dda0702d9442e20a55d6"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "zh-human-27-6",
+      "dataset": "detectiveqa",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "A": "dev_ce43422ccf6a04110a0c",
+        "B": "dev_511840cd70eb7da64b7f",
+        "C": "dev_7034dd4fe3468203d60d",
+        "N": "dev_ff3a55f4474ff3a5e656"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "quality:52845_75VB1ISR_4",
+      "dataset": "quality",
+      "reasons": [
+        "C and A differ in exact-match outcome; descriptive case analysis, not a representative sample."
+      ],
+      "request_ids": {
+        "A": "dev_301414f4a8f29036a65c",
+        "N": "dev_5838bfcf6610dab5d019",
+        "C": "dev_c048c8c1d29e08709d72",
+        "B": "dev_d2c8a9d2d3d5ac2a9215"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "zh-human-27-2",
+      "dataset": "detectiveqa",
+      "reasons": [
+        "Previously fixed human-review question; new model outputs require new judgments."
+      ],
+      "request_ids": {
+        "B": "dev_31207032ac596c753d1c",
+        "A": "dev_307ba31cc475a2b5a77c",
+        "C": "dev_371474c3faa9a7ad18d8",
+        "N": "dev_353399e7f2f9db2fe751"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    },
+    {
+      "qid": "musique:4hop1__408432_32392_823060_610794",
+      "dataset": "musique",
+      "reasons": [
+        "C and A differ in exact-match outcome; descriptive case analysis, not a representative sample."
+      ],
+      "request_ids": {
+        "N": "dev_998463ab70d754cde6e7",
+        "C": "dev_834b078093efde9cd613",
+        "B": "dev_39df1f27cf5ada5f2ed5",
+        "A": "dev_2a7dd958c3b9433ac7bd"
+      },
+      "human_ratings": null,
+      "ai_semantic_review": null
+    }
+  ],
+  "previous_human_ratings_reused": false
+}

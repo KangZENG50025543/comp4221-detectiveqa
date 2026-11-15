@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-16",
+  "preservation": {
+    "original_ratings_modified": false,
+    "export_modified": false,
+    "gold_modified": false,
+    "cutoff_modified": false,
+    "interpretation": "局部备注错误不否定真人复核贡献，不替换最终人工评分。"
+  },
+  "findings": [
+    {
+      "item_ids": [
+        "case03_X",
+        "case03_Y"
+      ],
+      "status": "confirmed_packet_continuity_gap",
+      "pids": [
+        1452,
+        1454,
+        1455,
+        1457,
+        1460,
+        1461,
+        1462,
+        1464,
+        1472,
+        1480,
+        1485,
+        1497,
+        1498,
+        1500,
+        1505,
+        1512
+      ],
+      "conclusion": "两输入共同选择chunk144，终止于pid1460，反驳确实未在输入中完成。题cutoff_exclusive=1513；pid1461-1472继续烟斗争论，pid1480-1505搜查书房、发现血迹和转动地毯，pid1505明确该房间为犯罪现场。不是题目cutoff截去这段确认，而是chunk断点及后续chunk未入选。pid1512仍有另一争论未完，不能据此说所有后续推理完整。",
+      "followup": "固定原题和cutoff，对chunk144添加相邻开发前缀段落；比较等token连续窗口与原筛选，单列证据充分性变化，不修改gold。"
+    },
+    {
+      "item_ids": [
+        "case04_X"
+      ],
+      "status": "note_overstatement",
+      "pids": [
+        1281,
+        1283,
+        1285,
+        2509
+      ],
+      "conclusion": "备注称克罗萨克未被指认为任何案的凶手，与pid1283、2509不符。pid2509同时保留真实身份未知；被指认为凶手与真实身份已揭露须区分，原拒答及最终评分不能仅因备注错误而自动改写。",
+      "followup": null
+    },
+    {
+      "item_ids": [
+        "case06_Y",
+        "case06_Z"
+      ],
+      "status": "response_note_mismatch",
+      "pids": [
+        2,
+        10,
+        11,
+        13
+      ],
+      "conclusion": "实际两回答均为Scott Dixon、abstain=false、evidence_sufficient=no，且明确诉诸既有知识。最终备注把证据不足混同拒答。pid13中Johnny Rutherford关联1980撞车，Mario Andretti关联1993最后职业胜利；不能把Johnny当该段确认的冠军，也不能凭该段确定问题目标年份。",
+      "followup": "仅用开发输入做事件角色、年份与答案来源标注，保留问题年份歧义与证据缺失两项。"
+    },
+    {
+      "item_ids": [
+        "case02_Z"
+      ],
+      "status": "supported_auxiliary_suggestion",
+      "pids": [
+        1238,
+        1241,
+        1242,
+        1243
+      ],
+      "conclusion": "pid1241可辅助支持近视、不戴眼镜导致摸索；身份推论仍需1238、1242、1243联合，不将1241当独立身份确认。",
+      "followup": null
+    },
+    {
+      "item_ids": [
+        "case04_Z"
+      ],
+      "status": "supported_source_warning",
+      "pids": [
+        1285
+      ],
+      "conclusion": "实际回答D且声明据既有结局知识；备注关于模型使用材料外知识有可核验依据。未查材料外结局、不判断其真实性。",
+      "followup": null
+    },
+    {
+      "item_ids": [
+        "case05_Y"
+      ],
+      "status": "plausible_temporal_issue",
+      "pids": [
+        1,
+        11
+      ],
+      "conclusion": "输入及模型回答用党籍与2017党魁连接，题面无时间限定；备注所指时间疑点可保留，不能依外部现任信息改答案。",
+      "followup": null
+    },
+    {
+      "item_ids": [
+        "case07_X",
+        "case07_Z"
+      ],
+      "status": "supported_missing_link",
+      "pids": [
+        19
+      ],
+      "conclusion": "给定pid19确认制片人；输入未给所答学校地点。模型明确称学校来自既有知识，备注所指学校信息缺失成立；不验证外部学校事实。",
+      "followup": null
+    },
+    {
+      "item_ids": [
+        "case08_X"
+      ],
+      "status": "inference_requires_separation",
+      "pids": [
+        7,
+        14
+      ],
+      "conclusion": "pid7是合并后公司成立日期，pid14是制造商关联；原公司abolished同日不是这些句子直接陈述。备注本身承认推论，不能把其接受程度升级为直接蕴涵。",
+      "followup": null
+    },
+    {
+      "item_ids": [
+        "case08_Z"
+      ],
+      "status": "supported_missing_date",
+      "pids": [
+        14
+      ],
+      "conclusion": "仅制造商联系，回答日期明确来自既有知识，备注可核验。",
+      "followup": null
+    },
+    {
+      "item_ids": [
+        "case09_Y",
+        "case09_Z"
+      ],
+      "status": "mostly_supported_with_nuance",
+      "pids": [
+        420,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439
+      ],
+      "conclusion": "434-439提供比单句437更完整的未来太空旅行语境。420确实说正在造飞船，故并非完全无关；单凭它不能独立证明已/未实现旅行，备注核心谨慎可保留。",
+      "followup": null
+    },
+    {
+      "item_ids": [
+        "case01_Y"
+      ],
+      "status": "no_specific_error_identified",
+      "pids": [
+        2799,
+        2802
+      ],
+      "conclusion": "备注仅称联系充分；对应回答引用化妆及转移嫌疑，本轮未发现备注与实际回答的具体冲突。",
+      "followup": null
+    }
+  ],
+  "uncertain": {
+    "global_gold_correctness": null,
+    "target_race_year": null,
+    "counterfactual_model_response": null
+  },
+  "scope": {
+    "review_fields": [
+      "human_note",
+      "human_ratings"
+    ],
+    "history_used_as_rating": false,
+    "item_count": 36,
+    "nonempty_note_count": 15,
+    "source_sha256": "8c8acf2e5641bf4f5ff19cda0b3bcb58a940ce4bc29274d927c17887fecc91d2",
+    "input_base": "runs\\answer_diagnostic_dev_20261111_01",
+    "book27_inspected_ranges": [
+      [
+        1452,
+        1512
+      ]
+    ],
+    "question_id": "zh-human-27-2",
+    "cutoff_exclusive": 1513,
+    "external_sources_used": false,
+    "heldout_questions_accessed": false,
+    "book_other_uninspected_ranges": null,
+    "source_description": "User-provided final assisted review export; no history keystrokes treated as ratings."
+  }
+}

@@ -1,0 +1,2 @@
+# Install inside the project environment after the runtime dependencies.
+pytest==7.4.4

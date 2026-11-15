@@ -1,0 +1,245 @@
+{
+  "scored_utc": "2026-11-15T17:38:32.244924+00:00",
+  "phase": "all",
+  "outputs": 224,
+  "questions": 56,
+  "datasets": {
+    "detectiveqa": {
+      "conditions": {
+        "A": {
+          "n": 20,
+          "correct": 13.0,
+          "accuracy_or_em": 0.65,
+          "mean_token_f1": null,
+          "answered": 18,
+          "coverage": 0.9,
+          "abstained": 2,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 0.7222222222222222,
+          "citation_count": 52,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        },
+        "B": {
+          "n": 20,
+          "correct": 11.0,
+          "accuracy_or_em": 0.55,
+          "mean_token_f1": null,
+          "answered": 18,
+          "coverage": 0.9,
+          "abstained": 2,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 0.6111111111111112,
+          "citation_count": 53,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        },
+        "C": {
+          "n": 20,
+          "correct": 13.0,
+          "accuracy_or_em": 0.65,
+          "mean_token_f1": null,
+          "answered": 18,
+          "coverage": 0.9,
+          "abstained": 2,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 0.7222222222222222,
+          "citation_count": 53,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        },
+        "N": {
+          "n": 20,
+          "correct": 0.0,
+          "accuracy_or_em": 0.0,
+          "mean_token_f1": null,
+          "answered": 0,
+          "coverage": 0.0,
+          "abstained": 20,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": null,
+          "citation_count": 0,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        }
+      },
+      "paired_C_minus_A": {
+        "n": 20,
+        "improved": 1,
+        "tied": 18,
+        "worsened": 1,
+        "mean_accuracy_or_em_difference": 0.0
+      }
+    },
+    "musique": {
+      "conditions": {
+        "A": {
+          "n": 24,
+          "correct": 12.0,
+          "accuracy_or_em": 0.5,
+          "mean_token_f1": 0.5217391304347826,
+          "answered": 15,
+          "coverage": 0.625,
+          "abstained": 9,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 0.8,
+          "citation_count": 41,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        },
+        "B": {
+          "n": 24,
+          "correct": 11.0,
+          "accuracy_or_em": 0.4583333333333333,
+          "mean_token_f1": 0.5167195767195767,
+          "answered": 15,
+          "coverage": 0.625,
+          "abstained": 9,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 0.7333333333333333,
+          "citation_count": 46,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        },
+        "C": {
+          "n": 24,
+          "correct": 10.0,
+          "accuracy_or_em": 0.4166666666666667,
+          "mean_token_f1": 0.51562205910032,
+          "answered": 16,
+          "coverage": 0.6666666666666666,
+          "abstained": 8,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 0.625,
+          "citation_count": 50,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        },
+        "N": {
+          "n": 24,
+          "correct": 1.0,
+          "accuracy_or_em": 0.041666666666666664,
+          "mean_token_f1": 0.08173076923076923,
+          "answered": 4,
+          "coverage": 0.16666666666666666,
+          "abstained": 20,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 0.25,
+          "citation_count": 0,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        }
+      },
+      "paired_C_minus_A": {
+        "n": 24,
+        "improved": 1,
+        "tied": 20,
+        "worsened": 3,
+        "mean_accuracy_or_em_difference": -0.08333333333333333
+      }
+    },
+    "quality": {
+      "conditions": {
+        "A": {
+          "n": 12,
+          "correct": 12.0,
+          "accuracy_or_em": 1.0,
+          "mean_token_f1": null,
+          "answered": 12,
+          "coverage": 1.0,
+          "abstained": 0,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 1.0,
+          "citation_count": 33,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 1
+        },
+        "B": {
+          "n": 12,
+          "correct": 11.0,
+          "accuracy_or_em": 0.9166666666666666,
+          "mean_token_f1": null,
+          "answered": 11,
+          "coverage": 0.9166666666666666,
+          "abstained": 1,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 1.0,
+          "citation_count": 30,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 1
+        },
+        "C": {
+          "n": 12,
+          "correct": 10.0,
+          "accuracy_or_em": 0.8333333333333334,
+          "mean_token_f1": null,
+          "answered": 10,
+          "coverage": 0.8333333333333334,
+          "abstained": 2,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": 1.0,
+          "citation_count": 25,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        },
+        "N": {
+          "n": 12,
+          "correct": 0.0,
+          "accuracy_or_em": 0.0,
+          "mean_token_f1": null,
+          "answered": 0,
+          "coverage": 0.0,
+          "abstained": 12,
+          "invalid_outputs": 0,
+          "accuracy_or_em_among_answered": null,
+          "citation_count": 0,
+          "invalid_pid_count": 0,
+          "invalid_quote_count": 0
+        }
+      },
+      "paired_C_minus_A": {
+        "n": 12,
+        "improved": 0,
+        "tied": 10,
+        "worsened": 2,
+        "mean_accuracy_or_em_difference": -0.16666666666666666
+      }
+    }
+  },
+  "response_models": [
+    "deepseek-flash"
+  ],
+  "system_fingerprints": [
+    "bc19ba97cbe016479903222bb1578db6"
+  ],
+  "missing_response_models": 0,
+  "missing_system_fingerprints": 0,
+  "usage_totals_reported_fields": {
+    "completion_tokens": 26136,
+    "prompt_cache_hit_tokens": 28544,
+    "prompt_cache_miss_tokens": 486107,
+    "prompt_tokens": 514651,
+    "total_tokens": 540787
+  },
+  "missing_usage": 0,
+  "peak_rate_upper_estimate_cny_known_sum": 1.18244376,
+  "missing_upper_estimates": 0,
+  "estimate_is_actual_bill": false,
+  "protocol_sha256": "f02c5570f00477d5075e9bd4283add301fc3e139baaf5272c9844a7aee7a30f4",
+  "response_lock_sha256": "80c6971fadc13fab3d76b513a779816d5188618de599c3d5916945b4dd9fb0a9",
+  "scoring_code_sha256": {
+    "scripts\\score_answer_api.py": "2d03d00843db235fd7ad65685f501de69079426f5d561158d97cd43257e3d322",
+    "src\\answer_diagnostic.py": "abdf9f2bab18c347a8dd6b9f3226d763595b595b8219f23bde9947633901b780",
+    "src\\answer_api.py": "e0511045bf04a4b4888704ce9041d12ba34df5c2e3817744209a7f29f3ec9acd"
+  },
+  "semantic_support": null,
+  "human_ratings": null,
+  "limitations": [
+    "Only complete phases with the required compatibility response lock can be scored; failed or partial batches remain execution audit records and are not scored complete experiments.",
+    "Citation pid and quote presence do not establish semantic support.",
+    "Abstentions and invalid outputs count incorrect in the full denominator.",
+    "Development data are not independent heldout validation.",
+    "Reported model aliases and fingerprints are not proof of immutable checkpoints.",
+    "MuSiQue normalization is diagnostic, not a verified official scorer."
+  ]
+}

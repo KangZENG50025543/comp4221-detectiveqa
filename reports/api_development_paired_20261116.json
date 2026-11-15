@@ -1,0 +1,5273 @@
+{
+  "scope": "Development diagnostics only; no raw answers or reference labels.",
+  "items": [
+    {
+      "qid": "zh-human-118-4",
+      "dataset": "detectiveqa",
+      "group_id": 118,
+      "conditions": {
+        "A": {
+          "request_id": "dev_007310df1e1087c1bea9",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_79dacca2f28f49a97ae8",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_418f0b439797af4928f2",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_2cd6cbacc56abf1d9323",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:2hop__351275_75487",
+      "dataset": "musique",
+      "group_id": "2hop__351275_75487",
+      "conditions": {
+        "C": {
+          "request_id": "dev_ed201980fb0bd6a6193a",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_ab753ac30abc3d76eb95",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_7be3f30dbc2165f6edfa",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_656bcf38238694eab09a",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:40965_7AWX7OE9_6",
+      "dataset": "quality",
+      "group_id": "40965",
+      "conditions": {
+        "N": {
+          "request_id": "dev_49eb3934f18e155a38ce",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_ab661f2c4df44713129b",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_f75883811cf4a3b82e5f",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_75aabbfb928f956e8b5a",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:3hop2__792915_223623_162182",
+      "dataset": "musique",
+      "group_id": "3hop2__792915_223623_162182",
+      "conditions": {
+        "N": {
+          "request_id": "dev_399a4bd8bd6a93cd8a0c",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_518dcf19407fbb806388",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_b42d9fb9765106f4442e",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_c621c1d6fd9b8709ebcc",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-209-2",
+      "dataset": "detectiveqa",
+      "group_id": 209,
+      "conditions": {
+        "C": {
+          "request_id": "dev_6d492227e56e38f15f76",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_e943be53cdeaf11dd597",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_eaa07429704ce243dd12",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_98f5a2cbfe3e48ec1611",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-124-1",
+      "dataset": "detectiveqa",
+      "group_id": 124,
+      "conditions": {
+        "C": {
+          "request_id": "dev_21951f495888630b7c21",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_4ab3e24a8749428b6397",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_3462718e96ff20a885fe",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_a378a96b6eb0161192e3",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:4hop1__88342_49853_128008_87812",
+      "dataset": "musique",
+      "group_id": "4hop1__88342_49853_128008_87812",
+      "conditions": {
+        "B": {
+          "request_id": "dev_6012c164c76e571fd5dc",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_74b355aea205c6d19f35",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_393b8b97aeeea8345a3e",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_9683e9fbfee185204557",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:2hop__257831_123283",
+      "dataset": "musique",
+      "group_id": "2hop__257831_123283",
+      "conditions": {
+        "B": {
+          "request_id": "dev_91045c589971c0d5e551",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_6c0677d30c70d04602cc",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_e512eb1ebcfe5f9f636d",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_846babca87a809fa3a0e",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:2hop__574419_270105",
+      "dataset": "musique",
+      "group_id": "2hop__574419_270105",
+      "conditions": {
+        "N": {
+          "request_id": "dev_cdde164fb00f261b621b",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_d226216e3db0878598fb",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_da18eeff6eda641b94cc",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_cca995b1a34f94bb5e67",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:3hop2__49541_140712_51068",
+      "dataset": "musique",
+      "group_id": "3hop2__49541_140712_51068",
+      "conditions": {
+        "N": {
+          "request_id": "dev_e3d165954466cb3dfa1d",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_b4892fd07360bfab2f77",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_81cce2194c18498f6086",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_f3194cbf05eb7ead2286",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-118-2",
+      "dataset": "detectiveqa",
+      "group_id": 118,
+      "conditions": {
+        "A": {
+          "request_id": "dev_2091be384e98604eef5d",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_0598fad69ea975c85070",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_3ac391d3659f5a5966b7",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_e7d67772343ea61f9a97",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:2hop__77775_162341",
+      "dataset": "musique",
+      "group_id": "2hop__77775_162341",
+      "conditions": {
+        "B": {
+          "request_id": "dev_d1c070b33da753205d98",
+          "exact_match": 0.0,
+          "token_f1": 0.5555555555555556,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_e2032c987049ac279d68",
+          "exact_match": 0.0,
+          "token_f1": 0.9090909090909091,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_86e335a2f6e30a15e38c",
+          "exact_match": 0.0,
+          "token_f1": 0.46153846153846156,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_96d104de60127fba32d4",
+          "exact_match": 0.0,
+          "token_f1": 0.5217391304347826,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:4hop1__236903_153080_159767_81096",
+      "dataset": "musique",
+      "group_id": "4hop1__236903_153080_159767_81096",
+      "conditions": {
+        "A": {
+          "request_id": "dev_93894597f528c9301942",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_f5844d93eebd9153ab96",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_ab607a0a23af4e2c464f",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_461d3d25455440cf57ed",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:52855_3OS4Y95O_6",
+      "dataset": "quality",
+      "group_id": "52855",
+      "conditions": {
+        "A": {
+          "request_id": "dev_698dc337ad492f09ef4e",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_9f8ac1943a4024af0514",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_7c87ccab511970eb5352",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_ac3196762ce49e69e9b9",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:4hop1__146971_698949_157828_162309",
+      "dataset": "musique",
+      "group_id": "4hop1__146971_698949_157828_162309",
+      "conditions": {
+        "C": {
+          "request_id": "dev_e6de4385028c2bd0b366",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_c6685f2f26e2ac033290",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_45e4ab253eae09d7a768",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_c7795ecb20330b7fa01c",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:2hop__132929_120537",
+      "dataset": "musique",
+      "group_id": "2hop__132929_120537",
+      "conditions": {
+        "A": {
+          "request_id": "dev_f4e19bcd1a4fc437b977",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_f7de15770b5c1c263668",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_0cabba38e85e99352970",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_e523c036db45cb9323bd",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:20027_IAG6VJYS_8",
+      "dataset": "quality",
+      "group_id": "20027",
+      "conditions": {
+        "N": {
+          "request_id": "dev_19e5b6533394b47989a0",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_5e7bedaf28a4758d86e0",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_27c23e128f28968162fa",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_b1fa45c954c48b47212b",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-209-3",
+      "dataset": "detectiveqa",
+      "group_id": 209,
+      "conditions": {
+        "N": {
+          "request_id": "dev_000a9dd111991d063197",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_c5ad85004b2a531be65a",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_4dc9ca618aac32e9ce34",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_b8c10f11a7874ddb1d3d",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:4hop1__813171_153080_159767_81096",
+      "dataset": "musique",
+      "group_id": "4hop1__813171_153080_159767_81096",
+      "conditions": {
+        "A": {
+          "request_id": "dev_2276fd329963fad12d29",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_56459abf76b089e6799f",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_91c715ae25ad6e96fc03",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_37ac052584fa49c2a2e8",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:2hop__794999_113442",
+      "dataset": "musique",
+      "group_id": "2hop__794999_113442",
+      "conditions": {
+        "C": {
+          "request_id": "dev_c4c726584fedeceff27d",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_4c8c2e2bb01ef0cf6e7e",
+          "exact_match": 0.0,
+          "token_f1": 0.5,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_251a4c7af94bfc9faf4a",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_d97336a4746d039635bd",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-142-1",
+      "dataset": "detectiveqa",
+      "group_id": 142,
+      "conditions": {
+        "N": {
+          "request_id": "dev_3dd483837adf8b076545",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_f910bfd0d4fa934b8e0f",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_407f9e501630ab38c0f9",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_20fd755aa892aab7f753",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:2hop__56806_7298",
+      "dataset": "musique",
+      "group_id": "2hop__56806_7298",
+      "conditions": {
+        "C": {
+          "request_id": "dev_ea47532ba18569a82753",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_db0e7def5f0d1bd5d5bb",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_1c2e2e525304d40a0d96",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_94dc145397275c84b891",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": -1.0
+    },
+    {
+      "qid": "musique:3hop1__131820_59747_60748",
+      "dataset": "musique",
+      "group_id": "3hop1__131820_59747_60748",
+      "conditions": {
+        "A": {
+          "request_id": "dev_936a8d4cfef6503b36b4",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_7825c7600e2918b71273",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_3f7032b85be9ffff2b25",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_ab73040deaa0d3477d98",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:4hop1__802394_153080_159767_81096",
+      "dataset": "musique",
+      "group_id": "4hop1__802394_153080_159767_81096",
+      "conditions": {
+        "B": {
+          "request_id": "dev_f29cfb1029a64a9d4344",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_0acccc25ba6293b60d4d",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_5991c358e325a1c74343",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_b0f06906f13c51c7f6d0",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-124-0",
+      "dataset": "detectiveqa",
+      "group_id": 124,
+      "conditions": {
+        "N": {
+          "request_id": "dev_06dcad9b11a4a4b9aab0",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_3b16aa969a1d5162ae5a",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_3ec13c08ad2188032b6d",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_75736699cfb429e88484",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:3hop1__462960_160545_60577",
+      "dataset": "musique",
+      "group_id": "3hop1__462960_160545_60577",
+      "conditions": {
+        "B": {
+          "request_id": "dev_d844eb589a957975bf93",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_e53b3474f511082c9025",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_f745dd319aa2a6295559",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_522ff79321e303a07f7c",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:99927_6CQ363XM_6",
+      "dataset": "quality",
+      "group_id": "99927",
+      "conditions": {
+        "A": {
+          "request_id": "dev_fe165ed378e50e3f6908",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_84e7458b17f2b96a669f",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_a6bdc43329e932c3aeb3",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_5ef41f2e1869cfab4840",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:3hop1__241001_568433_47686",
+      "dataset": "musique",
+      "group_id": "3hop1__241001_568433_47686",
+      "conditions": {
+        "B": {
+          "request_id": "dev_2ddf88db581d65849550",
+          "exact_match": 0.0,
+          "token_f1": 0.2857142857142857,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_01fb29ad2c747581e3d8",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_86fd66a5c9294bcb39c1",
+          "exact_match": 0.0,
+          "token_f1": 0.2857142857142857,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_16c44014980249c2ddf8",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": -1.0
+    },
+    {
+      "qid": "musique:2hop__88372_83837",
+      "dataset": "musique",
+      "group_id": "2hop__88372_83837",
+      "conditions": {
+        "B": {
+          "request_id": "dev_6d10a5a558dd4b7d2395",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_cecb210c88519b49d8d0",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_4a7126ac2aadf4ffd755",
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285714,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_3263539f42bcef817bac",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": -1.0
+    },
+    {
+      "qid": "quality:99911_QGCJUM40_5",
+      "dataset": "quality",
+      "group_id": "99911",
+      "conditions": {
+        "B": {
+          "request_id": "dev_bfd654e0cc5c2809fe6c",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_deda394ca7053f047220",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_b6c30a044a1cc62be1db",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_a40c3d1f45ec8af65d80",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-124-2",
+      "dataset": "detectiveqa",
+      "group_id": 124,
+      "conditions": {
+        "N": {
+          "request_id": "dev_dd2bf6c47a109828f415",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_7c1bdfb4c6f4cd4213c8",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_cc267e2363a506f4f42f",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_48bf92651b8cfe6e2d14",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:4hop1__813171_153080_33897_81096",
+      "dataset": "musique",
+      "group_id": "4hop1__813171_153080_33897_81096",
+      "conditions": {
+        "A": {
+          "request_id": "dev_97aeb7533eeef6fecf23",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_eec2aa85d082c29828d7",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_b48b5004d579ed7ae265",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_10f9ccc9f10107755675",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-142-4",
+      "dataset": "detectiveqa",
+      "group_id": 142,
+      "conditions": {
+        "C": {
+          "request_id": "dev_802abb5eb245628a673e",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_d2d586f548072c92b9e9",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_cf3568ef591aa07d770f",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_16fca7f1f34bf704381f",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-124-3",
+      "dataset": "detectiveqa",
+      "group_id": 124,
+      "conditions": {
+        "B": {
+          "request_id": "dev_92999e9929ebe150f052",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_839f27c41a32d8027ef4",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_e147460b227bcffe21fb",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_6a0f6b83ec7acf03fc1b",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": -1.0
+    },
+    {
+      "qid": "quality:51461_OV4JLLBG_4",
+      "dataset": "quality",
+      "group_id": "51461",
+      "conditions": {
+        "C": {
+          "request_id": "dev_72a50395aeb9d6f07e2a",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_2c20c78b5f71aa3072ff",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_5b618946f6ba3b179286",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_4dad77b810a6495fb9f4",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:20075_C7JKTVJC_5",
+      "dataset": "quality",
+      "group_id": "20075",
+      "conditions": {
+        "C": {
+          "request_id": "dev_0d8865b6d0843a797582",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_248e770e47eef6fbe298",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_0f7a40ddb9395076054d",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_d54e04c5b15de102a16c",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:22346_3ZEMUJFW_9",
+      "dataset": "quality",
+      "group_id": "22346",
+      "conditions": {
+        "N": {
+          "request_id": "dev_12551b788625e915ead8",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_9b23d1eb6d43acaebc31",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 5,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_3a3693b9f174de7be058",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 5,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_3dbb7cb480d21a072785",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": -1.0
+    },
+    {
+      "qid": "zh-human-118-3",
+      "dataset": "detectiveqa",
+      "group_id": 118,
+      "conditions": {
+        "A": {
+          "request_id": "dev_59333ef2daa2c5e63c35",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_771f74f306bd6f36cdb9",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_add22c7fcede952bf3d6",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_d741743cf506c002b145",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 1.0
+    },
+    {
+      "qid": "zh-human-142-0",
+      "dataset": "detectiveqa",
+      "group_id": 142,
+      "conditions": {
+        "N": {
+          "request_id": "dev_aa2251d0e21f0315ce87",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_4703448695f78cf8cdbf",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_afc84be2a065feca4b70",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_9312d64582757f631963",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:4hop2__161602_426860_88460_63559",
+      "dataset": "musique",
+      "group_id": "4hop2__161602_426860_88460_63559",
+      "conditions": {
+        "C": {
+          "request_id": "dev_580dbaa1feb48a013b78",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_68df8270671d10620fb3",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_917cb7280ac2828c13f7",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_26d455d404cdbb8c1c5f",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-118-0",
+      "dataset": "detectiveqa",
+      "group_id": 118,
+      "conditions": {
+        "C": {
+          "request_id": "dev_734e3931e83b9388321e",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_0e16424f84b04ad55f47",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_8a1f000f1ed3846915c6",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_098b4623328bc1ecb25c",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:3hop1__831162_831637_91775",
+      "dataset": "musique",
+      "group_id": "3hop1__831162_831637_91775",
+      "conditions": {
+        "N": {
+          "request_id": "dev_cdddd1bbee2d119b0cdf",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_68f41f9a90308f201e00",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_c91a568851c0601c0324",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_e539abed25462fc63da4",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:51274_8Q2YNHG5_2",
+      "dataset": "quality",
+      "group_id": "51274",
+      "conditions": {
+        "A": {
+          "request_id": "dev_b219c7f58be96d99bb4a",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": false
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 1
+          }
+        },
+        "B": {
+          "request_id": "dev_9eba41ae19c43771eaa4",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": false
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 1
+          }
+        },
+        "C": {
+          "request_id": "dev_debff5662e6a817461dd",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_dda0702d9442e20a55d6",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-142-5",
+      "dataset": "detectiveqa",
+      "group_id": 142,
+      "conditions": {
+        "A": {
+          "request_id": "dev_4b4ef1ec1eb9179ec590",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_6d021dd238ff64d59445",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_c99ceb914bbc18854ceb",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_6636457e0d1b84d8f3a2",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:20029_8FG4YEDB_2",
+      "dataset": "quality",
+      "group_id": "20029",
+      "conditions": {
+        "B": {
+          "request_id": "dev_a1a6674259d1148cc95f",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_3890fadf60ff607e35bf",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_dc3a3160b25e9fdb903c",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_6cf245a25b09af9d4ae3",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-27-0",
+      "dataset": "detectiveqa",
+      "group_id": 27,
+      "conditions": {
+        "A": {
+          "request_id": "dev_5a5b0ee38829cd0ab23e",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_fa1f13fbf18ff6178f92",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_0b3ebabcc226e2cd4ad9",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_c6cbd1444e82df0d07e9",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:50826_B2WQILEB_10",
+      "dataset": "quality",
+      "group_id": "50826",
+      "conditions": {
+        "A": {
+          "request_id": "dev_a8837032b3c93a76b0d3",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_bbbf7faa94d5b5be61bc",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_cb2f7c7ffb51cfa0ee0f",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_88f478cf27511426520d",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-27-6",
+      "dataset": "detectiveqa",
+      "group_id": 27,
+      "conditions": {
+        "A": {
+          "request_id": "dev_ce43422ccf6a04110a0c",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_511840cd70eb7da64b7f",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_7034dd4fe3468203d60d",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_ff3a55f4474ff3a5e656",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:3hop1__136852_30587_83479",
+      "dataset": "musique",
+      "group_id": "3hop1__136852_30587_83479",
+      "conditions": {
+        "N": {
+          "request_id": "dev_e382752a7198099660bb",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_69de2efd3071b8f8052b",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_589d4413b237b4c79dec",
+          "exact_match": 0.0,
+          "token_f1": 0.6086956521739131,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_82b686ec4c80b83d5fc4",
+          "exact_match": 0.0,
+          "token_f1": 0.56,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "quality:52845_75VB1ISR_4",
+      "dataset": "quality",
+      "group_id": "52845",
+      "conditions": {
+        "A": {
+          "request_id": "dev_301414f4a8f29036a65c",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_5838bfcf6610dab5d019",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_c048c8c1d29e08709d72",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_d2c8a9d2d3d5ac2a9215",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": -1.0
+    },
+    {
+      "qid": "musique:3hop1__849312_503371_21711",
+      "dataset": "musique",
+      "group_id": "3hop1__849312_503371_21711",
+      "conditions": {
+        "C": {
+          "request_id": "dev_b90e1156c3642579e27b",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_53f5a7f2e5cb5d363bb9",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_39beb0100d8cb3c6227a",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_7772dd5b0b56ec4b4499",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-209-6",
+      "dataset": "detectiveqa",
+      "group_id": 209,
+      "conditions": {
+        "N": {
+          "request_id": "dev_1db33059ed8bb97a189f",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_34973df7d93a2a1a7e09",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_cf78f29c93b264d842a1",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_629facfb73f87ed34895",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-209-1",
+      "dataset": "detectiveqa",
+      "group_id": 209,
+      "conditions": {
+        "N": {
+          "request_id": "dev_177f0e58eefad1a7a04b",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_3887f2af654e7b7c86f7",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_4386c4cd3110b118a2cb",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 4,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_9fb79cc3d5b3ef569879",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 5,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "zh-human-27-2",
+      "dataset": "detectiveqa",
+      "group_id": 27,
+      "conditions": {
+        "B": {
+          "request_id": "dev_31207032ac596c753d1c",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_307ba31cc475a2b5a77c",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_371474c3faa9a7ad18d8",
+          "exact_match": 1.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 2,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_353399e7f2f9db2fe751",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    },
+    {
+      "qid": "musique:4hop1__408432_32392_823060_610794",
+      "dataset": "musique",
+      "group_id": "4hop1__408432_32392_823060_610794",
+      "conditions": {
+        "N": {
+          "request_id": "dev_998463ab70d754cde6e7",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "C": {
+          "request_id": "dev_834b078093efde9cd613",
+          "exact_match": 1.0,
+          "token_f1": 1.0,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_39df1f27cf5ada5f2ed5",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 1,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_2a7dd958c3b9433ac7bd",
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 1.0
+    },
+    {
+      "qid": "zh-human-27-1",
+      "dataset": "detectiveqa",
+      "group_id": 27,
+      "conditions": {
+        "C": {
+          "request_id": "dev_b87e2e0bff27f06edd4a",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "B": {
+          "request_id": "dev_c44e4421390788efcdba",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "A": {
+          "request_id": "dev_ebd4ff8d0e585a5f499d",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": true,
+          "abstained": false,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              },
+              {
+                "pid_present": true,
+                "quote_in_visible_fragment": true
+              }
+            ],
+            "citation_count": 3,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        },
+        "N": {
+          "request_id": "dev_a8dde51d4543669a6c1d",
+          "exact_match": 0.0,
+          "token_f1": null,
+          "answered": false,
+          "abstained": true,
+          "valid_output": true,
+          "citation_checks": {
+            "citations": [],
+            "citation_count": 0,
+            "invalid_pid_count": 0,
+            "invalid_quote_count": 0
+          }
+        }
+      },
+      "C_minus_A": 0.0
+    }
+  ]
+}

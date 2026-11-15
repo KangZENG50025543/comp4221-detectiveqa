@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-16",
+  "command": ". ./scripts/environment.ps1; & $dqPython -m pytest tests -q",
+  "passed": 80,
+  "warnings": "SWIG deprecation warnings",
+  "network_tests": "Mock HTTP only; real API compatibility is audited separately.",
+  "initial_discovery_issue": "Project venv lacked pytest; installed pytest 7.4.4 inside D-drive venv and reran the complete suite successfully.",
+  "global_packages_changed": false
+}

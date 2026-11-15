@@ -11,6 +11,6 @@ switch ($Action) {
     'manual' { & $dqPython "$PSScriptRoot/scripts/build_manual_audit.py" }
     'pilot' { & $dqPython "$PSScriptRoot/scripts/run_retrieval_pilot.py" --limit $Limit --run-name $RunName }
     'prepare-api' { & $dqPython "$PSScriptRoot/scripts/prepare_api_inputs.py" --run-name $RunName }
-    'tests' { & $dqPython -m unittest discover -s "$PSScriptRoot/tests" -v }
+    'tests' { & $dqPython -m pytest "$PSScriptRoot/tests" -q }
 }
 if ($LASTEXITCODE -ne 0) { throw "Research command failed: $Action" }
