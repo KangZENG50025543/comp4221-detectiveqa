@@ -13,6 +13,29 @@ def build():
             and stats['selection']['C']['selection_miss_within_five']=={'n':15,'correct':12},'Revisit text before reusing')
     export={'rows':[{k:r[k] for k in ('novel','hit','clues','required_blocks','covered')} for r in rows],
             'intervals':{k:s['cluster_95'] for k,s in stats['paired'].items()}}
+    def report(name):
+        return json.loads((ROOT/'reports'/name).read_text(encoding='utf8'))
+    trials=report('reader_dev_20261215.json')['summary']
+    selectors=report('selector_dev_20261215.json')['summary']['musique_new']['methods']
+    alternatives=report('options_dev_20261215.json')['summary']
+    auto=report('assisted_ai_20261215.json')['analysis']
+    keys=['C','diverse','near','bridge']
+    require([selectors[k]['complete'] for k in keys]==[58,55,57,58],'Revisit selection table')
+    require([trials['musique_new']['arms'][k]['correct'] for k in keys]==[37,35,36,35],'Revisit local answers')
+    require([auto[k]['all_agree'] for k in ['initial_vs_local_revision','initial_vs_AI_revision',
+                'local_revision_vs_Pro_revision','same_items_initial_vs_independent']]==[21,17,9,9],'Revisit assisted counts')
+    export['interventions']={}
+    for g in ('musique_new','musique_pilot','detectiveqa'):
+        cases=trials[g]['paired']
+        t=cases['restore_minus_sham']
+        export['interventions'][g]=dict(n=t['n'],baseline=cases['restore_minus_C']['second_correct'],
+             restored=t['first_correct'],sham=t['second_correct'],gain=t['gain'],loss=t['loss'],neither=t['both_wrong'])
+    mc=trials['musique_new']
+    require(mc['paired']['restore_minus_sham']['paired_bootstrap_95']==[.0952381,.33333333] and
+        mc['paired']['restore_minus_sham']['both_wrong']==28 and mc['by_status']['paired']['support_only']['correct']==20,
+        'Revisit matched diagnostic')
+    export['routes']={k:{a:v for a,v in d.items() if a in ('n','conditions','comparisons','changed_sets','primary_interval')}
+                      for k,d in alternatives.items()}
     text=json.dumps(export,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     page=Path(__file__).with_name('study_explainer.html').read_text(encoding='utf8')
     require(page.count('@@ANON@@')==1,'Missing data location')

@@ -1,0 +1,7633 @@
+{
+  "protocol": "d0fe847f6f573c070be1a1c9dd12611e8712c507963aa743715ee458bfe0efdf",
+  "output_lock": "6d6a205d5b976f97707db90e680f24dfe27adfbc30eff53a73f80f16455425fd",
+  "source_sha256": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b",
+  "sampling": "Exclude matching prior IDs, decomposition IDs, normalized titles, paragraph bodies, or questions. Same cross-item exclusions within the fresh sample. Greedy SHA-256 order, longest chains first. Quotas chosen after eligibility counts, not outcomes.",
+  "selection_log_counts": {
+    "prior_title": 453,
+    "prior_component": 392,
+    "prior_id": 33,
+    "prior_body": 519,
+    "selected": 100,
+    "within_new_component": 337,
+    "within_new_body": 294,
+    "stratum_full": 116,
+    "within_new_title": 173
+  },
+  "settings": "BGE dense min(50,N), rerank once, select min(5,N) in source order. C raw logits. Others 0.75 min-max relevance +/- 0.25 max positive cosine to any chosen block. Minus for diverse, plus for near. Bridge plus TF-IDF cosine on non-query terms, within-pool smoothed IDF, binary TF, Latin words and CJK character bigrams. Ties by logit then ascending document index.",
+  "preregistered_locally_before_scoring": {
+    "main": "diverse minus C, mean per-question full support paragraph recall, unseen disjoint 100 MuSiQue development questions. Not an official test.",
+    "secondary": "near and bridge vs C, complete coverage, any overlap, budget feasibility, changes, redundancy, per hop; separate DQ 20 dev, prior MuSiQue 24 dev, QuALITY 12 dev context changes only.",
+    "interval": "10000 paired within-hop bootstrap resamples, 2.5th and 97.5th percentiles, seed 4221. No inferential claim for selected subsets. No pooling.",
+    "decision": "Compare fixed selectors as defined. No parameter tuning or access to formal 44. A context change is not an answer gain."
+  },
+  "prior_C_exact_set_matches": {
+    "detectiveqa": 20,
+    "musique_pilot": 24,
+    "quality": 12
+  },
+  "interpretation": "Development evidence retrieval only. No answer inference. Each question has equal weight within its group. The ceiling uses labels only after ranking and is not a deployable method.",
+  "anonymous": [
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 483,
+          "replacements": 0,
+          "similarity": 0.52672619,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 483,
+          "replacements": 0,
+          "similarity": 0.52672619,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 483,
+          "replacements": 0,
+          "similarity": 0.52672619,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 483,
+          "replacements": 0,
+          "similarity": 0.52672619,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 189,
+      "need": 1,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2478,
+          "replacements": 0,
+          "similarity": 0.66800686,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2478,
+          "replacements": 0,
+          "similarity": 0.66800686,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2478,
+          "replacements": 0,
+          "similarity": 0.66800686,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2478,
+          "replacements": 0,
+          "similarity": 0.66800686,
+          "full": 0,
+          "any": 0
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 21,
+      "available": 21,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2541,
+          "replacements": 0,
+          "similarity": 0.77146336,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2541,
+          "replacements": 0,
+          "similarity": 0.77146336,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2541,
+          "replacements": 0,
+          "similarity": 0.77146336,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2541,
+          "replacements": 0,
+          "similarity": 0.77146336,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 85,
+      "need": 3,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2379,
+          "replacements": 0,
+          "similarity": 0.7849642,
+          "full": 4,
+          "any": 4
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2379,
+          "replacements": 0,
+          "similarity": 0.7849642,
+          "full": 4,
+          "any": 4
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2379,
+          "replacements": 0,
+          "similarity": 0.7849642,
+          "full": 4,
+          "any": 4
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2379,
+          "replacements": 0,
+          "similarity": 0.7849642,
+          "full": 4,
+          "any": 4
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 676,
+          "replacements": 0,
+          "similarity": 0.40407842,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 676,
+          "replacements": 0,
+          "similarity": 0.40407842,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 676,
+          "replacements": 0,
+          "similarity": 0.40407842,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 653,
+          "replacements": 1,
+          "similarity": 0.40149581,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 0,
+          "similarity": 0.37670752,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 0,
+          "similarity": 0.37670752,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 0,
+          "similarity": 0.37670752,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 0,
+          "similarity": 0.37670752,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 579,
+          "replacements": 0,
+          "similarity": 0.652298,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 579,
+          "replacements": 0,
+          "similarity": 0.652298,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 579,
+          "replacements": 0,
+          "similarity": 0.652298,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 579,
+          "replacements": 0,
+          "similarity": 0.652298,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 765,
+          "replacements": 0,
+          "similarity": 0.41914321,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 765,
+          "replacements": 0,
+          "similarity": 0.41914321,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 804,
+          "replacements": 1,
+          "similarity": 0.50242732,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 765,
+          "replacements": 0,
+          "similarity": 0.41914321,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 14,
+      "available": 14,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1941,
+          "replacements": 0,
+          "similarity": 0.68436062,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1941,
+          "replacements": 0,
+          "similarity": 0.68436062,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1941,
+          "replacements": 0,
+          "similarity": 0.68436062,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1941,
+          "replacements": 0,
+          "similarity": 0.68436062,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1042,
+          "replacements": 0,
+          "similarity": 0.46813856,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1042,
+          "replacements": 0,
+          "similarity": 0.46813856,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1096,
+          "replacements": 1,
+          "similarity": 0.48731132,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1086,
+          "replacements": 1,
+          "similarity": 0.47168984,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 758,
+          "replacements": 0,
+          "similarity": 0.41844767,
+          "full": 4,
+          "any": 4
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 758,
+          "replacements": 0,
+          "similarity": 0.41844767,
+          "full": 4,
+          "any": 4
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 758,
+          "replacements": 0,
+          "similarity": 0.41844767,
+          "full": 4,
+          "any": 4
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 758,
+          "replacements": 0,
+          "similarity": 0.41844767,
+          "full": 4,
+          "any": 4
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 529,
+          "replacements": 0,
+          "similarity": 0.48237773,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 562,
+          "replacements": 1,
+          "similarity": 0.45606638,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 529,
+          "replacements": 0,
+          "similarity": 0.48237773,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 529,
+          "replacements": 0,
+          "similarity": 0.48237773,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 712,
+          "replacements": 0,
+          "similarity": 0.49091836,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 712,
+          "replacements": 0,
+          "similarity": 0.49091836,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 668,
+          "replacements": 1,
+          "similarity": 0.49073972,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 712,
+          "replacements": 0,
+          "similarity": 0.49091836,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 681,
+          "replacements": 0,
+          "similarity": 0.33878009,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 681,
+          "replacements": 0,
+          "similarity": 0.33878009,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 681,
+          "replacements": 0,
+          "similarity": 0.33878009,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 646,
+          "replacements": 1,
+          "similarity": 0.36090475,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 822,
+          "replacements": 0,
+          "similarity": 0.52748403,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 822,
+          "replacements": 0,
+          "similarity": 0.52748403,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 822,
+          "replacements": 0,
+          "similarity": 0.52748403,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 822,
+          "replacements": 0,
+          "similarity": 0.52748403,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 18,
+      "available": 18,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2504,
+          "replacements": 0,
+          "similarity": 0.62985572,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2504,
+          "replacements": 0,
+          "similarity": 0.62985572,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2522,
+          "replacements": 1,
+          "similarity": 0.65656972,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2504,
+          "replacements": 0,
+          "similarity": 0.62985572,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 657,
+          "replacements": 0,
+          "similarity": 0.39696697,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 657,
+          "replacements": 0,
+          "similarity": 0.39696697,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 657,
+          "replacements": 0,
+          "similarity": 0.39696697,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 657,
+          "replacements": 0,
+          "similarity": 0.39696697,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 491,
+          "replacements": 0,
+          "similarity": 0.34061703,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 491,
+          "replacements": 0,
+          "similarity": 0.34061703,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 473,
+          "replacements": 1,
+          "similarity": 0.39281572,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 491,
+          "replacements": 0,
+          "similarity": 0.34061703,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 444,
+          "replacements": 0,
+          "similarity": 0.41718277,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 444,
+          "replacements": 0,
+          "similarity": 0.41718277,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 464,
+          "replacements": 1,
+          "similarity": 0.47340733,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 444,
+          "replacements": 0,
+          "similarity": 0.41718277,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 688,
+          "replacements": 0,
+          "similarity": 0.42676043,
+          "full": 4,
+          "any": 4
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 570,
+          "replacements": 1,
+          "similarity": 0.40226833,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 688,
+          "replacements": 0,
+          "similarity": 0.42676043,
+          "full": 4,
+          "any": 4
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 688,
+          "replacements": 0,
+          "similarity": 0.42676043,
+          "full": 4,
+          "any": 4
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 475,
+          "replacements": 0,
+          "similarity": 0.45678923,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 475,
+          "replacements": 0,
+          "similarity": 0.45678923,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 475,
+          "replacements": 0,
+          "similarity": 0.45678923,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 475,
+          "replacements": 0,
+          "similarity": 0.45678923,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 357,
+          "replacements": 0,
+          "similarity": 0.45209236,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 369,
+          "replacements": 1,
+          "similarity": 0.43399423,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 357,
+          "replacements": 0,
+          "similarity": 0.45209236,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 364,
+          "replacements": 1,
+          "similarity": 0.44611312,
+          "full": 0,
+          "any": 0
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1063,
+          "replacements": 0,
+          "similarity": 0.39281538,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1063,
+          "replacements": 0,
+          "similarity": 0.39281538,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1063,
+          "replacements": 0,
+          "similarity": 0.39281538,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1063,
+          "replacements": 0,
+          "similarity": 0.39281538,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 914,
+          "replacements": 0,
+          "similarity": 0.40735808,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 755,
+          "replacements": 1,
+          "similarity": 0.40382291,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 914,
+          "replacements": 0,
+          "similarity": 0.40735808,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 914,
+          "replacements": 0,
+          "similarity": 0.40735808,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 648,
+          "replacements": 0,
+          "similarity": 0.58071261,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 648,
+          "replacements": 0,
+          "similarity": 0.58071261,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 648,
+          "replacements": 0,
+          "similarity": 0.58071261,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 648,
+          "replacements": 0,
+          "similarity": 0.58071261,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 606,
+          "replacements": 0,
+          "similarity": 0.41801163,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 606,
+          "replacements": 0,
+          "similarity": 0.41801163,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 606,
+          "replacements": 0,
+          "similarity": 0.41801163,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 606,
+          "replacements": 0,
+          "similarity": 0.41801163,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 955,
+          "replacements": 0,
+          "similarity": 0.58720056,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 955,
+          "replacements": 0,
+          "similarity": 0.58720056,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 955,
+          "replacements": 0,
+          "similarity": 0.58720056,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 955,
+          "replacements": 0,
+          "similarity": 0.58720056,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 996,
+          "replacements": 0,
+          "similarity": 0.55805584,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 996,
+          "replacements": 0,
+          "similarity": 0.55805584,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 940,
+          "replacements": 1,
+          "similarity": 0.57249873,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 996,
+          "replacements": 0,
+          "similarity": 0.55805584,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 18,
+      "available": 18,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2122,
+          "replacements": 0,
+          "similarity": 0.68880926,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2122,
+          "replacements": 0,
+          "similarity": 0.68880926,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2122,
+          "replacements": 0,
+          "similarity": 0.68880926,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2122,
+          "replacements": 0,
+          "similarity": 0.68880926,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1057,
+          "replacements": 0,
+          "similarity": 0.40675659,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1057,
+          "replacements": 0,
+          "similarity": 0.40675659,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 989,
+          "replacements": 1,
+          "similarity": 0.46049578,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1057,
+          "replacements": 0,
+          "similarity": 0.40675659,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 535,
+          "replacements": 0,
+          "similarity": 0.44821805,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 535,
+          "replacements": 0,
+          "similarity": 0.44821805,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 535,
+          "replacements": 0,
+          "similarity": 0.44821805,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 535,
+          "replacements": 0,
+          "similarity": 0.44821805,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 849,
+          "replacements": 0,
+          "similarity": 0.47972926,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 849,
+          "replacements": 0,
+          "similarity": 0.47972926,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 834,
+          "replacements": 2,
+          "similarity": 0.60865449,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 917,
+          "replacements": 1,
+          "similarity": 0.56391217,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 671,
+          "replacements": 0,
+          "similarity": 0.49612275,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 671,
+          "replacements": 0,
+          "similarity": 0.49612275,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 804,
+          "replacements": 1,
+          "similarity": 0.62060256,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 671,
+          "replacements": 0,
+          "similarity": 0.49612275,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 668,
+          "replacements": 0,
+          "similarity": 0.45404906,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 654,
+          "replacements": 1,
+          "similarity": 0.41932495,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 668,
+          "replacements": 0,
+          "similarity": 0.45404906,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 694,
+          "replacements": 1,
+          "similarity": 0.47629174,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 720,
+          "replacements": 0,
+          "similarity": 0.43605285,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 930,
+          "replacements": 1,
+          "similarity": 0.40609969,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 720,
+          "replacements": 0,
+          "similarity": 0.43605285,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 930,
+          "replacements": 1,
+          "similarity": 0.40609969,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 620,
+          "replacements": 0,
+          "similarity": 0.39388692,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 620,
+          "replacements": 0,
+          "similarity": 0.39388692,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 620,
+          "replacements": 0,
+          "similarity": 0.39388692,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 620,
+          "replacements": 0,
+          "similarity": 0.39388692,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 780,
+          "replacements": 0,
+          "similarity": 0.38736202,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 783,
+          "replacements": 1,
+          "similarity": 0.36877925,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 780,
+          "replacements": 0,
+          "similarity": 0.38736202,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 780,
+          "replacements": 0,
+          "similarity": 0.38736202,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 951,
+          "replacements": 0,
+          "similarity": 0.56060794,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 772,
+          "replacements": 1,
+          "similarity": 0.52270944,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 819,
+          "replacements": 1,
+          "similarity": 0.55195472,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 819,
+          "replacements": 1,
+          "similarity": 0.55195472,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 726,
+          "replacements": 0,
+          "similarity": 0.30576023,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 785,
+          "replacements": 1,
+          "similarity": 0.31223124,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 726,
+          "replacements": 0,
+          "similarity": 0.30576023,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 726,
+          "replacements": 0,
+          "similarity": 0.30576023,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 628,
+          "replacements": 0,
+          "similarity": 0.40786626,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 628,
+          "replacements": 0,
+          "similarity": 0.40786626,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 628,
+          "replacements": 0,
+          "similarity": 0.40786626,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 628,
+          "replacements": 0,
+          "similarity": 0.40786626,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 89,
+      "need": 2,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2089,
+          "replacements": 0,
+          "similarity": 0.7322009,
+          "full": 4,
+          "any": 4
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2089,
+          "replacements": 0,
+          "similarity": 0.7322009,
+          "full": 4,
+          "any": 4
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2089,
+          "replacements": 0,
+          "similarity": 0.7322009,
+          "full": 4,
+          "any": 4
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2089,
+          "replacements": 0,
+          "similarity": 0.7322009,
+          "full": 4,
+          "any": 4
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 643,
+          "replacements": 0,
+          "similarity": 0.48051925,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 866,
+          "replacements": 1,
+          "similarity": 0.45487521,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 914,
+          "replacements": 1,
+          "similarity": 0.49680565,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 914,
+          "replacements": 1,
+          "similarity": 0.49680565,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 724,
+          "replacements": 0,
+          "similarity": 0.31894675,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 724,
+          "replacements": 0,
+          "similarity": 0.31894675,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 724,
+          "replacements": 0,
+          "similarity": 0.31894675,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 724,
+          "replacements": 0,
+          "similarity": 0.31894675,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 945,
+          "replacements": 0,
+          "similarity": 0.47543564,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 895,
+          "replacements": 1,
+          "similarity": 0.46004657,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 945,
+          "replacements": 0,
+          "similarity": 0.47543564,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 945,
+          "replacements": 0,
+          "similarity": 0.47543564,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 516,
+          "replacements": 0,
+          "similarity": 0.37231686,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 516,
+          "replacements": 0,
+          "similarity": 0.37231686,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 503,
+          "replacements": 1,
+          "similarity": 0.39496191,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 516,
+          "replacements": 0,
+          "similarity": 0.37231686,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 18,
+      "available": 18,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2494,
+          "replacements": 0,
+          "similarity": 0.72225274,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2494,
+          "replacements": 0,
+          "similarity": 0.72225274,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2491,
+          "replacements": 1,
+          "similarity": 0.75288737,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2506,
+          "replacements": 1,
+          "similarity": 0.73209006,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 870,
+          "replacements": 0,
+          "similarity": 0.52990573,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 870,
+          "replacements": 0,
+          "similarity": 0.52990573,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 870,
+          "replacements": 0,
+          "similarity": 0.52990573,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 870,
+          "replacements": 0,
+          "similarity": 0.52990573,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 411,
+          "replacements": 0,
+          "similarity": 0.38200503,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 411,
+          "replacements": 0,
+          "similarity": 0.38200503,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 682,
+          "replacements": 1,
+          "similarity": 0.41395516,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 411,
+          "replacements": 0,
+          "similarity": 0.38200503,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 783,
+          "replacements": 0,
+          "similarity": 0.55993554,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 783,
+          "replacements": 0,
+          "similarity": 0.55993554,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 783,
+          "replacements": 0,
+          "similarity": 0.55993554,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 783,
+          "replacements": 0,
+          "similarity": 0.55993554,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 313,
+          "replacements": 0,
+          "similarity": 0.40614519,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 313,
+          "replacements": 0,
+          "similarity": 0.40614519,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 313,
+          "replacements": 0,
+          "similarity": 0.40614519,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 313,
+          "replacements": 0,
+          "similarity": 0.40614519,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 763,
+          "replacements": 0,
+          "similarity": 0.41297103,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 763,
+          "replacements": 0,
+          "similarity": 0.41297103,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 1,
+          "similarity": 0.49338523,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 763,
+          "replacements": 0,
+          "similarity": 0.41297103,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 132,
+      "need": 5,
+      "gold": 6,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2411,
+          "replacements": 0,
+          "similarity": 0.70247445,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2411,
+          "replacements": 0,
+          "similarity": 0.70247445,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2411,
+          "replacements": 0,
+          "similarity": 0.70247445,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2411,
+          "replacements": 0,
+          "similarity": 0.70247445,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 322,
+          "replacements": 0,
+          "similarity": 0.43145134,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 322,
+          "replacements": 0,
+          "similarity": 0.43145134,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 312,
+          "replacements": 1,
+          "similarity": 0.43896339,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 322,
+          "replacements": 0,
+          "similarity": 0.43145134,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 157,
+      "need": 3,
+      "gold": 5,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2519,
+          "replacements": 0,
+          "similarity": 0.70907751,
+          "full": 4,
+          "any": 4
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2519,
+          "replacements": 0,
+          "similarity": 0.70907751,
+          "full": 4,
+          "any": 4
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2519,
+          "replacements": 0,
+          "similarity": 0.70907751,
+          "full": 4,
+          "any": 4
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2519,
+          "replacements": 0,
+          "similarity": 0.70907751,
+          "full": 4,
+          "any": 4
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 694,
+          "replacements": 0,
+          "similarity": 0.35262654,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 694,
+          "replacements": 0,
+          "similarity": 0.35262654,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 694,
+          "replacements": 0,
+          "similarity": 0.35262654,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 694,
+          "replacements": 0,
+          "similarity": 0.35262654,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 818,
+          "replacements": 0,
+          "similarity": 0.43545777,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 663,
+          "replacements": 1,
+          "similarity": 0.43433473,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 818,
+          "replacements": 0,
+          "similarity": 0.43545777,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 818,
+          "replacements": 0,
+          "similarity": 0.43545777,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 768,
+          "replacements": 0,
+          "similarity": 0.53044702,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 768,
+          "replacements": 0,
+          "similarity": 0.53044702,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 768,
+          "replacements": 0,
+          "similarity": 0.53044702,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 768,
+          "replacements": 0,
+          "similarity": 0.53044702,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 864,
+          "replacements": 0,
+          "similarity": 0.57650638,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 842,
+          "replacements": 1,
+          "similarity": 0.4999732,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 864,
+          "replacements": 0,
+          "similarity": 0.57650638,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 864,
+          "replacements": 0,
+          "similarity": 0.57650638,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 8,
+      "available": 8,
+      "need": 4,
+      "gold": 5,
+      "pool_full": 5,
+      "pool_best5": 5,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2526,
+          "replacements": 0,
+          "similarity": 0.68462836,
+          "full": 5,
+          "any": 5
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2526,
+          "replacements": 0,
+          "similarity": 0.68462836,
+          "full": 5,
+          "any": 5
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2526,
+          "replacements": 0,
+          "similarity": 0.68462836,
+          "full": 5,
+          "any": 5
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2526,
+          "replacements": 0,
+          "similarity": 0.68462836,
+          "full": 5,
+          "any": 5
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 814,
+          "replacements": 0,
+          "similarity": 0.69498987,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 814,
+          "replacements": 0,
+          "similarity": 0.69498987,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 814,
+          "replacements": 0,
+          "similarity": 0.69498987,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 814,
+          "replacements": 0,
+          "similarity": 0.69498987,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 433,
+          "replacements": 0,
+          "similarity": 0.59824008,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 433,
+          "replacements": 0,
+          "similarity": 0.59824008,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 465,
+          "replacements": 1,
+          "similarity": 0.6228607,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 405,
+          "replacements": 1,
+          "similarity": 0.62563138,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 993,
+          "replacements": 0,
+          "similarity": 0.44711445,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 993,
+          "replacements": 0,
+          "similarity": 0.44711445,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 993,
+          "replacements": 0,
+          "similarity": 0.44711445,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 993,
+          "replacements": 0,
+          "similarity": 0.44711445,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 736,
+          "replacements": 0,
+          "similarity": 0.47444437,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 736,
+          "replacements": 0,
+          "similarity": 0.47444437,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 736,
+          "replacements": 0,
+          "similarity": 0.47444437,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 736,
+          "replacements": 0,
+          "similarity": 0.47444437,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 848,
+          "replacements": 0,
+          "similarity": 0.43694429,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 848,
+          "replacements": 0,
+          "similarity": 0.43694429,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 848,
+          "replacements": 0,
+          "similarity": 0.43694429,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 848,
+          "replacements": 0,
+          "similarity": 0.43694429,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 739,
+          "replacements": 0,
+          "similarity": 0.48721179,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 739,
+          "replacements": 0,
+          "similarity": 0.48721179,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 739,
+          "replacements": 0,
+          "similarity": 0.48721179,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 739,
+          "replacements": 0,
+          "similarity": 0.48721179,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 943,
+          "replacements": 0,
+          "similarity": 0.57335176,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 943,
+          "replacements": 0,
+          "similarity": 0.57335176,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 943,
+          "replacements": 0,
+          "similarity": 0.57335176,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 943,
+          "replacements": 0,
+          "similarity": 0.57335176,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 543,
+          "replacements": 0,
+          "similarity": 0.36882232,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 543,
+          "replacements": 0,
+          "similarity": 0.36882232,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 543,
+          "replacements": 0,
+          "similarity": 0.36882232,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 543,
+          "replacements": 0,
+          "similarity": 0.36882232,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 744,
+          "replacements": 0,
+          "similarity": 0.47356775,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 744,
+          "replacements": 0,
+          "similarity": 0.47356775,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 744,
+          "replacements": 0,
+          "similarity": 0.47356775,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 744,
+          "replacements": 0,
+          "similarity": 0.47356775,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1143,
+          "replacements": 0,
+          "similarity": 0.66592113,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1143,
+          "replacements": 0,
+          "similarity": 0.66592113,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1143,
+          "replacements": 1,
+          "similarity": 0.67062522,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1143,
+          "replacements": 0,
+          "similarity": 0.66592113,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 87,
+      "need": 4,
+      "gold": 6,
+      "pool_full": 5,
+      "pool_best5": 5,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2333,
+          "replacements": 0,
+          "similarity": 0.70923515,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2333,
+          "replacements": 0,
+          "similarity": 0.70923515,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2333,
+          "replacements": 0,
+          "similarity": 0.70923515,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2333,
+          "replacements": 0,
+          "similarity": 0.70923515,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 577,
+          "replacements": 0,
+          "similarity": 0.45302142,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 577,
+          "replacements": 0,
+          "similarity": 0.45302142,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 636,
+          "replacements": 1,
+          "similarity": 0.47670805,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 636,
+          "replacements": 1,
+          "similarity": 0.47670805,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1034,
+          "replacements": 0,
+          "similarity": 0.43623168,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 928,
+          "replacements": 1,
+          "similarity": 0.42373722,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1034,
+          "replacements": 0,
+          "similarity": 0.43623168,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1034,
+          "replacements": 0,
+          "similarity": 0.43623168,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 598,
+          "replacements": 0,
+          "similarity": 0.44192542,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 598,
+          "replacements": 0,
+          "similarity": 0.44192542,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 565,
+          "replacements": 1,
+          "similarity": 0.42388835,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 565,
+          "replacements": 1,
+          "similarity": 0.42388835,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 618,
+          "replacements": 0,
+          "similarity": 0.47284787,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 618,
+          "replacements": 0,
+          "similarity": 0.47284787,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 618,
+          "replacements": 0,
+          "similarity": 0.47284787,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 618,
+          "replacements": 0,
+          "similarity": 0.47284787,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 641,
+          "replacements": 0,
+          "similarity": 0.42572725,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 641,
+          "replacements": 0,
+          "similarity": 0.42572725,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 641,
+          "replacements": 0,
+          "similarity": 0.42572725,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 641,
+          "replacements": 0,
+          "similarity": 0.42572725,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 562,
+          "replacements": 0,
+          "similarity": 0.50838805,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 562,
+          "replacements": 0,
+          "similarity": 0.50838805,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 562,
+          "replacements": 0,
+          "similarity": 0.50838805,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 548,
+          "replacements": 1,
+          "similarity": 0.4871347,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 605,
+          "replacements": 0,
+          "similarity": 0.5243189,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 547,
+          "replacements": 1,
+          "similarity": 0.47418246,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 605,
+          "replacements": 0,
+          "similarity": 0.5243189,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 605,
+          "replacements": 0,
+          "similarity": 0.5243189,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 215,
+      "need": 3,
+      "gold": 4,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2472,
+          "replacements": 0,
+          "similarity": 0.70225718,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2472,
+          "replacements": 0,
+          "similarity": 0.70225718,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2472,
+          "replacements": 0,
+          "similarity": 0.70225718,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2472,
+          "replacements": 0,
+          "similarity": 0.70225718,
+          "full": 0,
+          "any": 0
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 9,
+      "available": 9,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2295,
+          "replacements": 0,
+          "similarity": 0.7095431,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2295,
+          "replacements": 0,
+          "similarity": 0.7095431,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2295,
+          "replacements": 0,
+          "similarity": 0.7095431,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2295,
+          "replacements": 0,
+          "similarity": 0.7095431,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 638,
+          "replacements": 0,
+          "similarity": 0.57420369,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 638,
+          "replacements": 0,
+          "similarity": 0.57420369,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 620,
+          "replacements": 1,
+          "similarity": 0.6267188,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 638,
+          "replacements": 0,
+          "similarity": 0.57420369,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 832,
+          "replacements": 0,
+          "similarity": 0.73326405,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 832,
+          "replacements": 0,
+          "similarity": 0.73326405,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 832,
+          "replacements": 0,
+          "similarity": 0.73326405,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 832,
+          "replacements": 0,
+          "similarity": 0.73326405,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 385,
+          "replacements": 0,
+          "similarity": 0.37037932,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 385,
+          "replacements": 0,
+          "similarity": 0.37037932,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 420,
+          "replacements": 1,
+          "similarity": 0.3709839,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 385,
+          "replacements": 0,
+          "similarity": 0.37037932,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 890,
+          "replacements": 0,
+          "similarity": 0.47792118,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 819,
+          "replacements": 1,
+          "similarity": 0.45941515,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 890,
+          "replacements": 0,
+          "similarity": 0.47792118,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 819,
+          "replacements": 1,
+          "similarity": 0.45941515,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 489,
+          "replacements": 0,
+          "similarity": 0.42763608,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 489,
+          "replacements": 0,
+          "similarity": 0.42763608,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 489,
+          "replacements": 0,
+          "similarity": 0.42763608,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 489,
+          "replacements": 0,
+          "similarity": 0.42763608,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 434,
+          "replacements": 0,
+          "similarity": 0.45878692,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 434,
+          "replacements": 0,
+          "similarity": 0.45878692,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 434,
+          "replacements": 0,
+          "similarity": 0.45878692,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 434,
+          "replacements": 0,
+          "similarity": 0.45878692,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 7,
+      "available": 7,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2487,
+          "replacements": 0,
+          "similarity": 0.74202751,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2487,
+          "replacements": 0,
+          "similarity": 0.74202751,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2487,
+          "replacements": 0,
+          "similarity": 0.74202751,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2487,
+          "replacements": 0,
+          "similarity": 0.74202751,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 92,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2402,
+          "replacements": 0,
+          "similarity": 0.70044267,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2402,
+          "replacements": 0,
+          "similarity": 0.70044267,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2394,
+          "replacements": 1,
+          "similarity": 0.69090673,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2402,
+          "replacements": 0,
+          "similarity": 0.70044267,
+          "full": 0,
+          "any": 0
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1004,
+          "replacements": 0,
+          "similarity": 0.59901721,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1004,
+          "replacements": 0,
+          "similarity": 0.59901721,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1004,
+          "replacements": 0,
+          "similarity": 0.59901721,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1004,
+          "replacements": 0,
+          "similarity": 0.59901721,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 635,
+          "replacements": 0,
+          "similarity": 0.49923287,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 635,
+          "replacements": 0,
+          "similarity": 0.49923287,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 635,
+          "replacements": 0,
+          "similarity": 0.49923287,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 635,
+          "replacements": 0,
+          "similarity": 0.49923287,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 699,
+          "replacements": 0,
+          "similarity": 0.38128876,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 699,
+          "replacements": 0,
+          "similarity": 0.38128876,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 699,
+          "replacements": 0,
+          "similarity": 0.38128876,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 699,
+          "replacements": 0,
+          "similarity": 0.38128876,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 9,
+      "available": 9,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1750,
+          "replacements": 0,
+          "similarity": 0.64073307,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1750,
+          "replacements": 0,
+          "similarity": 0.64073307,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1750,
+          "replacements": 0,
+          "similarity": 0.64073307,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1750,
+          "replacements": 0,
+          "similarity": 0.64073307,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 910,
+          "replacements": 0,
+          "similarity": 0.52792361,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 910,
+          "replacements": 0,
+          "similarity": 0.52792361,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1118,
+          "replacements": 1,
+          "similarity": 0.62753427,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 910,
+          "replacements": 0,
+          "similarity": 0.52792361,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 857,
+          "replacements": 0,
+          "similarity": 0.38083842,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 857,
+          "replacements": 0,
+          "similarity": 0.38083842,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 857,
+          "replacements": 0,
+          "similarity": 0.38083842,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 857,
+          "replacements": 0,
+          "similarity": 0.38083842,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 449,
+          "replacements": 0,
+          "similarity": 0.41603622,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 449,
+          "replacements": 0,
+          "similarity": 0.41603622,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 310,
+          "replacements": 1,
+          "similarity": 0.45149694,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 310,
+          "replacements": 1,
+          "similarity": 0.45149694,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 669,
+          "replacements": 0,
+          "similarity": 0.38648581,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 539,
+          "replacements": 1,
+          "similarity": 0.36007456,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 669,
+          "replacements": 0,
+          "similarity": 0.38648581,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 669,
+          "replacements": 0,
+          "similarity": 0.38648581,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 12,
+      "available": 12,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2359,
+          "replacements": 0,
+          "similarity": 0.75737919,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2359,
+          "replacements": 0,
+          "similarity": 0.75737919,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2359,
+          "replacements": 0,
+          "similarity": 0.75737919,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2359,
+          "replacements": 0,
+          "similarity": 0.75737919,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 459,
+          "replacements": 0,
+          "similarity": 0.37296144,
+          "full": 4,
+          "any": 4
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 459,
+          "replacements": 0,
+          "similarity": 0.37296144,
+          "full": 4,
+          "any": 4
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 593,
+          "replacements": 1,
+          "similarity": 0.36610238,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 459,
+          "replacements": 0,
+          "similarity": 0.37296144,
+          "full": 4,
+          "any": 4
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 772,
+          "replacements": 0,
+          "similarity": 0.32712686,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 772,
+          "replacements": 0,
+          "similarity": 0.32712686,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 772,
+          "replacements": 0,
+          "similarity": 0.32712686,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 772,
+          "replacements": 0,
+          "similarity": 0.32712686,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 514,
+          "replacements": 0,
+          "similarity": 0.39144826,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 514,
+          "replacements": 0,
+          "similarity": 0.39144826,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 695,
+          "replacements": 1,
+          "similarity": 0.40101749,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 514,
+          "replacements": 0,
+          "similarity": 0.39144826,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 683,
+          "replacements": 0,
+          "similarity": 0.36282836,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 683,
+          "replacements": 0,
+          "similarity": 0.36282836,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 751,
+          "replacements": 2,
+          "similarity": 0.47430977,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 683,
+          "replacements": 0,
+          "similarity": 0.36282836,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 782,
+          "replacements": 0,
+          "similarity": 0.46735515,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 721,
+          "replacements": 1,
+          "similarity": 0.41826532,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 782,
+          "replacements": 0,
+          "similarity": 0.46735515,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 782,
+          "replacements": 0,
+          "similarity": 0.46735515,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 889,
+          "replacements": 0,
+          "similarity": 0.51817091,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 889,
+          "replacements": 0,
+          "similarity": 0.51817091,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 889,
+          "replacements": 0,
+          "similarity": 0.51817091,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 889,
+          "replacements": 0,
+          "similarity": 0.51817091,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 499,
+          "replacements": 0,
+          "similarity": 0.47848313,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 499,
+          "replacements": 0,
+          "similarity": 0.47848313,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 549,
+          "replacements": 1,
+          "similarity": 0.51774053,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 549,
+          "replacements": 1,
+          "similarity": 0.51774053,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 0,
+          "similarity": 0.53416998,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 0,
+          "similarity": 0.53416998,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 0,
+          "similarity": 0.53416998,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 743,
+          "replacements": 0,
+          "similarity": 0.53416998,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 685,
+          "replacements": 0,
+          "similarity": 0.59802343,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 685,
+          "replacements": 0,
+          "similarity": 0.59802343,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 685,
+          "replacements": 0,
+          "similarity": 0.59802343,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 685,
+          "replacements": 0,
+          "similarity": 0.59802343,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 572,
+          "replacements": 0,
+          "similarity": 0.51716842,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 572,
+          "replacements": 0,
+          "similarity": 0.51716842,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 572,
+          "replacements": 0,
+          "similarity": 0.51716842,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 572,
+          "replacements": 0,
+          "similarity": 0.51716842,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 190,
+      "need": 7,
+      "gold": 9,
+      "pool_full": 8,
+      "pool_best5": 7,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2343,
+          "replacements": 0,
+          "similarity": 0.65593531,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2425,
+          "replacements": 1,
+          "similarity": 0.61068952,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2343,
+          "replacements": 0,
+          "similarity": 0.65593531,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2343,
+          "replacements": 0,
+          "similarity": 0.65593531,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 659,
+          "replacements": 0,
+          "similarity": 0.5134536,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 659,
+          "replacements": 0,
+          "similarity": 0.5134536,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 683,
+          "replacements": 1,
+          "similarity": 0.50937536,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 659,
+          "replacements": 0,
+          "similarity": 0.5134536,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 38,
+      "available": 38,
+      "need": 3,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2270,
+          "replacements": 0,
+          "similarity": 0.75249926,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2270,
+          "replacements": 0,
+          "similarity": 0.75249926,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2267,
+          "replacements": 1,
+          "similarity": 0.76707752,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2267,
+          "replacements": 1,
+          "similarity": 0.76707752,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 494,
+          "replacements": 0,
+          "similarity": 0.43330397,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 503,
+          "replacements": 1,
+          "similarity": 0.44600849,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 494,
+          "replacements": 0,
+          "similarity": 0.43330397,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 495,
+          "replacements": 1,
+          "similarity": 0.43046811,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 611,
+          "replacements": 0,
+          "similarity": 0.49762318,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 611,
+          "replacements": 0,
+          "similarity": 0.49762318,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 611,
+          "replacements": 0,
+          "similarity": 0.49762318,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 611,
+          "replacements": 0,
+          "similarity": 0.49762318,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 667,
+          "replacements": 0,
+          "similarity": 0.43088949,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 667,
+          "replacements": 0,
+          "similarity": 0.43088949,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 741,
+          "replacements": 1,
+          "similarity": 0.53131976,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 667,
+          "replacements": 0,
+          "similarity": 0.43088949,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 916,
+          "replacements": 0,
+          "similarity": 0.41579733,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 916,
+          "replacements": 0,
+          "similarity": 0.41579733,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 916,
+          "replacements": 0,
+          "similarity": 0.41579733,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 916,
+          "replacements": 0,
+          "similarity": 0.41579733,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 717,
+          "replacements": 0,
+          "similarity": 0.40897128,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 717,
+          "replacements": 0,
+          "similarity": 0.40897128,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 717,
+          "replacements": 0,
+          "similarity": 0.40897128,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 717,
+          "replacements": 0,
+          "similarity": 0.40897128,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 710,
+          "replacements": 0,
+          "similarity": 0.35818174,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 710,
+          "replacements": 0,
+          "similarity": 0.35818174,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 710,
+          "replacements": 0,
+          "similarity": 0.35818174,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 710,
+          "replacements": 0,
+          "similarity": 0.35818174,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 864,
+          "replacements": 0,
+          "similarity": 0.69244523,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 864,
+          "replacements": 0,
+          "similarity": 0.69244523,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 864,
+          "replacements": 0,
+          "similarity": 0.69244523,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 864,
+          "replacements": 0,
+          "similarity": 0.69244523,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 623,
+          "replacements": 0,
+          "similarity": 0.36022352,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 623,
+          "replacements": 0,
+          "similarity": 0.36022352,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 623,
+          "replacements": 0,
+          "similarity": 0.36022352,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 623,
+          "replacements": 0,
+          "similarity": 0.36022352,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 381,
+          "replacements": 0,
+          "similarity": 0.40721264,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 402,
+          "replacements": 1,
+          "similarity": 0.34887679,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 392,
+          "replacements": 1,
+          "similarity": 0.49540223,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 414,
+          "replacements": 1,
+          "similarity": 0.41957021,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 751,
+          "replacements": 0,
+          "similarity": 0.43729185,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 751,
+          "replacements": 0,
+          "similarity": 0.43729185,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 775,
+          "replacements": 1,
+          "similarity": 0.52211923,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 751,
+          "replacements": 0,
+          "similarity": 0.43729185,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1121,
+          "replacements": 0,
+          "similarity": 0.6798407,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1121,
+          "replacements": 0,
+          "similarity": 0.6798407,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1121,
+          "replacements": 0,
+          "similarity": 0.6798407,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1121,
+          "replacements": 0,
+          "similarity": 0.6798407,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 67,
+      "need": 2,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2411,
+          "replacements": 0,
+          "similarity": 0.71660792,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2411,
+          "replacements": 0,
+          "similarity": 0.71660792,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2411,
+          "replacements": 0,
+          "similarity": 0.71660792,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2411,
+          "replacements": 0,
+          "similarity": 0.71660792,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 67,
+      "need": 2,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2410,
+          "replacements": 0,
+          "similarity": 0.72423867,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2410,
+          "replacements": 0,
+          "similarity": 0.72423867,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2410,
+          "replacements": 0,
+          "similarity": 0.72423867,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2410,
+          "replacements": 0,
+          "similarity": 0.72423867,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 717,
+          "replacements": 0,
+          "similarity": 0.86125001,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 717,
+          "replacements": 0,
+          "similarity": 0.86125001,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 717,
+          "replacements": 0,
+          "similarity": 0.86125001,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 717,
+          "replacements": 0,
+          "similarity": 0.86125001,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 610,
+          "replacements": 0,
+          "similarity": 0.47159152,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 610,
+          "replacements": 0,
+          "similarity": 0.47159152,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 610,
+          "replacements": 0,
+          "similarity": 0.47159152,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 610,
+          "replacements": 0,
+          "similarity": 0.47159152,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 649,
+          "replacements": 0,
+          "similarity": 0.68053956,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 660,
+          "replacements": 1,
+          "similarity": 0.61738543,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 654,
+          "replacements": 1,
+          "similarity": 0.74560794,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 611,
+          "replacements": 1,
+          "similarity": 0.67618478,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 768,
+          "replacements": 0,
+          "similarity": 0.4558015,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 768,
+          "replacements": 0,
+          "similarity": 0.4558015,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 768,
+          "replacements": 0,
+          "similarity": 0.4558015,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 768,
+          "replacements": 0,
+          "similarity": 0.4558015,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 19,
+      "available": 19,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2534,
+          "replacements": 0,
+          "similarity": 0.70221877,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2534,
+          "replacements": 0,
+          "similarity": 0.70221877,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2534,
+          "replacements": 0,
+          "similarity": 0.70221877,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2534,
+          "replacements": 0,
+          "similarity": 0.70221877,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 886,
+          "replacements": 0,
+          "similarity": 0.56974235,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 886,
+          "replacements": 0,
+          "similarity": 0.56974235,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 892,
+          "replacements": 1,
+          "similarity": 0.67618614,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 892,
+          "replacements": 1,
+          "similarity": 0.67618614,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 630,
+          "replacements": 0,
+          "similarity": 0.43552912,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 630,
+          "replacements": 0,
+          "similarity": 0.43552912,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 630,
+          "replacements": 0,
+          "similarity": 0.43552912,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 630,
+          "replacements": 0,
+          "similarity": 0.43552912,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 662,
+          "replacements": 0,
+          "similarity": 0.35176734,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 662,
+          "replacements": 0,
+          "similarity": 0.35176734,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 632,
+          "replacements": 1,
+          "similarity": 0.40457383,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 662,
+          "replacements": 0,
+          "similarity": 0.35176734,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 438,
+          "replacements": 0,
+          "similarity": 0.43655523,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 652,
+          "replacements": 1,
+          "similarity": 0.40064721,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 438,
+          "replacements": 0,
+          "similarity": 0.43655523,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 501,
+          "replacements": 1,
+          "similarity": 0.46347803,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 616,
+          "replacements": 0,
+          "similarity": 0.57165079,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 616,
+          "replacements": 0,
+          "similarity": 0.57165079,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 616,
+          "replacements": 0,
+          "similarity": 0.57165079,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 616,
+          "replacements": 0,
+          "similarity": 0.57165079,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1031,
+          "replacements": 0,
+          "similarity": 0.48959557,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1135,
+          "replacements": 1,
+          "similarity": 0.51003632,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1031,
+          "replacements": 0,
+          "similarity": 0.48959557,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1031,
+          "replacements": 0,
+          "similarity": 0.48959557,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 218,
+      "need": 6,
+      "gold": 7,
+      "pool_full": 7,
+      "pool_best5": 6,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2209,
+          "replacements": 0,
+          "similarity": 0.63516379,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2214,
+          "replacements": 1,
+          "similarity": 0.63191199,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2209,
+          "replacements": 0,
+          "similarity": 0.63516379,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2209,
+          "replacements": 0,
+          "similarity": 0.63516379,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 748,
+          "replacements": 0,
+          "similarity": 0.33375339,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 748,
+          "replacements": 0,
+          "similarity": 0.33375339,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 748,
+          "replacements": 0,
+          "similarity": 0.33375339,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 748,
+          "replacements": 0,
+          "similarity": 0.33375339,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 152,
+      "need": 3,
+      "gold": 7,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2433,
+          "replacements": 0,
+          "similarity": 0.79001507,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2433,
+          "replacements": 0,
+          "similarity": 0.79001507,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2433,
+          "replacements": 0,
+          "similarity": 0.79001507,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2433,
+          "replacements": 0,
+          "similarity": 0.79001507,
+          "full": 0,
+          "any": 0
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 708,
+          "replacements": 0,
+          "similarity": 0.4520613,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 708,
+          "replacements": 0,
+          "similarity": 0.4520613,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 667,
+          "replacements": 1,
+          "similarity": 0.5337168,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 639,
+          "replacements": 1,
+          "similarity": 0.42693644,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 705,
+          "replacements": 0,
+          "similarity": 0.37858119,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 705,
+          "replacements": 0,
+          "similarity": 0.37858119,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 705,
+          "replacements": 0,
+          "similarity": 0.37858119,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 705,
+          "replacements": 0,
+          "similarity": 0.37858119,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 876,
+          "replacements": 0,
+          "similarity": 0.4090313,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 662,
+          "replacements": 1,
+          "similarity": 0.41174492,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 876,
+          "replacements": 0,
+          "similarity": 0.4090313,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 662,
+          "replacements": 1,
+          "similarity": 0.41174492,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 725,
+          "replacements": 0,
+          "similarity": 0.57276038,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 725,
+          "replacements": 0,
+          "similarity": 0.57276038,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 857,
+          "replacements": 1,
+          "similarity": 0.66418189,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 857,
+          "replacements": 1,
+          "similarity": 0.66418189,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 20,
+      "available": 20,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2511,
+          "replacements": 0,
+          "similarity": 0.67373297,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2511,
+          "replacements": 0,
+          "similarity": 0.67373297,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2511,
+          "replacements": 0,
+          "similarity": 0.67373297,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2511,
+          "replacements": 0,
+          "similarity": 0.67373297,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 521,
+          "replacements": 0,
+          "similarity": 0.38364116,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 521,
+          "replacements": 0,
+          "similarity": 0.38364116,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 521,
+          "replacements": 0,
+          "similarity": 0.38364116,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 521,
+          "replacements": 0,
+          "similarity": 0.38364116,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 145,
+      "need": 5,
+      "gold": 6,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2472,
+          "replacements": 0,
+          "similarity": 0.69573356,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2463,
+          "replacements": 1,
+          "similarity": 0.66688885,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2472,
+          "replacements": 0,
+          "similarity": 0.69573356,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2472,
+          "replacements": 0,
+          "similarity": 0.69573356,
+          "full": 0,
+          "any": 0
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 215,
+      "need": 5,
+      "gold": 6,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2481,
+          "replacements": 0,
+          "similarity": 0.70898752,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2481,
+          "replacements": 0,
+          "similarity": 0.70898752,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2481,
+          "replacements": 0,
+          "similarity": 0.70898752,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2481,
+          "replacements": 0,
+          "similarity": 0.70898752,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 623,
+          "replacements": 0,
+          "similarity": 0.4308992,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 623,
+          "replacements": 0,
+          "similarity": 0.4308992,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 623,
+          "replacements": 0,
+          "similarity": 0.4308992,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 623,
+          "replacements": 0,
+          "similarity": 0.4308992,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1383,
+          "replacements": 0,
+          "similarity": 0.4234241,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1383,
+          "replacements": 0,
+          "similarity": 0.4234241,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1383,
+          "replacements": 0,
+          "similarity": 0.4234241,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1383,
+          "replacements": 0,
+          "similarity": 0.4234241,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 265,
+      "need": 13,
+      "gold": 16,
+      "pool_full": 5,
+      "pool_best5": 5,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2381,
+          "replacements": 0,
+          "similarity": 0.67408296,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2381,
+          "replacements": 0,
+          "similarity": 0.67408296,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2375,
+          "replacements": 1,
+          "similarity": 0.69401041,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2381,
+          "replacements": 0,
+          "similarity": 0.67408296,
+          "full": 0,
+          "any": 0
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 190,
+      "need": 3,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2282,
+          "replacements": 0,
+          "similarity": 0.67991186,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2282,
+          "replacements": 0,
+          "similarity": 0.67991186,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2330,
+          "replacements": 1,
+          "similarity": 0.71907148,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2330,
+          "replacements": 1,
+          "similarity": 0.71907148,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 647,
+          "replacements": 0,
+          "similarity": 0.48948636,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 647,
+          "replacements": 0,
+          "similarity": 0.48948636,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 647,
+          "replacements": 0,
+          "similarity": 0.48948636,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 647,
+          "replacements": 0,
+          "similarity": 0.48948636,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 949,
+          "replacements": 0,
+          "similarity": 0.51057049,
+          "full": 3,
+          "any": 3
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 949,
+          "replacements": 0,
+          "similarity": 0.51057049,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 949,
+          "replacements": 0,
+          "similarity": 0.51057049,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 949,
+          "replacements": 0,
+          "similarity": 0.51057049,
+          "full": 3,
+          "any": 3
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 568,
+          "replacements": 0,
+          "similarity": 0.50691123,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 771,
+          "replacements": 1,
+          "similarity": 0.47723329,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 568,
+          "replacements": 0,
+          "similarity": 0.50691123,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 568,
+          "replacements": 0,
+          "similarity": 0.50691123,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "pool": 20,
+      "available": 20,
+      "need": 3,
+      "gold": 3,
+      "pool_full": 3,
+      "pool_best5": 3,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 940,
+          "replacements": 0,
+          "similarity": 0.43772915,
+          "full": 1,
+          "any": 1
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 940,
+          "replacements": 0,
+          "similarity": 0.43772915,
+          "full": 1,
+          "any": 1
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 907,
+          "replacements": 1,
+          "similarity": 0.44559413,
+          "full": 1,
+          "any": 1
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 940,
+          "replacements": 0,
+          "similarity": 0.43772915,
+          "full": 1,
+          "any": 1
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "pool": 20,
+      "available": 20,
+      "need": null,
+      "gold": null,
+      "pool_full": null,
+      "pool_best5": null,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2466,
+          "replacements": 0,
+          "similarity": 0.63206674,
+          "full": null,
+          "any": null
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2466,
+          "replacements": 0,
+          "similarity": 0.63206674,
+          "full": null,
+          "any": null
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2466,
+          "replacements": 0,
+          "similarity": 0.63206674,
+          "full": null,
+          "any": null
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2466,
+          "replacements": 0,
+          "similarity": 0.63206674,
+          "full": null,
+          "any": null
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "pool": 20,
+      "available": 20,
+      "need": 2,
+      "gold": 2,
+      "pool_full": 2,
+      "pool_best5": 2,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 736,
+          "replacements": 0,
+          "similarity": 0.39033246,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 736,
+          "replacements": 0,
+          "similarity": 0.39033246,
+          "full": 2,
+          "any": 2
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 609,
+          "replacements": 1,
+          "similarity": 0.4168763,
+          "full": 2,
+          "any": 2
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 736,
+          "replacements": 0,
+          "similarity": 0.39033246,
+          "full": 2,
+          "any": 2
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "pool": 50,
+      "available": 206,
+      "need": 5,
+      "gold": 8,
+      "pool_full": 1,
+      "pool_best5": 1,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 2384,
+          "replacements": 0,
+          "similarity": 0.69186646,
+          "full": 0,
+          "any": 0
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 2378,
+          "replacements": 1,
+          "similarity": 0.68275568,
+          "full": 0,
+          "any": 0
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 2384,
+          "replacements": 0,
+          "similarity": 0.69186646,
+          "full": 0,
+          "any": 0
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 2384,
+          "replacements": 0,
+          "similarity": 0.69186646,
+          "full": 0,
+          "any": 0
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "pool": 20,
+      "available": 20,
+      "need": 4,
+      "gold": 4,
+      "pool_full": 4,
+      "pool_best5": 4,
+      "methods": {
+        "C": {
+          "selected": 5,
+          "tokens": 1165,
+          "replacements": 0,
+          "similarity": 0.43004471,
+          "full": 2,
+          "any": 2
+        },
+        "diverse": {
+          "selected": 5,
+          "tokens": 1156,
+          "replacements": 1,
+          "similarity": 0.37614373,
+          "full": 3,
+          "any": 3
+        },
+        "near": {
+          "selected": 5,
+          "tokens": 1298,
+          "replacements": 1,
+          "similarity": 0.47283409,
+          "full": 3,
+          "any": 3
+        },
+        "bridge": {
+          "selected": 5,
+          "tokens": 1165,
+          "replacements": 0,
+          "similarity": 0.43004471,
+          "full": 2,
+          "any": 2
+        }
+      }
+    }
+  ],
+  "summary": {
+    "detectiveqa": {
+      "n": 20,
+      "pool_mean": 47.3,
+      "all_blocks_in_pool": 2,
+      "methods": {
+        "C": {
+          "mean_selected": 5,
+          "mean_tokens": 2384.25,
+          "changed_sets": 0,
+          "replaced_blocks": 0,
+          "mean_cosine": 0.70591648,
+          "recall": 0.36936508,
+          "any_recall": 0.36936508,
+          "complete": 3,
+          "net_vs_C": 0.0,
+          "gain": 0,
+          "tie": 20,
+          "loss": 0,
+          "lost_complete": 0,
+          "added_complete": 0
+        },
+        "diverse": {
+          "mean_selected": 5,
+          "mean_tokens": 2387.85,
+          "changed_sets": 4,
+          "replaced_blocks": 4,
+          "mean_cosine": 0.70159383,
+          "recall": 0.36222222,
+          "any_recall": 0.36222222,
+          "complete": 3,
+          "net_vs_C": -0.00714286,
+          "gain": 0,
+          "tie": 19,
+          "loss": 1,
+          "lost_complete": 0,
+          "added_complete": 0
+        },
+        "near": {
+          "mean_selected": 5,
+          "mean_tokens": 2385.8,
+          "changed_sets": 4,
+          "replaced_blocks": 4,
+          "mean_cosine": 0.70912295,
+          "recall": 0.36936508,
+          "any_recall": 0.36936508,
+          "complete": 3,
+          "net_vs_C": 0.0,
+          "gain": 0,
+          "tie": 20,
+          "loss": 0,
+          "lost_complete": 0,
+          "added_complete": 0
+        },
+        "bridge": {
+          "mean_selected": 5,
+          "mean_tokens": 2386.5,
+          "changed_sets": 2,
+          "replaced_blocks": 2,
+          "mean_cosine": 0.70860338,
+          "recall": 0.36936508,
+          "any_recall": 0.36936508,
+          "complete": 3,
+          "net_vs_C": 0.0,
+          "gain": 0,
+          "tie": 20,
+          "loss": 0,
+          "lost_complete": 0,
+          "added_complete": 0
+        }
+      },
+      "pool_recall": 0.79143849,
+      "best_possible_at_five_in_pool": 0.77874008,
+      "all_gold_within_pool": 10,
+      "all_fit_in_five": 17,
+      "all_fit_in_five_from_pool": 9
+    },
+    "musique_new": {
+      "n": 100,
+      "pool_mean": 20,
+      "all_blocks_in_pool": 100,
+      "methods": {
+        "C": {
+          "mean_selected": 5,
+          "mean_tokens": 719.39,
+          "changed_sets": 0,
+          "replaced_blocks": 0,
+          "mean_cosine": 0.47740405,
+          "recall": 0.79583333,
+          "any_recall": 0.79583333,
+          "complete": 58,
+          "net_vs_C": 0.0,
+          "gain": 0,
+          "tie": 100,
+          "loss": 0,
+          "lost_complete": 0,
+          "added_complete": 0
+        },
+        "diverse": {
+          "mean_selected": 5,
+          "mean_tokens": 718.62,
+          "changed_sets": 24,
+          "replaced_blocks": 24,
+          "mean_cosine": 0.4713442,
+          "recall": 0.79,
+          "any_recall": 0.79,
+          "complete": 55,
+          "net_vs_C": -0.00583333,
+          "gain": 3,
+          "tie": 92,
+          "loss": 5,
+          "lost_complete": 4,
+          "added_complete": 1,
+          "paired_bootstrap_95": [
+            -0.02833333,
+            0.01666667
+          ]
+        },
+        "near": {
+          "mean_selected": 5,
+          "mean_tokens": 729.3,
+          "changed_sets": 32,
+          "replaced_blocks": 34,
+          "mean_cosine": 0.49165606,
+          "recall": 0.7925,
+          "any_recall": 0.7925,
+          "complete": 57,
+          "net_vs_C": -0.00333333,
+          "gain": 5,
+          "tie": 88,
+          "loss": 7,
+          "lost_complete": 5,
+          "added_complete": 4,
+          "paired_bootstrap_95": [
+            -0.03166667,
+            0.025
+          ]
+        },
+        "bridge": {
+          "mean_selected": 5,
+          "mean_tokens": 722.05,
+          "changed_sets": 22,
+          "replaced_blocks": 22,
+          "mean_cosine": 0.48144876,
+          "recall": 0.79833333,
+          "any_recall": 0.79833333,
+          "complete": 58,
+          "net_vs_C": 0.0025,
+          "gain": 3,
+          "tie": 94,
+          "loss": 3,
+          "lost_complete": 2,
+          "added_complete": 2,
+          "paired_bootstrap_95": [
+            -0.02,
+            0.025
+          ]
+        }
+      },
+      "pool_recall": 1.0,
+      "best_possible_at_five_in_pool": 1.0,
+      "all_gold_within_pool": 100,
+      "all_fit_in_five": 100,
+      "all_fit_in_five_from_pool": 100,
+      "by_hops": {
+        "2": {
+          "n": 64,
+          "pool_mean": 20,
+          "all_blocks_in_pool": 64,
+          "methods": {
+            "C": {
+              "mean_selected": 5,
+              "mean_tokens": 691.171875,
+              "changed_sets": 0,
+              "replaced_blocks": 0,
+              "mean_cosine": 0.48169712,
+              "recall": 0.828125,
+              "any_recall": 0.828125,
+              "complete": 44,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 64,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "diverse": {
+              "mean_selected": 5,
+              "mean_tokens": 692.4375,
+              "changed_sets": 13,
+              "replaced_blocks": 13,
+              "mean_cosine": 0.47472752,
+              "recall": 0.828125,
+              "any_recall": 0.828125,
+              "complete": 43,
+              "net_vs_C": 0.0,
+              "gain": 2,
+              "tie": 60,
+              "loss": 2,
+              "lost_complete": 2,
+              "added_complete": 1
+            },
+            "near": {
+              "mean_selected": 5,
+              "mean_tokens": 695.34375,
+              "changed_sets": 23,
+              "replaced_blocks": 24,
+              "mean_cosine": 0.49793645,
+              "recall": 0.8359375,
+              "any_recall": 0.8359375,
+              "complete": 45,
+              "net_vs_C": 0.0078125,
+              "gain": 4,
+              "tie": 57,
+              "loss": 3,
+              "lost_complete": 3,
+              "added_complete": 4
+            },
+            "bridge": {
+              "mean_selected": 5,
+              "mean_tokens": 694.4375,
+              "changed_sets": 16,
+              "replaced_blocks": 16,
+              "mean_cosine": 0.48765053,
+              "recall": 0.8359375,
+              "any_recall": 0.8359375,
+              "complete": 44,
+              "net_vs_C": 0.0078125,
+              "gain": 3,
+              "tie": 59,
+              "loss": 2,
+              "lost_complete": 2,
+              "added_complete": 2
+            }
+          },
+          "pool_recall": 1.0,
+          "best_possible_at_five_in_pool": 1.0,
+          "all_gold_within_pool": 64,
+          "all_fit_in_five": 64,
+          "all_fit_in_five_from_pool": 64
+        },
+        "3": {
+          "n": 24,
+          "pool_mean": 20,
+          "all_blocks_in_pool": 24,
+          "methods": {
+            "C": {
+              "mean_selected": 5,
+              "mean_tokens": 749.08333333,
+              "changed_sets": 0,
+              "replaced_blocks": 0,
+              "mean_cosine": 0.48698334,
+              "recall": 0.76388889,
+              "any_recall": 0.76388889,
+              "complete": 11,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 24,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "diverse": {
+              "mean_selected": 5,
+              "mean_tokens": 734.04166667,
+              "changed_sets": 6,
+              "replaced_blocks": 6,
+              "mean_cosine": 0.48457699,
+              "recall": 0.75,
+              "any_recall": 0.75,
+              "complete": 10,
+              "net_vs_C": -0.01388889,
+              "gain": 0,
+              "tie": 23,
+              "loss": 1,
+              "lost_complete": 1,
+              "added_complete": 0
+            },
+            "near": {
+              "mean_selected": 5,
+              "mean_tokens": 746.20833333,
+              "changed_sets": 3,
+              "replaced_blocks": 3,
+              "mean_cosine": 0.49025552,
+              "recall": 0.75,
+              "any_recall": 0.75,
+              "complete": 10,
+              "net_vs_C": -0.01388889,
+              "gain": 0,
+              "tie": 23,
+              "loss": 1,
+              "lost_complete": 1,
+              "added_complete": 0
+            },
+            "bridge": {
+              "mean_selected": 5,
+              "mean_tokens": 738.33333333,
+              "changed_sets": 4,
+              "replaced_blocks": 4,
+              "mean_cosine": 0.48713394,
+              "recall": 0.76388889,
+              "any_recall": 0.76388889,
+              "complete": 11,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 24,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            }
+          },
+          "pool_recall": 1.0,
+          "best_possible_at_five_in_pool": 1.0,
+          "all_gold_within_pool": 24,
+          "all_fit_in_five": 24,
+          "all_fit_in_five_from_pool": 24
+        },
+        "4": {
+          "n": 12,
+          "pool_mean": 20,
+          "all_blocks_in_pool": 12,
+          "methods": {
+            "C": {
+              "mean_selected": 5,
+              "mean_tokens": 810.5,
+              "changed_sets": 0,
+              "replaced_blocks": 0,
+              "mean_cosine": 0.43534914,
+              "recall": 0.6875,
+              "any_recall": 0.6875,
+              "complete": 3,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 12,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "diverse": {
+              "mean_selected": 5,
+              "mean_tokens": 827.41666667,
+              "changed_sets": 5,
+              "replaced_blocks": 5,
+              "mean_cosine": 0.42683421,
+              "recall": 0.66666667,
+              "any_recall": 0.66666667,
+              "complete": 2,
+              "net_vs_C": -0.02083333,
+              "gain": 1,
+              "tie": 9,
+              "loss": 2,
+              "lost_complete": 1,
+              "added_complete": 0
+            },
+            "near": {
+              "mean_selected": 5,
+              "mean_tokens": 876.58333333,
+              "changed_sets": 6,
+              "replaced_blocks": 7,
+              "mean_cosine": 0.4609617,
+              "recall": 0.64583333,
+              "any_recall": 0.64583333,
+              "complete": 2,
+              "net_vs_C": -0.04166667,
+              "gain": 1,
+              "tie": 8,
+              "loss": 3,
+              "lost_complete": 1,
+              "added_complete": 0
+            },
+            "bridge": {
+              "mean_selected": 5,
+              "mean_tokens": 836.75,
+              "changed_sets": 2,
+              "replaced_blocks": 2,
+              "mean_cosine": 0.43700228,
+              "recall": 0.66666667,
+              "any_recall": 0.66666667,
+              "complete": 3,
+              "net_vs_C": -0.02083333,
+              "gain": 0,
+              "tie": 11,
+              "loss": 1,
+              "lost_complete": 0,
+              "added_complete": 0
+            }
+          },
+          "pool_recall": 1.0,
+          "best_possible_at_five_in_pool": 1.0,
+          "all_gold_within_pool": 12,
+          "all_fit_in_five": 12,
+          "all_fit_in_five_from_pool": 12
+        }
+      }
+    },
+    "musique_pilot": {
+      "n": 24,
+      "pool_mean": 20,
+      "all_blocks_in_pool": 24,
+      "methods": {
+        "C": {
+          "mean_selected": 5,
+          "mean_tokens": 694.125,
+          "changed_sets": 0,
+          "replaced_blocks": 0,
+          "mean_cosine": 0.42636007,
+          "recall": 0.77430556,
+          "any_recall": 0.77430556,
+          "complete": 9,
+          "net_vs_C": 0.0,
+          "gain": 0,
+          "tie": 24,
+          "loss": 0,
+          "lost_complete": 0,
+          "added_complete": 0
+        },
+        "diverse": {
+          "mean_selected": 5,
+          "mean_tokens": 687.16666667,
+          "changed_sets": 2,
+          "replaced_blocks": 2,
+          "mean_cosine": 0.42379406,
+          "recall": 0.77430556,
+          "any_recall": 0.77430556,
+          "complete": 9,
+          "net_vs_C": 0.0,
+          "gain": 0,
+          "tie": 24,
+          "loss": 0,
+          "lost_complete": 0,
+          "added_complete": 0
+        },
+        "near": {
+          "mean_selected": 5,
+          "mean_tokens": 701.45833333,
+          "changed_sets": 7,
+          "replaced_blocks": 7,
+          "mean_cosine": 0.44210256,
+          "recall": 0.76388889,
+          "any_recall": 0.76388889,
+          "complete": 9,
+          "net_vs_C": -0.01041667,
+          "gain": 1,
+          "tie": 21,
+          "loss": 2,
+          "lost_complete": 0,
+          "added_complete": 0
+        },
+        "bridge": {
+          "mean_selected": 5,
+          "mean_tokens": 690.29166667,
+          "changed_sets": 2,
+          "replaced_blocks": 2,
+          "mean_cosine": 0.4252056,
+          "recall": 0.76388889,
+          "any_recall": 0.76388889,
+          "complete": 9,
+          "net_vs_C": -0.01041667,
+          "gain": 0,
+          "tie": 23,
+          "loss": 1,
+          "lost_complete": 0,
+          "added_complete": 0
+        }
+      },
+      "pool_recall": 1.0,
+      "best_possible_at_five_in_pool": 1.0,
+      "all_gold_within_pool": 24,
+      "all_fit_in_five": 24,
+      "all_fit_in_five_from_pool": 24,
+      "by_hops": {
+        "2": {
+          "n": 8,
+          "pool_mean": 20,
+          "all_blocks_in_pool": 8,
+          "methods": {
+            "C": {
+              "mean_selected": 5,
+              "mean_tokens": 743.625,
+              "changed_sets": 0,
+              "replaced_blocks": 0,
+              "mean_cosine": 0.44309341,
+              "recall": 0.875,
+              "any_recall": 0.875,
+              "complete": 6,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "diverse": {
+              "mean_selected": 5,
+              "mean_tokens": 730.375,
+              "changed_sets": 1,
+              "replaced_blocks": 1,
+              "mean_cosine": 0.4415316,
+              "recall": 0.875,
+              "any_recall": 0.875,
+              "complete": 6,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "near": {
+              "mean_selected": 5,
+              "mean_tokens": 735.625,
+              "changed_sets": 2,
+              "replaced_blocks": 2,
+              "mean_cosine": 0.45312286,
+              "recall": 0.875,
+              "any_recall": 0.875,
+              "complete": 6,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "bridge": {
+              "mean_selected": 5,
+              "mean_tokens": 743.625,
+              "changed_sets": 0,
+              "replaced_blocks": 0,
+              "mean_cosine": 0.44309341,
+              "recall": 0.875,
+              "any_recall": 0.875,
+              "complete": 6,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            }
+          },
+          "pool_recall": 1.0,
+          "best_possible_at_five_in_pool": 1.0,
+          "all_gold_within_pool": 8,
+          "all_fit_in_five": 8,
+          "all_fit_in_five_from_pool": 8
+        },
+        "3": {
+          "n": 8,
+          "pool_mean": 20,
+          "all_blocks_in_pool": 8,
+          "methods": {
+            "C": {
+              "mean_selected": 5,
+              "mean_tokens": 638.375,
+              "changed_sets": 0,
+              "replaced_blocks": 0,
+              "mean_cosine": 0.4054091,
+              "recall": 0.79166667,
+              "any_recall": 0.79166667,
+              "complete": 3,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "diverse": {
+              "mean_selected": 5,
+              "mean_tokens": 630.75,
+              "changed_sets": 1,
+              "replaced_blocks": 1,
+              "mean_cosine": 0.39927287,
+              "recall": 0.79166667,
+              "any_recall": 0.79166667,
+              "complete": 3,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "near": {
+              "mean_selected": 5,
+              "mean_tokens": 661,
+              "changed_sets": 1,
+              "replaced_blocks": 1,
+              "mean_cosine": 0.40660525,
+              "recall": 0.79166667,
+              "any_recall": 0.79166667,
+              "complete": 3,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "bridge": {
+              "mean_selected": 5,
+              "mean_tokens": 635.5,
+              "changed_sets": 1,
+              "replaced_blocks": 1,
+              "mean_cosine": 0.40508627,
+              "recall": 0.79166667,
+              "any_recall": 0.79166667,
+              "complete": 3,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            }
+          },
+          "pool_recall": 1.0,
+          "best_possible_at_five_in_pool": 1.0,
+          "all_gold_within_pool": 8,
+          "all_fit_in_five": 8,
+          "all_fit_in_five_from_pool": 8
+        },
+        "4": {
+          "n": 8,
+          "pool_mean": 20,
+          "all_blocks_in_pool": 8,
+          "methods": {
+            "C": {
+              "mean_selected": 5,
+              "mean_tokens": 700.375,
+              "changed_sets": 0,
+              "replaced_blocks": 0,
+              "mean_cosine": 0.43057771,
+              "recall": 0.65625,
+              "any_recall": 0.65625,
+              "complete": 0,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "diverse": {
+              "mean_selected": 5,
+              "mean_tokens": 700.375,
+              "changed_sets": 0,
+              "replaced_blocks": 0,
+              "mean_cosine": 0.43057771,
+              "recall": 0.65625,
+              "any_recall": 0.65625,
+              "complete": 0,
+              "net_vs_C": 0.0,
+              "gain": 0,
+              "tie": 8,
+              "loss": 0,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "near": {
+              "mean_selected": 5,
+              "mean_tokens": 707.75,
+              "changed_sets": 4,
+              "replaced_blocks": 4,
+              "mean_cosine": 0.46657958,
+              "recall": 0.625,
+              "any_recall": 0.625,
+              "complete": 0,
+              "net_vs_C": -0.03125,
+              "gain": 1,
+              "tie": 5,
+              "loss": 2,
+              "lost_complete": 0,
+              "added_complete": 0
+            },
+            "bridge": {
+              "mean_selected": 5,
+              "mean_tokens": 691.75,
+              "changed_sets": 1,
+              "replaced_blocks": 1,
+              "mean_cosine": 0.4274371,
+              "recall": 0.625,
+              "any_recall": 0.625,
+              "complete": 0,
+              "net_vs_C": -0.03125,
+              "gain": 0,
+              "tie": 7,
+              "loss": 1,
+              "lost_complete": 0,
+              "added_complete": 0
+            }
+          },
+          "pool_recall": 1.0,
+          "best_possible_at_five_in_pool": 1.0,
+          "all_gold_within_pool": 8,
+          "all_fit_in_five": 8,
+          "all_fit_in_five_from_pool": 8
+        }
+      }
+    },
+    "quality": {
+      "n": 12,
+      "pool_mean": 15.41666667,
+      "all_blocks_in_pool": 12,
+      "methods": {
+        "C": {
+          "mean_selected": 5,
+          "mean_tokens": 2333.66666667,
+          "changed_sets": 0,
+          "replaced_blocks": 0,
+          "mean_cosine": 0.69620359
+        },
+        "diverse": {
+          "mean_selected": 5,
+          "mean_tokens": 2333.66666667,
+          "changed_sets": 0,
+          "replaced_blocks": 0,
+          "mean_cosine": 0.69620359
+        },
+        "near": {
+          "mean_selected": 5,
+          "mean_tokens": 2334.91666667,
+          "changed_sets": 2,
+          "replaced_blocks": 2,
+          "mean_cosine": 0.70098264
+        },
+        "bridge": {
+          "mean_selected": 5,
+          "mean_tokens": 2334.66666667,
+          "changed_sets": 1,
+          "replaced_blocks": 1,
+          "mean_cosine": 0.69702336
+        }
+      }
+    }
+  }
+}

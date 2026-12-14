@@ -46,12 +46,19 @@ details p{margin-top:9px}
 @media(max-width:480px){#tiles{grid-template-columns:repeat(6,minmax(0,1fr))}#pair{max-width:100%;width:100%;font-size:15px}.panel{gap:12px}.cell{min-height:44px}}
 @media(max-width:365px){#tiles{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media print{section,table,.panel{break-inside:avoid}body{color-scheme:light;font-size:10pt}main{padding:0;width:100%}.cell{min-height:28px}*{print-color-adjust:exact}}
+.trial select{max-width:100%}.trial h3{font-size:19px}.trial p{margin:0}.trial table{margin:0}
+#consequence,#orderline{font-size:clamp(19px,3vw,24px);line-height:1.4;font-weight:650}
+.trialrow{display:grid;grid-template-columns:100px minmax(40px,1fr) 64px;gap:12px;align-items:center;margin:8px 0;font-size:15px}
+.trialrow .track{background:var(--rule);border-radius:4px;overflow:hidden;height:14px}
+.trialrow .volume{background:var(--muted);height:100%}.trialrow:last-child .volume{background:var(--green)}
+.trialrow b{text-align:right}.trialrow:last-child{color:var(--green)}
+@media(max-width:500px){.trial{padding:14px}.trial td,.trial th{padding:6px 3px;font-size:13px;white-space:normal}.trialrow{grid-template-columns:76px minmax(25px,1fr) 55px;gap:7px;font-size:13px}}
 </style>
 </head>
 <body>
 <main>
 <header>
-<div class="row split"><span class="eyebrow">COMP 4221　 /　 DetectiveQA</span><span class="muted">组内讲解 · 建议盲评后阅读</span></div>
+<div class="row split"><span class="eyebrow">COMP 4221　 /　 DetectiveQA</span><span class="muted">组内讲解 · 请在辅助复核后阅读</span></div>
 <h1>从一部长篇小说到五个片段</h1>
 <p class="lead">想象你只能给答题的人五张书摘。先找十张再挑五张，和先找五十张再挑五张，哪一种更能帮他答对？</p>
 <p>我们用同一个模型回答 8 本中文小说里的 44 道四选一题。扩大搜索范围后，更多线索确实进入了候选名单。然而交到模型手里的五个片段，平均只多覆盖了 <strong>0.36 个百分点</strong>的标注线索。</p>
@@ -97,22 +104,54 @@ details p{margin-top:9px}
 </tbody></table>
 <p>双方改的地方完全错开了。这个结果衡量两边判断是否一致，无法决定谁更准确。把编号有误的那条按原请求配回，四项全部一致的比例为 28/36，主要观察不变。</p>
 <p><b>改题库要更小心。</b> 在开发集 20 题上，AI 提议改 3 个答案。照单全收会让同系列模型在指定证据下的成绩从 15/20 升到 18/20，核对后文却发现其中两项与后文冲突。正式抽样的另 20 题中，AI 只判定 6 题能选出唯一答案，均与原答案一致。其他 14 题中，11 题缺信息，3 题有多个合理解释。原答案都保留了。</p>
-<p><b>新的人评要独立做。</b> 预选的 20 道题中，三个系统各答对 14 道。60 份回答里，每份引用的文字都能在原段找到。AI 只认为其中 27 份的引用充分支持结论。你们会在看不到 AI 评分的情况下判断同样的材料，再比较人和 AI 的分歧。新的人评仍待回收。</p>
+<p><b>这一批复核的是回答。</b> 预选 20 题，A、B、C 各有一份回答。60 份回答里的引用都能在原文找到，但独立 AI 评审认为只有 27 份引用充分支撑了结论。即使能逐字找到一句原话，也要看它能否证明答案。</p>
+<p>新安排由一个 Agent 先评 60 条，再把同一份初评交给人和模型分别核查。三个人各负责 20 条，再看 4 条交叉题。总共 60 个主复核结果，另外 12 次确认只用于了解 6 份共同材料上的分歧。<strong>这是 AI 辅助复核，改变了原提案的独立盲评安排。</strong></p>
+<details><summary>复核完再打开 · 两个 AI 复核者的表现</summary>
+<p>本地 Qwen 重看 60 条，21 条的五项判断全部保留。DeepSeek Pro 在事先抽取的 20 条里有 17 条全保留。两者在同一批 20 条上的最终判断只有 9 条五项全相同。判断谁更好，需要独立证据。</p>
+<p>同样这 20 条，未看到初评的 Pro 判断与初评有 9 条完全一致，看到初评的 Pro 有 17 条。初评可能影响判断，两次提示方式也不同。等收到你们的文件后，再统计双方都没改、仅人改、仅 AI 改、双方同改和双方改向不同。</p></details>
 </section>
 <section>
-<div class="eyebrow">05　/　答辩准备</div>
+<div class="eyebrow">05　/　扩展实验 · 本地 Qwen3.5-9B</div>
+<h2>如果替模型补回遗漏的线索，会多答对几题？</h2>
+<p>先从以前没用过的 100 道 MuSiQue 英文多跳开发题开始。这些题的证据都进了候选池，也都能放进五个片段。我们试了四种挑法，保持候选池和模型不变。</p>
+<table><thead><tr><th>挑五段的规则</th><th>证据选全</th><th>答对</th></tr></thead>
+<tbody><tr><td>原来的相关性排序</td><td>58</td><td>37</td></tr>
+<tr><td>减少相似内容</td><td>55</td><td>35</td></tr>
+<tr><td>多选语义相似的段落</td><td>57</td><td>36</td></tr>
+<tr><td>优先连接共同关键词</td><td>58</td><td>35</td></tr></tbody></table>
+<p>简单改规则没有稳定进步。我们就直接做诊断，在同一位置换入漏选的标注段落，或换入另一段长度接近的未标注内容。两组仍然都只给五段。模型没有拿到标准答案。</p>
+<div class="panel trial">
+<div class="row split"><label for="intervention">切换试验样本</label><select id="intervention"><option value="musique_new">新英文多跳题</option><option value="musique_pilot">旧英文多跳题</option><option value="detectiveqa">中文侦探题</option></select></div>
+<div id="consequence" aria-live="polite"></div><div id="trialbars"></div><p id="interpret"></p>
+</div>
+<p>28 道新英文题即使补回证据仍未答对。换成只看标注段落，这 42 题能答对 20 道。模型可能还会受干扰段落影响。实验用到了标注位置，只能诊断潜在收益，真实检索时拿不到这些位置。</p>
+</section>
+<section>
+<div class="eyebrow">06　/　不看标注的选段方法</div>
+<h2>让四个选项分别找证据，会更可靠吗？</h2>
+<p>把同一问题分别配上每个选项，给每个选项留一个最相关的片段。如果重合，剩余位置按原方法补足。我们从 QuALITY 中排除接触过的 17 篇文章，剩下 98 篇各选一题。每题把选项轮换四次，文字材料不变，核对模型是否仍然选同一项内容。</p>
+<div class="panel trial">
+<div class="row split"><label for="ablation">比较哪一组？</label><select id="ablation"><option value="quality">英文 98 题</option><option value="detectiveqa">中文 20 题</option></select></div>
+<div id="orderline"></div>
+<table><thead><tr><th>输入条件</th><th>原序答对</th><th>轮换均分</th><th>始终选同一内容</th></tr></thead><tbody id="ablationrows"></tbody></table>
+<p id="rotationnote" class="muted"></p>
+</div>
+<p>答题稳定和答题正确要分开。四次都选错同一个人物也很稳定。只看原顺序的结果可能混入位置偏好，轮换后先按题取平均，每题仍然只算一次。原来的 44 道正式题没有参加这一轮。</p>
+</section>
+<section>
+<div class="eyebrow">07　/　答辩准备</div>
 <h2>老师可能追问什么？</h2>
 <details><summary>为什么没有跑原先计划的 100 题？</summary><p>早期试答接触了 10 本测试小说。为了避免用见过的故事冒充没见过的故事，同一本书的 56 道题全部排除。保留的 44 道题来自 8 本书。这个规则在正式检索前锁定。</p></details>
 <details><summary>为什么主比较区间为正，却只说值得继续验证？</summary><p>按题目平均，C 比 A 高 11.36 个百分点，按小说抽样的区间为 +2.27 至 +21.43。把同一本书的题合起来，只有 4 本书的净差不为零。把两组在整本书上对调，枚举 16 种有效组合，有 2 种的绝对差至少一样大。这是事后检查，提醒我们少数几本小说可能改变结论。</p></details>
 <details><summary>在其他数据集也能提高吗？</summary><p>11 月允许拒答的开发实验中，扩大重排组相对直接检索在 DetectiveQA 持平，在 MuSiQue 和 QuALITY 都各少答对 2 题。那批模型指纹、任务和拒答规则不同，不能与 12 月正式分数合并。</p></details>
-<details><summary>下一次最值得验证什么？</summary><p>试试看已经选中一个片段后，下一个片段能否补上缺的关系或时间信息。应当先在开发集试验，再换一批小说验证。当前 44 道题只保留本次结果。</p></details>
+<details><summary>下一次最值得验证什么？</summary><p>先看人和两个模型究竟在哪个环节分歧最大。若主要是引用只支持一半，可试着要求模型为结论中的每个关键关系各找一句原文。若主要是题干含糊，先做题库核查。需要新材料时按整本小说分组，保留这次的 44 题成绩。</p></details>
 </section>
-<footer class="muted">2026 年 12 月 15 日 · 正式实验与 AI 核查已完成 · 个人贡献与独立人评待组员确认。数据来自本项目冻结的匿名逐题表、评分和核查汇总。</footer>
+<footer class="muted">2026 年 12 月 15 日 · 正式实验与 AI 核查已完成 · 辅助复核结果和个人贡献待组员确认。数据来自本项目冻结的匿名逐题表、评分和核查汇总。</footer>
 </main>
 <script type="application/json" id="data">@@ANON@@</script>
 <script>
 'use strict';
-const el=k=>document.getElementById(k),{rows,intervals}=JSON.parse(el('data').textContent);
+const el=k=>document.getElementById(k),{rows,intervals,interventions,routes}=JSON.parse(el('data').textContent);
 const methods={A:'直接找五段',B:'最多 10 段中挑五段',C:'最多 50 段中挑五段',N:'不提供原文',D:'直接给标注段落'};
 const pairs={'C-A':'A → C　整套方法','C-B':'B → C　只扩大候选池','B-A':'A → B　加入小池重排','A-N':'N → A　增加直接检索','D-C':'C → D　改用标注段落'};
 const groups={C:'C　最多 50 段',B:'B　最多 10 段'};
@@ -181,6 +220,29 @@ function switchMode(m){
 el('pair').onchange=e=>{if(mode==='change')pair=e.target.value;else group=e.target.value;render(false)};
 for(const m of ['change','trace'])el(m).onclick=()=>switchMode(m);
 switchMode('change');
+function updateTest(){
+ const g=el('intervention').value,x=interventions[g];
+ const net=x.restored-x.sham;
+ el('consequence').textContent='补回标注证据，比替换对照'+(net>0?'多答对 '+net+' 题':net<0?'少答对 '+(-net)+' 题':'答对一样多');
+ el('trialbars').replaceChildren();
+ for(const [name,v] of [['原来五段',x.baseline],['替换对照',x.sham],['补回证据',x.restored]]){
+  const r=node('div','');r.className='trialrow';
+  const t=node('div',''),bar=node('div','');t.className='track';bar.className='volume';bar.style.width=(v/x.n*100)+'%';t.append(bar);
+  r.append(node('span',name),t,node('b',v+' / '+x.n));el('trialbars').append(r)
+ }
+ el('interpret').textContent='逐题比较补回证据与替换对照。'+x.gain+' 道由错变对，'+x.loss+' 道由对变错，'+x.neither+' 道两次都没答对。'+(g==='musique_new'?'配对区间为 +9.52 至 +33.33 个百分点。':'这组样本很小，不能据此断言普遍有效。');
+}
+function updateOrder(){
+ const g=el('ablation').value,x=routes[g],d=x.comparisons.H_minus_C;
+ el('orderline').textContent=x.n+' 题中有 '+x.changed_sets+' 题换了片段';
+ el('ablationrows').replaceChildren();
+ for(const [k,t] of [['N','无材料'],['U','其他文章'],['C','原方法'],['H','选项分开找']]){
+  const v=x.conditions[k];if(!v)continue;
+  const r=node('tr','');for(const s of [t,v.original_correct+'/'+x.n,(100*v.mean_accuracy).toFixed(2)+'%',v.invariant_answers+'/'+x.n])r.append(node('td',s));el('ablationrows').append(r);
+ }
+ el('rotationnote').textContent='按选项分开找相对原方法，'+d.gains+' 题得分上升，'+d.losses+' 题下降，'+d.ties+' 题持平。平均差为 '+(100*d.mean_delta).toFixed(2)+' 个百分点。'+(x.primary_interval?'按难度分层抽样的 95% 区间为 '+x.primary_interval.map(s=>(100*s).toFixed(2)).join(' 至 ')+' 个百分点。':'中文样本只作描述。');
+}
+el('intervention').onchange=updateTest;el('ablation').onchange=updateOrder;updateTest();updateOrder();
 </script>
 </body>
 </html>

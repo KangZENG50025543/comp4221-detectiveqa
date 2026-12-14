@@ -2,7 +2,7 @@
 
 COMP 4221 · Reproducibility package · 15 December 2026
 
-The primary question is whether a frozen reranker operating over a larger candidate pool improves exact option accuracy and retains more annotated evidence when the reader receives five blocks. This release covers the completed automatic experiment and two separate AI checks. **The new three-person ratings and individual contribution statements are pending.** No prior joint verification has been substituted for them.
+The primary question is whether a frozen reranker operating over a larger candidate pool improves exact option accuracy and retains more annotated evidence when the reader receives five blocks. This release covers the original experiment, AI checks and subsequent development probes. **The new assisted team ratings and individual contribution statements are pending.** No prior joint verification has been substituted for them.
 
 ## 1. Recalculate the main results without an API
 
@@ -12,6 +12,7 @@ Run from the extracted directory. Python 3.12 was used. The following commands u
 python -I scripts/replay_study.py
 python -I scripts/verify_release.py
 python -I scripts/replay_study.py --full
+python -I scripts/verify_followup.py
 python -I scripts/build_study_explainer.py
 ```
 
@@ -70,9 +71,47 @@ The local GPU path re-encodes the material and checks all **176 ordinary request
 4. `scripts/prepare_study_reviews.py` and `scripts/prepare_annotation_check.py` contain the exact review prompts. The original AI-assisted group record was compared with a Pro-only revision of the same suggestions. On 35 strictly linked responses, all four judgments matched in 27 cases. The two branches changed different records. One malformed echoed ID was excluded from this strict comparison. The sensitivity result using its unique request binding is 28/36.
 5. The preselected formal sample uses 20 questions by three methods and separate evidence-only judgments. The independent Pro reviewer saw no human decisions or gold labels. The additional reannotation check used explicit paragraphs and up to two neighbors within the cutoff. All underlying reference keys remain intact. `scripts/study_packets.py`, `scripts/review_interface.html` and `scripts/import_study_reviews.py` are the offline workflow source. The template alone contains no actual cases. The package deliberately excludes populated forms and human files.
 
-The November deployment allowed abstention and has a different fingerprint. Its English pilots are descriptive. December used fixed forced choice for the test, a 512-token cap, temperature zero and thinking disabled. Reviews used 640 tokens. The full ledger comprises 768 HTTP attempts including pilots and AI checks. At published peak prices the estimated total is CNY 8.18. No invoice or private account information is included.
+The November deployment allowed abstention and has a different fingerprint. Its English pilots are descriptive. December used fixed forced choice for the test, a 512-token cap, temperature zero and thinking disabled. Reviews used 640 tokens. The original snapshot included 768 HTTP attempts. Another 20 masked Pro corrections bring the cumulative total to 788 of 800. The peak-rate estimate is CNY 8.84. The local GPU reader makes no provider calls. No invoice or private account information is included.
 
-## 5. Sources and responsible use
+## 5. Development probes and the assisted review amendment
+
+The follow-ups leave the 44 formal items and their reference keys untouched. All commitments below are local. The reader diagnostic was specified after the selection results. The option-wise routing study followed those diagnostics. These are exploratory studies.
+
+### Offline reproduction
+
+Run `python -I scripts/verify_followup.py` to reconstruct all three development tables from anonymous integer counts and per-question values, verify AI agreement matrices, and reconcile the ledger. This does not require source passages, weights or a key. To inspect each result, run any of the following commands.
+
+```console
+python -I scripts/selector_summary.py
+python -I scripts/reader_summary.py
+python -I scripts/option_summary.py
+```
+
+- [Selection](reports/selector_dev_20261215.json) compares C with a diversity penalty, a similarity bonus and a non-query lexical overlap bonus. All methods use the same dense candidates. Coverage requires the whole annotated paragraph. The upper bound enumerates unions of required blocks up to five. QuALITY has no support labels in this analysis.
+- [Reading](reports/reader_dev_20261215.json) stores normalized exact match, token F1, strict option match and prompt lengths. Each variant number is local to one question. Identical prompts share one inference. The primary paired intervention swaps the lowest-scoring unmarked blocks for missing support or for alternative unmarked blocks in the same slots. The latter are greedily matched by BGE token count. Both interventions use annotation positions and are diagnostic only.
+- [Per-option routing](reports/options_dev_20261215.json) compares five jointly ranked blocks with separately ranked leaders for each option, deduplicated and filled to five in joint rank order. All four cyclic option orders keep passages fixed. A row records a question’s hit count from zero to four, validity, whether the original order was correct and whether the underlying choice stayed fixed. The four presentations are one analysis unit. Only QuALITY has a different-article control.
+- [Assisted verification](reports/assisted_ai_20261215.json) contains aggregate model decisions only. Each person is assigned 20 responses and four additional checks. Across 60 distinct responses, only six have all three reviewers. This replaces the proposed independent human review. Shared initial suggestions may anchor decisions.
+
+### Optional upstream sample check
+
+After installing the project dependencies, obtain the answerable [MuSiQue development file](https://github.com/StonyBrookNLP/musique) and the HTML-stripped [QuALITY v1.0.1 development file](https://github.com/nyu-mll/quality/tree/f84977c40dbfef70c9cab48037b7becfc8e45f73/data/v1.0.1) from their authors. Pass local paths instead of the example file names.
+
+```console
+python -I scripts/verify_followup.py --musique musique_ans_v1.0_dev.jsonl --quality QuALITY.v1.0.1.htmlstripped.dev
+```
+
+The verifier checks byte hashes and reconstructs the 100 and 98 question selections by matching the SHA-256 sets in [the sampling receipt](configs/followup_sources_20261215.json). MuSiQue rejects repeated component IDs, normalized titles, paragraph bodies or questions across earlier items and among new selections. Availability informed the 64/24/12 quotas for two/three/four-hop questions. QuALITY excludes 17 earlier articles and alternates two difficulty strata in hash order. Neither check certifies absence from model training.
+
+### Original execution and private dependencies
+
+The full run scripts document the stages and require the original workspace, its model assets, historical development manifests and masked response locks. The open release supports the score replay and optional upstream sampling check above. It cannot independently authenticate private provider responses or supply the source books.
+
+1. `selector_dev.py` freezes sampling and runs the dense pool, BGE reranker and three fixed variants. `score_selector_dev.py` joins references only after retrieval outputs are locked.
+2. `prepare_local_reader.py`, `run_local_reader.py` and `score_local_reader.py` generate, run and score the local answer controls. The reader uses an [Unsloth GGUF of Qwen3.5-9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/blob/main/Qwen3.5-9B-Q4_K_M.gguf) and [llama.cpp b13267](https://github.com/ggml-org/llama.cpp/releases/tag/b13267). The report records the local model hash. `scripts/local_reader.cpp` is a Windows x64 direct loader. Use a matching release header directory, CPU and CUDA DLLs and the corresponding Microsoft C++ toolchain. Compile with `cl /std:c++17 /O2 /MD /EHsc /I tmp/llama_setup /Fe:tmp/llama_setup/bin/local-reader.exe scripts/local_reader.cpp` in an x64 developer shell. Place runtime DLLs beside that executable, set `DQ_READER_MODEL` to the full GGUF file path and use an ASCII workspace path. It resets model memory between prompts and performs greedy decoding with thinking disabled. The local context is 8,192 tokens and output is capped at 48 tokens. Scoring follows the [MuSiQue evaluation metric](https://github.com/StonyBrookNLP/musique/blob/main/metrics/answer.py) or exact uppercase option identity after trimming.
+3. `prepare_option_dev.py`, `route_options.py`, `offline_probe.py` and `score_options.py` implement the separate multiple-choice study. The per-option reranker requires extra scoring passes. The five-block limit is shared. Compute and token counts can differ.
+4. `assisted_allocation.py` fixes assignments, shared cases and the Pro subset. A separate AI agent assessed masked visible evidence. `assisted_revision.py` checks its judgments and prepares the masked Pro revision requests. `local_assisted_revision.py` adds an all-item local comparator after seeing those Pro results. `build_fast_review.py` generates the offline human page. `import_assisted_team.py` rejects wrong assignments, incomplete confirmations and conflicting versions and never fills a missing rating. Its optional archive is private. The archived unassisted workflow stays separate.
+
+## 6. Sources and responsible use
 
 The pinned [DetectiveQA release](https://huggingface.co/datasets/Phospheneser/DetectiveQA) accompanies [Xu et al.](https://arxiv.org/abs/2409.02465v2). Retrieval uses [BGE-M3](https://huggingface.co/BAAI/bge-m3) and [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3). See the [official DeepSeek pricing page](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) for provider context. The technical report freezes the rates and fingerprints observed for the run.
 

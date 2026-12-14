@@ -1,0 +1,4439 @@
+{
+  "design_sha256": "d20ed173140f3aede1c01786840a462dac41fd286021a7f6f0e5df5490b0a770",
+  "local_output_sha256": "b8defa1d6edff762929af8df4a8a95d76158a634f8565a368ca452ba0225967f",
+  "settings": {
+    "utc": "2026-12-14T17:19:33.703497+00:00",
+    "source": "QuALITY v1.0.1 htmlstripped development and DetectiveQA development. No test questions.",
+    "quality_dev_sha256": "99852d874994078e4b4112b71ceca4dd35aa3a24ff6d3a35c051be25295b4fef",
+    "screening": {
+      "selected": 98,
+      "other_difficulty": 833,
+      "another_question_selected": 846,
+      "potential_option_index_reference": 2,
+      "previous_article": 307
+    },
+    "selection": "One item from each of 98 remaining QuALITY articles in SHA-256 order. Alternate 49 hard and 49 other. Exclude potential position references. All 20 original DQ dev items separately.",
+    "C": "Dense shortlist, joint question + choices reranker, common top five. Original published order only.",
+    "H": "Same dense pool. Rerank per option using question plus option text, retain the top block for each, deduplicate, fill to five from C rank. Original source order.",
+    "U": "QuALITY only. Original five C blocks of a distinct selected article, paired by fixed shift. Descriptive only. Not a guarantee of irrelevance.",
+    "N": "No passage. The same question and four options.",
+    "rotation": "Hold retrieval fixed, present each of four cyclic orders to the same local reader. Remap output to original option. Count malformed outputs as errors. One question is one analysis unit.",
+    "primary": "H minus C on 98 development articles. Mean of question-level accuracy differences across the four orders. Percentile paired bootstrap within two difficulty strata, 10000 draws, seed 4221. No score-based changes.",
+    "secondary": "Original order accuracy, answer consistency across four orders, C minus N and U, difficulty strata, changed sets. Chinese dev is descriptive, with labelled evidence metrics. No ordinary retrieval uses gold. No evidence claims for QuALITY."
+  },
+  "model": "Qwen3.5-9B-Q4_K_M.gguf",
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "distinct_prompts": 1432,
+  "logical_cells": 1808,
+  "termination_counts": {
+    "end": 1432
+  },
+  "anonymous": [
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10912
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10912
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 500
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10824
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9864
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9920
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 456
+      },
+      "gold_count": 4,
+      "full": {
+        "C": 0,
+        "H": 1
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10908
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10908
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 480
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10788
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11172
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11172
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 524
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10884
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8872
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8872
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 404
+      },
+      "gold_count": 4,
+      "full": {
+        "C": 2,
+        "H": 2
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12112
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12112
+      },
+      "N": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 508
+      },
+      "U": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10864
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10780
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10780
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 456
+      },
+      "U": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10868
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9132
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9132
+      },
+      "N": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 544
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7780
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9400
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9400
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 424
+      },
+      "gold_count": 6,
+      "full": {
+        "C": 1,
+        "H": 1
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7624
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7624
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 388
+      },
+      "U": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 8976
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11776
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11776
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 388
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 8368
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11928
+      },
+      "H": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11928
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 396
+      },
+      "U": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10572
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9956
+      },
+      "H": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9956
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 352
+      },
+      "gold_count": 6,
+      "full": {
+        "C": 2,
+        "H": 2
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11416
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11416
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 444
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11184
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9160
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8592
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 344
+      },
+      "gold_count": 7,
+      "full": {
+        "C": 0,
+        "H": 0
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11080
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11080
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 448
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10780
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 2,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10076
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11236
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 592
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10412
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8088
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8088
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 512
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11504
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11120
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11120
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 484
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11008
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 1,
+      "leaders": 2,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9688
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9728
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 392
+      },
+      "gold_count": 8,
+      "full": {
+        "C": 0,
+        "H": 0
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7744
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7744
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 472
+      },
+      "U": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10332
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8308
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8308
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 524
+      },
+      "U": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11004
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 3,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11240
+      },
+      "H": {
+        "hits": 3,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11240
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 840
+      },
+      "U": {
+        "hits": 3,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9828
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10136
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10136
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 552
+      },
+      "U": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11036
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11000
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10960
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 516
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10100
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10876
+      },
+      "H": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10788
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 392
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10524
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10880
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10880
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 524
+      },
+      "U": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 12128
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10832
+      },
+      "H": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10832
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 500
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11132
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9228
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9228
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 476
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11128
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9232
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9404
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 404
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10712
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10920
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10920
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 448
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10284
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10860
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10860
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 500
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11148
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10884
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10884
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 540
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10868
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11268
+      },
+      "H": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11268
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 664
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11176
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10852
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10940
+      },
+      "N": {
+        "hits": 3,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 444
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9652
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10956
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10956
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 444
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7980
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 4,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10568
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10568
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 416
+      },
+      "U": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7248
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11044
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11044
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 476
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10932
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 2,
+      "leaders": 4,
+      "C": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10800
+      },
+      "H": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10856
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 464
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11160
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11100
+      },
+      "H": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11072
+      },
+      "N": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 600
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7488
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11068
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11068
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 512
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10908
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7340
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7652
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 452
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10952
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10456
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10456
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 620
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11092
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9436
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9436
+      },
+      "N": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 448
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10848
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10944
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10944
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 436
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10672
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7668
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7668
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 556
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10604
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10928
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10928
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 404
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11040
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11128
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11128
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 952
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12484
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10968
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10968
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 488
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8272
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11160
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11160
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 512
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10964
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 2,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10916
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10856
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 404
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11008
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10948
+      },
+      "H": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10948
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 432
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11972
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10128
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10128
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 392
+      },
+      "gold_count": 5,
+      "full": {
+        "C": 5,
+        "H": 5
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12140
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11392
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 548
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11184
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7252
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7252
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 548
+      },
+      "U": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10900
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10784
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10784
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 572
+      },
+      "U": {
+        "hits": 3,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10740
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10436
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10436
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 388
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7500
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10908
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10748
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 448
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10516
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12032
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12032
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 492
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11008
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 3,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 8912
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8980
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 368
+      },
+      "gold_count": 16,
+      "full": {
+        "C": 0,
+        "H": 0
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9592
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9488
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 556
+      },
+      "gold_count": 3,
+      "full": {
+        "C": 2,
+        "H": 2
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11192
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11192
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 704
+      },
+      "U": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10724
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7916
+      },
+      "H": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7916
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 432
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11948
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8784
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8784
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 444
+      },
+      "gold_count": 4,
+      "full": {
+        "C": 4,
+        "H": 4
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10060
+      },
+      "H": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10060
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 432
+      },
+      "gold_count": 6,
+      "full": {
+        "C": 0,
+        "H": 0
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10604
+      },
+      "H": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10604
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 472
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10956
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 2,
+      "leaders": 4,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7916
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8508
+      },
+      "N": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 520
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11136
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9476
+      },
+      "H": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9476
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 392
+      },
+      "gold_count": 4,
+      "full": {
+        "C": 3,
+        "H": 3
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 2,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12336
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12424
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 460
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10776
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11520
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11520
+      },
+      "N": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 780
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11752
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10896
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10896
+      },
+      "N": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 580
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 12456
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10928
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10928
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 432
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10816
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10892
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10892
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 440
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11088
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9576
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9576
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 368
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10776
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10732
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10732
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 404
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10748
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10780
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10780
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 472
+      },
+      "U": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10900
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 1,
+      "leaders": 2,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10572
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10612
+      },
+      "N": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 712
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7984
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10836
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10836
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 452
+      },
+      "U": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10948
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11860
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11860
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 428
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11172
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10924
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10952
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 476
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 6996
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 2,
+      "leaders": 4,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8928
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8704
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 376
+      },
+      "gold_count": 7,
+      "full": {
+        "C": 1,
+        "H": 2
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7208
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7208
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 400
+      },
+      "U": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10876
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11052
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11052
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 436
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7832
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8016
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8016
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 484
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 8496
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11096
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11024
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 480
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 6428
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11084
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11084
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 608
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7416
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9888
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9888
+      },
+      "N": {
+        "hits": 2,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 464
+      },
+      "gold_count": 6,
+      "full": {
+        "C": 1,
+        "H": 1
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11276
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11276
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 532
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11964
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10828
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10828
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 432
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10988
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9960
+      },
+      "H": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9960
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 436
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11836
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10256
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10256
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 436
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9920
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9132
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9132
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 440
+      },
+      "gold_count": 4,
+      "full": {
+        "C": 3,
+        "H": 3
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9920
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9920
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 472
+      },
+      "gold_count": 4,
+      "full": {
+        "C": 4,
+        "H": 4
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7052
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7052
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 532
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10980
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11772
+      },
+      "H": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11772
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 780
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 8356
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7484
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7484
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 652
+      },
+      "U": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10804
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10828
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10828
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 476
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7180
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 1,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10796
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10752
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 488
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9316
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10064
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10064
+      },
+      "N": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 364
+      },
+      "gold_count": 5,
+      "full": {
+        "C": 4,
+        "H": 4
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10068
+      },
+      "H": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10068
+      },
+      "N": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 404
+      },
+      "gold_count": 2,
+      "full": {
+        "C": 0,
+        "H": 0
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 2,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8396
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 7884
+      },
+      "N": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 416
+      },
+      "U": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11804
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10876
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10876
+      },
+      "N": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 360
+      },
+      "U": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11028
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10544
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10544
+      },
+      "N": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 476
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10936
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8524
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8524
+      },
+      "N": {
+        "hits": 3,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 512
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 8044
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11196
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11196
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 528
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11044
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 4,
+      "C": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11992
+      },
+      "H": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11992
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 476
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 7960
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11144
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11144
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 508
+      },
+      "U": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 12100
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10924
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10924
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 468
+      },
+      "U": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11036
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10608
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10608
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 588
+      },
+      "U": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11076
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8048
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 8048
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 512
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11024
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9252
+      },
+      "H": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9252
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 384
+      },
+      "gold_count": 9,
+      "full": {
+        "C": 1,
+        "H": 1
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11292
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11292
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": true,
+        "tokens": 596
+      },
+      "U": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10932
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11908
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11908
+      },
+      "N": {
+        "hits": 3,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 508
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10032
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 3,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 6428
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 6428
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 480
+      },
+      "U": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11096
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 1,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11152
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 11152
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 500
+      },
+      "U": {
+        "hits": 1,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 9252
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 0,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10864
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10864
+      },
+      "N": {
+        "hits": 0,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 628
+      },
+      "U": {
+        "hits": 1,
+        "original": 0,
+        "valid": 4,
+        "stable": false,
+        "tokens": 11136
+      }
+    },
+    {
+      "dataset": "quality",
+      "hard": 1,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10732
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 10732
+      },
+      "N": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 564
+      },
+      "U": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 10776
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "hard": null,
+      "changed": 0,
+      "leaders": 2,
+      "C": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9672
+      },
+      "H": {
+        "hits": 4,
+        "original": 1,
+        "valid": 4,
+        "stable": true,
+        "tokens": 9672
+      },
+      "N": {
+        "hits": 2,
+        "original": 1,
+        "valid": 4,
+        "stable": false,
+        "tokens": 372
+      },
+      "gold_count": 4,
+      "full": {
+        "C": 0,
+        "H": 0
+      }
+    }
+  ],
+  "summary": {
+    "quality": {
+      "n": 98,
+      "changed_sets": 18,
+      "mean_replacements": 0.24489796,
+      "mean_option_leaders": 2.09183673,
+      "conditions": {
+        "N": {
+          "mean_accuracy": 0.47704082,
+          "correct_presentations": 187,
+          "original_correct": 51,
+          "invariant_answers": 46,
+          "all_four_correct": 28,
+          "invalid_outputs": 0,
+          "average_prompt_tokens": 126.26530612
+        },
+        "C": {
+          "mean_accuracy": 0.7372449,
+          "correct_presentations": 289,
+          "original_correct": 73,
+          "invariant_answers": 74,
+          "all_four_correct": 64,
+          "invalid_outputs": 0,
+          "average_prompt_tokens": 2592.29591837
+        },
+        "H": {
+          "mean_accuracy": 0.76020408,
+          "correct_presentations": 298,
+          "original_correct": 77,
+          "invariant_answers": 74,
+          "all_four_correct": 65,
+          "invalid_outputs": 0,
+          "average_prompt_tokens": 2594.29591837
+        },
+        "U": {
+          "mean_accuracy": 0.4005102,
+          "correct_presentations": 157,
+          "original_correct": 36,
+          "invariant_answers": 29,
+          "all_four_correct": 19,
+          "invalid_outputs": 0,
+          "average_prompt_tokens": 2592.29591837
+        }
+      },
+      "comparisons": {
+        "H_minus_C": {
+          "mean_delta": 0.02295918,
+          "gains": 5,
+          "losses": 2,
+          "ties": 91,
+          "original_gains": 4,
+          "original_losses": 0
+        },
+        "C_minus_N": {
+          "mean_delta": 0.26020408,
+          "gains": 50,
+          "losses": 12,
+          "ties": 36,
+          "original_gains": 27,
+          "original_losses": 5
+        },
+        "C_minus_U": {
+          "mean_delta": 0.33673469,
+          "gains": 59,
+          "losses": 14,
+          "ties": 25,
+          "original_gains": 43,
+          "original_losses": 6
+        },
+        "U_minus_N": {
+          "mean_delta": -0.07653061,
+          "gains": 28,
+          "losses": 42,
+          "ties": 28,
+          "original_gains": 7,
+          "original_losses": 22
+        }
+      },
+      "primary_interval": [
+        -0.00255102,
+        0.05357143
+      ],
+      "by_difficulty": {
+        "0": {
+          "n": 49,
+          "changed_sets": 4,
+          "mean_replacements": 0.10204082,
+          "mean_option_leaders": 1.85714286,
+          "conditions": {
+            "N": {
+              "mean_accuracy": 0.6122449,
+              "correct_presentations": 120,
+              "original_correct": 32,
+              "invariant_answers": 25,
+              "all_four_correct": 20,
+              "invalid_outputs": 0,
+              "average_prompt_tokens": 128.08163265
+            },
+            "C": {
+              "mean_accuracy": 0.82653061,
+              "correct_presentations": 162,
+              "original_correct": 41,
+              "invariant_answers": 40,
+              "all_four_correct": 37,
+              "invalid_outputs": 0,
+              "average_prompt_tokens": 2532.10204082
+            },
+            "H": {
+              "mean_accuracy": 0.85204082,
+              "correct_presentations": 167,
+              "original_correct": 43,
+              "invariant_answers": 41,
+              "all_four_correct": 38,
+              "invalid_outputs": 0,
+              "average_prompt_tokens": 2532.16326531
+            },
+            "U": {
+              "mean_accuracy": 0.48979592,
+              "correct_presentations": 96,
+              "original_correct": 23,
+              "invariant_answers": 18,
+              "all_four_correct": 14,
+              "invalid_outputs": 0,
+              "average_prompt_tokens": 2656.12244898
+            }
+          },
+          "comparisons": {
+            "H_minus_C": {
+              "mean_delta": 0.0255102,
+              "gains": 2,
+              "losses": 0,
+              "ties": 47,
+              "original_gains": 2,
+              "original_losses": 0
+            },
+            "C_minus_N": {
+              "mean_delta": 0.21428571,
+              "gains": 22,
+              "losses": 6,
+              "ties": 21,
+              "original_gains": 11,
+              "original_losses": 2
+            },
+            "C_minus_U": {
+              "mean_delta": 0.33673469,
+              "gains": 29,
+              "losses": 6,
+              "ties": 14,
+              "original_gains": 21,
+              "original_losses": 3
+            },
+            "U_minus_N": {
+              "mean_delta": -0.12244898,
+              "gains": 11,
+              "losses": 26,
+              "ties": 12,
+              "original_gains": 5,
+              "original_losses": 14
+            }
+          }
+        },
+        "1": {
+          "n": 49,
+          "changed_sets": 14,
+          "mean_replacements": 0.3877551,
+          "mean_option_leaders": 2.32653061,
+          "conditions": {
+            "N": {
+              "mean_accuracy": 0.34183673,
+              "correct_presentations": 67,
+              "original_correct": 19,
+              "invariant_answers": 21,
+              "all_four_correct": 8,
+              "invalid_outputs": 0,
+              "average_prompt_tokens": 124.44897959
+            },
+            "C": {
+              "mean_accuracy": 0.64795918,
+              "correct_presentations": 127,
+              "original_correct": 32,
+              "invariant_answers": 34,
+              "all_four_correct": 27,
+              "invalid_outputs": 0,
+              "average_prompt_tokens": 2652.48979592
+            },
+            "H": {
+              "mean_accuracy": 0.66836735,
+              "correct_presentations": 131,
+              "original_correct": 34,
+              "invariant_answers": 33,
+              "all_four_correct": 27,
+              "invalid_outputs": 0,
+              "average_prompt_tokens": 2656.42857143
+            },
+            "U": {
+              "mean_accuracy": 0.31122449,
+              "correct_presentations": 61,
+              "original_correct": 13,
+              "invariant_answers": 11,
+              "all_four_correct": 5,
+              "invalid_outputs": 0,
+              "average_prompt_tokens": 2528.46938776
+            }
+          },
+          "comparisons": {
+            "H_minus_C": {
+              "mean_delta": 0.02040816,
+              "gains": 3,
+              "losses": 2,
+              "ties": 44,
+              "original_gains": 2,
+              "original_losses": 0
+            },
+            "C_minus_N": {
+              "mean_delta": 0.30612245,
+              "gains": 28,
+              "losses": 6,
+              "ties": 15,
+              "original_gains": 16,
+              "original_losses": 3
+            },
+            "C_minus_U": {
+              "mean_delta": 0.33673469,
+              "gains": 30,
+              "losses": 8,
+              "ties": 11,
+              "original_gains": 22,
+              "original_losses": 3
+            },
+            "U_minus_N": {
+              "mean_delta": -0.03061224,
+              "gains": 17,
+              "losses": 16,
+              "ties": 16,
+              "original_gains": 2,
+              "original_losses": 8
+            }
+          }
+        }
+      },
+      "only_changed_sets": {
+        "n": 18,
+        "changed_sets": 18,
+        "mean_replacements": 1.33333333,
+        "mean_option_leaders": 3.05555556,
+        "conditions": {
+          "N": {
+            "mean_accuracy": 0.23611111,
+            "correct_presentations": 17,
+            "original_correct": 4,
+            "invariant_answers": 5,
+            "all_four_correct": 1,
+            "invalid_outputs": 0,
+            "average_prompt_tokens": 122.44444444
+          },
+          "C": {
+            "mean_accuracy": 0.5,
+            "correct_presentations": 36,
+            "original_correct": 7,
+            "invariant_answers": 11,
+            "all_four_correct": 7,
+            "invalid_outputs": 0,
+            "average_prompt_tokens": 2601.05555556
+          },
+          "H": {
+            "mean_accuracy": 0.625,
+            "correct_presentations": 45,
+            "original_correct": 11,
+            "invariant_answers": 11,
+            "all_four_correct": 8,
+            "invalid_outputs": 0,
+            "average_prompt_tokens": 2611.94444444
+          },
+          "U": {
+            "mean_accuracy": 0.23611111,
+            "correct_presentations": 17,
+            "original_correct": 2,
+            "invariant_answers": 4,
+            "all_four_correct": 1,
+            "invalid_outputs": 0,
+            "average_prompt_tokens": 2474.27777778
+          }
+        },
+        "comparisons": {
+          "H_minus_C": {
+            "mean_delta": 0.125,
+            "gains": 5,
+            "losses": 2,
+            "ties": 11,
+            "original_gains": 4,
+            "original_losses": 0
+          },
+          "C_minus_N": {
+            "mean_delta": 0.26388889,
+            "gains": 9,
+            "losses": 3,
+            "ties": 6,
+            "original_gains": 4,
+            "original_losses": 1
+          },
+          "C_minus_U": {
+            "mean_delta": 0.26388889,
+            "gains": 10,
+            "losses": 2,
+            "ties": 6,
+            "original_gains": 5,
+            "original_losses": 0
+          },
+          "U_minus_N": {
+            "mean_delta": 0.0,
+            "gains": 8,
+            "losses": 5,
+            "ties": 5,
+            "original_gains": 1,
+            "original_losses": 3
+          }
+        }
+      }
+    },
+    "detectiveqa": {
+      "n": 20,
+      "changed_sets": 6,
+      "mean_replacements": 0.35,
+      "mean_option_leaders": 2.35,
+      "conditions": {
+        "N": {
+          "mean_accuracy": 0.325,
+          "correct_presentations": 26,
+          "original_correct": 9,
+          "invariant_answers": 3,
+          "all_four_correct": 2,
+          "invalid_outputs": 0,
+          "average_prompt_tokens": 102.9
+        },
+        "C": {
+          "mean_accuracy": 0.65,
+          "correct_presentations": 52,
+          "original_correct": 12,
+          "invariant_answers": 13,
+          "all_four_correct": 9,
+          "invalid_outputs": 0,
+          "average_prompt_tokens": 2385.2,
+          "full_recall": 0.36936508,
+          "complete": 3
+        },
+        "H": {
+          "mean_accuracy": 0.6625,
+          "correct_presentations": 53,
+          "original_correct": 13,
+          "invariant_answers": 14,
+          "all_four_correct": 10,
+          "invalid_outputs": 0,
+          "average_prompt_tokens": 2376.05,
+          "full_recall": 0.38900794,
+          "complete": 3
+        }
+      },
+      "comparisons": {
+        "H_minus_C": {
+          "mean_delta": 0.0125,
+          "gains": 1,
+          "losses": 0,
+          "ties": 19,
+          "original_gains": 1,
+          "original_losses": 0
+        },
+        "C_minus_N": {
+          "mean_delta": 0.325,
+          "gains": 14,
+          "losses": 2,
+          "ties": 4,
+          "original_gains": 5,
+          "original_losses": 2
+        }
+      },
+      "only_changed_sets": {
+        "n": 6,
+        "changed_sets": 6,
+        "mean_replacements": 1.16666667,
+        "mean_option_leaders": 3,
+        "conditions": {
+          "N": {
+            "mean_accuracy": 0.375,
+            "correct_presentations": 9,
+            "original_correct": 3,
+            "invariant_answers": 2,
+            "all_four_correct": 1,
+            "invalid_outputs": 0,
+            "average_prompt_tokens": 103.83333333
+          },
+          "C": {
+            "mean_accuracy": 0.625,
+            "correct_presentations": 15,
+            "original_correct": 3,
+            "invariant_answers": 5,
+            "all_four_correct": 3,
+            "invalid_outputs": 0,
+            "average_prompt_tokens": 2339.33333333,
+            "full_recall": 0.13492063,
+            "complete": 0
+          },
+          "H": {
+            "mean_accuracy": 0.66666667,
+            "correct_presentations": 16,
+            "original_correct": 4,
+            "invariant_answers": 6,
+            "all_four_correct": 4,
+            "invalid_outputs": 0,
+            "average_prompt_tokens": 2308.83333333,
+            "full_recall": 0.20039683,
+            "complete": 0
+          }
+        },
+        "comparisons": {
+          "H_minus_C": {
+            "mean_delta": 0.04166667,
+            "gains": 1,
+            "losses": 0,
+            "ties": 5,
+            "original_gains": 1,
+            "original_losses": 0
+          },
+          "C_minus_N": {
+            "mean_delta": 0.25,
+            "gains": 3,
+            "losses": 1,
+            "ties": 2,
+            "original_gains": 1,
+            "original_losses": 1
+          }
+        }
+      }
+    }
+  }
+}
