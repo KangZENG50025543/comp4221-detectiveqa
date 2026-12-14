@@ -1,0 +1,94 @@
+{
+  "settings": {
+    "seed": 4221,
+    "embedding": {
+      "repo": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "pooling": "normalized_cls"
+    },
+    "reranker": {
+      "repo": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "chunk_max_tokens": 512,
+    "chunk_overlap": 0,
+    "final_chunks": 5,
+    "candidate_sizes": [
+      10,
+      50
+    ],
+    "gold_max_bge_tokens": 16000,
+    "answer_model": "deepseek-flash",
+    "answer_max_tokens": 512
+  },
+  "dataset_revision": "001e5c590ddeb6c83083c55fa10b0b8b3dcba2ed",
+  "excluded_exposed_books": [
+    79,
+    121,
+    126,
+    134,
+    136,
+    137,
+    140,
+    145,
+    151,
+    198
+  ],
+  "ids_sha256": "25ef51a920c15dd73267b0b3cac88dd3d61eb2b7acf54935b26c418c20adfb1b",
+  "input_sha256": "e9f8cc7f94cc34884824f35be642341985cfe541afc1a486af8eae80bd26df9b",
+  "books_sha256": {
+    "144": "81bc2201e894acfebd8ab45ab50db3fa441c99411c6e279a38ed4b6b0ca06868",
+    "150": "4b3dfa57037993f9b74cc0e9213061613d4d773808eadd4840c5507ad2b3e5a9",
+    "203": "3e9cc4c0b31aa8977341f1945acb456f77c22f7ff45cb9ca6a39d5871869bcc9",
+    "241": "fa59870048491e853948481619afcda6de6dcc3efda3c8ea7b97971741018d1b",
+    "252": "380f69f146bc0fdd54118adfd6ac9eb149203c2145a83077069ba2e25157cd6b",
+    "128": "d6be98561ce3a6dcb753eea042a08b055b70748f2d3567b1dbc65f80118c2829",
+    "117": "74e2b0a896a3b0cb8cd56c0c410fe6c6a88408430419601dbbe5804fc6a3eee1",
+    "219": "32410fe4251abe37ba1ac3e7898e5de738d993d6fe5e259e3753d6861b599c78"
+  },
+  "assets_sha256": {
+    "models/embedding/README.md": "0b81ccf9134e5874d620a86e6905062ea999e779c34eb1a7e65eaeb7fe00e450",
+    "models/embedding/config.json": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+    "models/embedding/pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+    "models/embedding/sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "models/embedding/special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "models/embedding/tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+    "models/embedding/tokenizer_config.json": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4",
+    "models/reranker/README.md": "c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174",
+    "models/reranker/config.json": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+    "models/reranker/model.safetensors": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+    "models/reranker/sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "models/reranker/special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "models/reranker/tokenizer.json": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+    "models/reranker/tokenizer_config.json": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+  },
+  "ordinary_bodies_sha256": "23d7147074de10c48c51a53a2bdb5ab4e06e9732c500ec98b00f70c6d59a8a0a",
+  "explicit_bodies_sha256": "186bcd2624dd2d3652df55d8e00b4ebf4b8cd0205e5f49678513d71195e9de93",
+  "coverage": {
+    "pool10": {
+      "full_paragraph_recall": 0.46866241675733655,
+      "mean_paragraph_character_coverage": 0.46866241675733655,
+      "all_explicit_evidence_covered": 0.25
+    },
+    "pool50": {
+      "full_paragraph_recall": 0.8084044223750105,
+      "mean_paragraph_character_coverage": 0.8084044223750105,
+      "all_explicit_evidence_covered": 0.6136363636363636
+    },
+    "A": {
+      "full_paragraph_recall": 0.32355550346860507,
+      "mean_paragraph_character_coverage": 0.32355550346860507,
+      "all_explicit_evidence_covered": 0.13636363636363635
+    },
+    "B": {
+      "full_paragraph_recall": 0.3741179460765023,
+      "mean_paragraph_character_coverage": 0.3741179460765023,
+      "all_explicit_evidence_covered": 0.20454545454545456
+    },
+    "C": {
+      "full_paragraph_recall": 0.377732008781474,
+      "mean_paragraph_character_coverage": 0.377732008781474,
+      "all_explicit_evidence_covered": 0.18181818181818182
+    }
+  }
+}

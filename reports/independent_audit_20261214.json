@@ -1,0 +1,20 @@
+{
+  "coverage_cells_rebuilt": 220,
+  "design_sha256": "7b5c2dc4d5a12bb7cb69d6c716fdcb713a44aa5124299fd221484a730696b820",
+  "limits": "Second code path by the same AI assistant. No independent human auditor. Verifies saved inputs and responses, not provider internals, story truth, unseen pretraining or original embedding computation.",
+  "masked_table_sha256": "697387c09c85951c6469c38022ad8332b49baec303326bf3b3dff5022a084228",
+  "n_final_selections_reconstructed": 132,
+  "n_ordinary": 176,
+  "n_privileged_explicit": 44,
+  "n_raw_replies": 220,
+  "replay_sha256": "157d7fc59785e5c1bc308e107ec6942655c03ea121217e94cb358f89b288c3c6",
+  "results_lock_sha256": "f9c9f3a87c02873d99138194a21fcd9fe303692f513ca7288a84c3635968118c",
+  "tests": [
+    "Design, retrieval, ordinary, privileged and score locks in chronological order",
+    "Frozen file SHA-256 and request to raw answer binding",
+    "Exact pre-cutoff character partition and question + options + allowed passages only",
+    "Reconstructed top five from stored candidate scores and tie rule",
+    "Independent option, ID, finish, citation, support-flag and coverage parsing",
+    "Independently computed paired accuracy and seeded novel bootstrap"
+  ]
+}

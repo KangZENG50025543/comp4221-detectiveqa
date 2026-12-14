@@ -1,0 +1,2466 @@
+[
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 172,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3,
+      "N": 0
+    },
+    "clues": 9,
+    "covered": {
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "pool10": 1,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3148,
+      "B": 3337,
+      "C": 3261,
+      "D": 1189,
+      "N": 283
+    },
+    "novel": 4,
+    "output_tokens": {
+      "A": 135,
+      "B": 177,
+      "C": 160,
+      "D": 184,
+      "N": 81
+    },
+    "overlap_BC": 4,
+    "required_blocks": 6,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 128,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 7,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 2,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 1,
+      "B": 0,
+      "C": 0,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3159,
+      "B": 3156,
+      "C": 3252,
+      "D": 999,
+      "N": 295
+    },
+    "novel": 1,
+    "output_tokens": {
+      "A": 186,
+      "B": 190,
+      "C": 229,
+      "D": 142,
+      "N": 74
+    },
+    "overlap_BC": 2,
+    "required_blocks": 5,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 76,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 3,
+      "N": 0
+    },
+    "clues": 3,
+    "covered": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "pool10": 2,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 2848,
+      "B": 2843,
+      "C": 2800,
+      "D": 544,
+      "N": 297
+    },
+    "novel": 6,
+    "output_tokens": {
+      "A": 161,
+      "B": 165,
+      "C": 159,
+      "D": 174,
+      "N": 84
+    },
+    "overlap_BC": 4,
+    "required_blocks": 3,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 220,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 2,
+      "B": 2,
+      "C": 3,
+      "pool10": 2,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 2658,
+      "B": 2832,
+      "C": 2733,
+      "D": 670,
+      "N": 289
+    },
+    "novel": 7,
+    "output_tokens": {
+      "A": 122,
+      "B": 127,
+      "C": 165,
+      "D": 125,
+      "N": 77
+    },
+    "overlap_BC": 3,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 144,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "pool10": 4,
+      "pool50": 4
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 2873,
+      "B": 2551,
+      "C": 2346,
+      "D": 539,
+      "N": 314
+    },
+    "novel": 8,
+    "output_tokens": {
+      "A": 162,
+      "B": 164,
+      "C": 157,
+      "D": 139,
+      "N": 89
+    },
+    "overlap_BC": 4,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 196,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 7,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 4,
+      "pool10": 0,
+      "pool50": 7
+    },
+    "hit": {
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3599,
+      "B": 3526,
+      "C": 3238,
+      "D": 840,
+      "N": 310
+    },
+    "novel": 3,
+    "output_tokens": {
+      "A": 155,
+      "B": 180,
+      "C": 129,
+      "D": 212,
+      "N": 88
+    },
+    "overlap_BC": 2,
+    "required_blocks": 3,
+    "sufficient": {
+      "A": "no",
+      "B": "no",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 142,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 3,
+    "covered": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "pool10": 3,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3071,
+      "B": 3067,
+      "C": 3071,
+      "D": 525,
+      "N": 312
+    },
+    "novel": 3,
+    "output_tokens": {
+      "A": 145,
+      "B": 138,
+      "C": 145,
+      "D": 145,
+      "N": 81
+    },
+    "overlap_BC": 5,
+    "required_blocks": 1,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 173,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3,
+      "N": 0
+    },
+    "clues": 6,
+    "covered": {
+      "A": 3,
+      "B": 1,
+      "C": 1,
+      "pool10": 3,
+      "pool50": 6
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3123,
+      "B": 3046,
+      "C": 2983,
+      "D": 785,
+      "N": 293
+    },
+    "novel": 6,
+    "output_tokens": {
+      "A": 204,
+      "B": 180,
+      "C": 183,
+      "D": 266,
+      "N": 87
+    },
+    "overlap_BC": 4,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 162,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 1,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3444,
+      "B": 3349,
+      "C": 2980,
+      "D": 873,
+      "N": 299
+    },
+    "novel": 5,
+    "output_tokens": {
+      "A": 214,
+      "B": 207,
+      "C": 176,
+      "D": 150,
+      "N": 87
+    },
+    "overlap_BC": 3,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 14,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3,
+      "N": 0
+    },
+    "clues": 3,
+    "covered": {
+      "A": 3,
+      "B": 0,
+      "C": 0,
+      "pool10": 3,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3017,
+      "B": 3467,
+      "C": 3470,
+      "D": 462,
+      "N": 296
+    },
+    "novel": 4,
+    "output_tokens": {
+      "A": 206,
+      "B": 190,
+      "C": 217,
+      "D": 182,
+      "N": 89
+    },
+    "overlap_BC": 5,
+    "required_blocks": 3,
+    "sufficient": {
+      "A": "yes",
+      "B": "no",
+      "C": "no",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 148,
+    "citations": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 3,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 0,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3480,
+      "B": 3398,
+      "C": 3399,
+      "D": 525,
+      "N": 295
+    },
+    "novel": 3,
+    "output_tokens": {
+      "A": 95,
+      "B": 90,
+      "C": 91,
+      "D": 139,
+      "N": 76
+    },
+    "overlap_BC": 5,
+    "required_blocks": 3,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 176,
+    "citations": {
+      "A": 3,
+      "B": 2,
+      "C": 2,
+      "D": 3,
+      "N": 0
+    },
+    "clues": 8,
+    "covered": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "pool10": 1,
+      "pool50": 8
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 2771,
+      "B": 3195,
+      "C": 3196,
+      "D": 1214,
+      "N": 285
+    },
+    "novel": 1,
+    "output_tokens": {
+      "A": 214,
+      "B": 175,
+      "C": 185,
+      "D": 164,
+      "N": 74
+    },
+    "overlap_BC": 5,
+    "required_blocks": 7,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 193,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 1,
+      "B": 2,
+      "C": 2,
+      "pool10": 3,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3300,
+      "B": 3383,
+      "C": 3381,
+      "D": 512,
+      "N": 285
+    },
+    "novel": 7,
+    "output_tokens": {
+      "A": 115,
+      "B": 169,
+      "C": 138,
+      "D": 83,
+      "N": 73
+    },
+    "overlap_BC": 5,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 44,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 11,
+    "covered": {
+      "A": 4,
+      "B": 8,
+      "C": 5,
+      "pool10": 9,
+      "pool50": 11
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 0,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3213,
+      "B": 3223,
+      "C": 3126,
+      "D": 1299,
+      "N": 297
+    },
+    "novel": 1,
+    "output_tokens": {
+      "A": 180,
+      "B": 185,
+      "C": 194,
+      "D": 114,
+      "N": 87
+    },
+    "overlap_BC": 2,
+    "required_blocks": 7,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 9,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 3,
+    "covered": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "pool10": 3,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3552,
+      "B": 3420,
+      "C": 3418,
+      "D": 456,
+      "N": 295
+    },
+    "novel": 4,
+    "output_tokens": {
+      "A": 143,
+      "B": 146,
+      "C": 144,
+      "D": 121,
+      "N": 81
+    },
+    "overlap_BC": 5,
+    "required_blocks": 1,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 154,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3,
+      "N": 0
+    },
+    "clues": 9,
+    "covered": {
+      "A": 1,
+      "B": 1,
+      "C": 0,
+      "pool10": 1,
+      "pool50": 8
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 2912,
+      "B": 2812,
+      "C": 2712,
+      "D": 975,
+      "N": 297
+    },
+    "novel": 2,
+    "output_tokens": {
+      "A": 172,
+      "B": 173,
+      "C": 159,
+      "D": 178,
+      "N": 72
+    },
+    "overlap_BC": 1,
+    "required_blocks": 5,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 172,
+    "citations": {
+      "A": 3,
+      "B": 2,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 14,
+    "covered": {
+      "A": 4,
+      "B": 4,
+      "C": 1,
+      "pool10": 4,
+      "pool50": 9
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3468,
+      "B": 3411,
+      "C": 3451,
+      "D": 1009,
+      "N": 284
+    },
+    "novel": 4,
+    "output_tokens": {
+      "A": 184,
+      "B": 152,
+      "C": 226,
+      "D": 156,
+      "N": 71
+    },
+    "overlap_BC": 2,
+    "required_blocks": 7,
+    "sufficient": {
+      "A": "no",
+      "B": "no",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 16,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 2,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "pool10": 4,
+      "pool50": 4
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 0,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3167,
+      "B": 3289,
+      "C": 3286,
+      "D": 537,
+      "N": 305
+    },
+    "novel": 5,
+    "output_tokens": {
+      "A": 236,
+      "B": 202,
+      "C": 190,
+      "D": 139,
+      "N": 83
+    },
+    "overlap_BC": 5,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 82,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 2,
+    "covered": {
+      "A": 1,
+      "B": 2,
+      "C": 2,
+      "pool10": 2,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3286,
+      "B": 3254,
+      "C": 3253,
+      "D": 374,
+      "N": 290
+    },
+    "novel": 5,
+    "output_tokens": {
+      "A": 217,
+      "B": 171,
+      "C": 167,
+      "D": 101,
+      "N": 82
+    },
+    "overlap_BC": 5,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "no",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 50,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 2,
+    "covered": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "pool10": 2,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3247,
+      "B": 3440,
+      "C": 3479,
+      "D": 391,
+      "N": 281
+    },
+    "novel": 5,
+    "output_tokens": {
+      "A": 169,
+      "B": 167,
+      "C": 187,
+      "D": 160,
+      "N": 75
+    },
+    "overlap_BC": 4,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 121,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 8,
+    "covered": {
+      "A": 6,
+      "B": 6,
+      "C": 6,
+      "pool10": 6,
+      "pool50": 8
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3347,
+      "B": 3056,
+      "C": 3132,
+      "D": 745,
+      "N": 306
+    },
+    "novel": 2,
+    "output_tokens": {
+      "A": 150,
+      "B": 171,
+      "C": 171,
+      "D": 183,
+      "N": 103
+    },
+    "overlap_BC": 3,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 65,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 3,
+      "B": 3,
+      "C": 4,
+      "pool10": 3,
+      "pool50": 4
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3081,
+      "B": 2991,
+      "C": 3065,
+      "D": 622,
+      "N": 290
+    },
+    "novel": 6,
+    "output_tokens": {
+      "A": 216,
+      "B": 174,
+      "C": 147,
+      "D": 123,
+      "N": 80
+    },
+    "overlap_BC": 3,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 215,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 0,
+      "N": 0
+    },
+    "clues": 6,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 0,
+      "pool50": 4
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3361,
+      "B": 3385,
+      "C": 3387,
+      "D": 820,
+      "N": 283
+    },
+    "novel": 7,
+    "output_tokens": {
+      "A": 147,
+      "B": 174,
+      "C": 172,
+      "D": 79,
+      "N": 81
+    },
+    "overlap_BC": 5,
+    "required_blocks": 5,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 188,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 6,
+    "covered": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "pool10": 4,
+      "pool50": 6
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 2647,
+      "B": 2660,
+      "C": 3151,
+      "D": 838,
+      "N": 288
+    },
+    "novel": 6,
+    "output_tokens": {
+      "A": 188,
+      "B": 182,
+      "C": 172,
+      "D": 104,
+      "N": 78
+    },
+    "overlap_BC": 3,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 112,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "pool10": 2,
+      "pool50": 4
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3644,
+      "B": 3512,
+      "C": 3513,
+      "D": 461,
+      "N": 285
+    },
+    "novel": 7,
+    "output_tokens": {
+      "A": 118,
+      "B": 150,
+      "C": 145,
+      "D": 128,
+      "N": 77
+    },
+    "overlap_BC": 5,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 141,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 2,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 2,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "pool10": 0,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3437,
+      "B": 3438,
+      "C": 3287,
+      "D": 812,
+      "N": 311
+    },
+    "novel": 5,
+    "output_tokens": {
+      "A": 248,
+      "B": 152,
+      "C": 164,
+      "D": 128,
+      "N": 96
+    },
+    "overlap_BC": 3,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "no",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 46,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 7,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 2,
+      "pool10": 0,
+      "pool50": 7
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3406,
+      "B": 3305,
+      "C": 3376,
+      "D": 919,
+      "N": 303
+    },
+    "novel": 7,
+    "output_tokens": {
+      "A": 182,
+      "B": 186,
+      "C": 220,
+      "D": 176,
+      "N": 81
+    },
+    "overlap_BC": 2,
+    "required_blocks": 6,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 52,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 2,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 5,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 2,
+      "pool10": 0,
+      "pool50": 5
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 2891,
+      "B": 2888,
+      "C": 3032,
+      "D": 661,
+      "N": 286
+    },
+    "novel": 6,
+    "output_tokens": {
+      "A": 187,
+      "B": 246,
+      "C": 154,
+      "D": 122,
+      "N": 81
+    },
+    "overlap_BC": 2,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 178,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 12,
+    "covered": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "pool10": 1,
+      "pool50": 5
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 1924,
+      "B": 2582,
+      "C": 2578,
+      "D": 1910,
+      "N": 304
+    },
+    "novel": 1,
+    "output_tokens": {
+      "A": 166,
+      "B": 188,
+      "C": 206,
+      "D": 220,
+      "N": 85
+    },
+    "overlap_BC": 5,
+    "required_blocks": 11,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 227,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 3,
+      "N": 0
+    },
+    "clues": 2,
+    "covered": {
+      "A": 2,
+      "B": 2,
+      "C": 1,
+      "pool10": 2,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 0,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3050,
+      "B": 3041,
+      "C": 3058,
+      "D": 606,
+      "N": 297
+    },
+    "novel": 8,
+    "output_tokens": {
+      "A": 175,
+      "B": 173,
+      "C": 172,
+      "D": 170,
+      "N": 78
+    },
+    "overlap_BC": 3,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 47,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 2,
+      "D": 0,
+      "N": 0
+    },
+    "clues": 2,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 2,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3159,
+      "B": 3099,
+      "C": 3092,
+      "D": 871,
+      "N": 294
+    },
+    "novel": 5,
+    "output_tokens": {
+      "A": 248,
+      "B": 251,
+      "C": 189,
+      "D": 88,
+      "N": 78
+    },
+    "overlap_BC": 5,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "no",
+      "B": "no",
+      "C": "no",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 97,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 0,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 0,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3204,
+      "B": 3292,
+      "C": 3377,
+      "D": 799,
+      "N": 286
+    },
+    "novel": 4,
+    "output_tokens": {
+      "A": 199,
+      "B": 162,
+      "C": 156,
+      "D": 87,
+      "N": 64
+    },
+    "overlap_BC": 2,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 13,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 2,
+      "B": 4,
+      "C": 4,
+      "pool10": 4,
+      "pool50": 4
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3085,
+      "B": 3143,
+      "C": 3144,
+      "D": 789,
+      "N": 292
+    },
+    "novel": 8,
+    "output_tokens": {
+      "A": 176,
+      "B": 167,
+      "C": 168,
+      "D": 158,
+      "N": 84
+    },
+    "overlap_BC": 5,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 154,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 0,
+      "N": 0
+    },
+    "clues": 17,
+    "covered": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "pool10": 2,
+      "pool50": 8
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3049,
+      "B": 3163,
+      "C": 3195,
+      "D": 1605,
+      "N": 285
+    },
+    "novel": 2,
+    "output_tokens": {
+      "A": 143,
+      "B": 166,
+      "C": 149,
+      "D": 97,
+      "N": 82
+    },
+    "overlap_BC": 4,
+    "required_blocks": 13,
+    "sufficient": {
+      "A": "no",
+      "B": "unclear",
+      "C": "no",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 226,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 6,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 0,
+      "pool50": 1
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 2554,
+      "B": 2771,
+      "C": 2770,
+      "D": 885,
+      "N": 281
+    },
+    "novel": 8,
+    "output_tokens": {
+      "A": 150,
+      "B": 224,
+      "C": 233,
+      "D": 132,
+      "N": 77
+    },
+    "overlap_BC": 5,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "no",
+      "B": "no",
+      "C": "no",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 160,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 6,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 1,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3173,
+      "B": 3317,
+      "C": 3412,
+      "D": 777,
+      "N": 284
+    },
+    "novel": 7,
+    "output_tokens": {
+      "A": 127,
+      "B": 177,
+      "C": 156,
+      "D": 108,
+      "N": 82
+    },
+    "overlap_BC": 3,
+    "required_blocks": 6,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 147,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 5,
+    "covered": {
+      "A": 0,
+      "B": 5,
+      "C": 5,
+      "pool10": 5,
+      "pool50": 5
+    },
+    "hit": {
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3319,
+      "B": 3287,
+      "C": 3287,
+      "D": 669,
+      "N": 297
+    },
+    "novel": 3,
+    "output_tokens": {
+      "A": 192,
+      "B": 190,
+      "C": 175,
+      "D": 103,
+      "N": 74
+    },
+    "overlap_BC": 5,
+    "required_blocks": 1,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 181,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 0,
+      "pool50": 0
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 2678,
+      "B": 2383,
+      "C": 2380,
+      "D": 890,
+      "N": 301
+    },
+    "novel": 1,
+    "output_tokens": {
+      "A": 182,
+      "B": 192,
+      "C": 189,
+      "D": 142,
+      "N": 81
+    },
+    "overlap_BC": 5,
+    "required_blocks": 3,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 104,
+    "citations": {
+      "A": 3,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 3,
+    "covered": {
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "pool10": 1,
+      "pool50": 3
+    },
+    "hit": {
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 2771,
+      "B": 2847,
+      "C": 2847,
+      "D": 819,
+      "N": 300
+    },
+    "novel": 8,
+    "output_tokens": {
+      "A": 195,
+      "B": 136,
+      "C": 179,
+      "D": 154,
+      "N": 94
+    },
+    "overlap_BC": 5,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 120,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 6,
+    "covered": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "pool10": 3,
+      "pool50": 6
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3043,
+      "B": 2988,
+      "C": 3042,
+      "D": 737,
+      "N": 278
+    },
+    "novel": 2,
+    "output_tokens": {
+      "A": 167,
+      "B": 165,
+      "C": 134,
+      "D": 107,
+      "N": 85
+    },
+    "overlap_BC": 4,
+    "required_blocks": 6,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 76,
+    "citations": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 0,
+      "N": 0
+    },
+    "clues": 5,
+    "covered": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "pool10": 3,
+      "pool50": 5
+    },
+    "hit": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 2917,
+      "B": 2818,
+      "C": 2819,
+      "D": 713,
+      "N": 325
+    },
+    "novel": 2,
+    "output_tokens": {
+      "A": 167,
+      "B": 150,
+      "C": 163,
+      "D": 89,
+      "N": 89
+    },
+    "overlap_BC": 5,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 104,
+    "citations": {
+      "A": 2,
+      "B": 2,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 2,
+    "covered": {
+      "A": 1,
+      "B": 1,
+      "C": 0,
+      "pool10": 1,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 0,
+      "D": 1,
+      "N": 0
+    },
+    "input_tokens": {
+      "A": 3076,
+      "B": 3025,
+      "C": 2823,
+      "D": 686,
+      "N": 283
+    },
+    "novel": 8,
+    "output_tokens": {
+      "A": 163,
+      "B": 181,
+      "C": 167,
+      "D": 97,
+      "N": 79
+    },
+    "overlap_BC": 1,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 203,
+    "citations": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 1,
+      "N": 0
+    },
+    "clues": 4,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 1,
+      "pool50": 2
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3445,
+      "B": 3116,
+      "C": 3022,
+      "D": 501,
+      "N": 303
+    },
+    "novel": 3,
+    "output_tokens": {
+      "A": 154,
+      "B": 208,
+      "C": 209,
+      "D": 111,
+      "N": 84
+    },
+    "overlap_BC": 4,
+    "required_blocks": 4,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "yes",
+      "N": "no"
+    }
+  },
+  {
+    "bad_quotes": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "N": 0
+    },
+    "chunks": 57,
+    "citations": {
+      "A": 3,
+      "B": 2,
+      "C": 3,
+      "D": 2,
+      "N": 0
+    },
+    "clues": 2,
+    "covered": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "pool10": 0,
+      "pool50": 1
+    },
+    "hit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "N": 1
+    },
+    "input_tokens": {
+      "A": 3047,
+      "B": 3036,
+      "C": 3035,
+      "D": 497,
+      "N": 329
+    },
+    "novel": 4,
+    "output_tokens": {
+      "A": 199,
+      "B": 158,
+      "C": 167,
+      "D": 211,
+      "N": 75
+    },
+    "overlap_BC": 4,
+    "required_blocks": 2,
+    "sufficient": {
+      "A": "yes",
+      "B": "yes",
+      "C": "yes",
+      "D": "no",
+      "N": "no"
+    }
+  }
+]

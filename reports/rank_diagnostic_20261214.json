@@ -1,0 +1,35 @@
+{
+  "n": 44,
+  "C_feasible_missed": 15,
+  "C_missing_blocks_histogram": {
+    "1": 6,
+    "2": 5,
+    "3": 4
+  },
+  "C_last_required_positions": [
+    6,
+    7,
+    10,
+    12,
+    19,
+    20,
+    24,
+    24,
+    26,
+    32,
+    37,
+    38,
+    47,
+    49,
+    49
+  ],
+  "C_last_required_median": 24,
+  "C_feasible_missed_correct": 12,
+  "shared_BC_candidates": {
+    "n_any_raw_score_difference": 42,
+    "max_absolute_difference": 0.01171875,
+    "different_order_within_shared": 0,
+    "different_top_five_within_shared": 0
+  },
+  "meaning": "Post-hoc rank locations of the last required block among feasible C misses. Does not test a new cutoff. B and C independently scored the shared prefix."
+}

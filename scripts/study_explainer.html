@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>从一部长篇小说到五个片段 · COMP 4221</title>
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f8f8f4,#101817);--ink:light-dark(#152e30,#eff6f4);--muted:light-dark(#516769,#b3c6c5);--rule:light-dark(#cfded9,#34504f);--card:light-dark(#fff,#182423);--green:light-dark(#006655,#75dcc1);--blue:light-dark(#33597d,#a7cef9);--red:light-dark(#9a3b22,#ffbaa0);--gold:light-dark(#7a5904,#f6d26d);--pale:color-mix(in srgb,var(--green) 8%,var(--card))}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.78 'Microsoft YaHei UI','PingFang SC',system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(calc(100% - 38px),910px);margin:auto;padding:38px 0 54px}
+h1,h2,h3,p,ul{margin:0}h1{font-size:clamp(27px,4.8vw,42px);line-height:1.34;letter-spacing:-.045em}h2{font-size:23px;line-height:1.45;margin:5px 0 11px}h3{font-size:17px}strong{color:var(--green)}a{color:var(--green)}
+p+p{margin-top:11px}.lead{font-size:18px;max-width:44em}.eyebrow{color:var(--green);font-size:13px;font-weight:700;letter-spacing:.08em}.muted,small{font-size:14px;color:var(--muted)}
+section{padding-top:32px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.split{justify-content:space-between}
+header{display:grid;gap:17px;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+.panel{padding:22px;background:var(--card);border:1px solid var(--rule);border-radius:16px;display:grid;gap:17px;margin:14px 0}
+label{font-weight:600}button,select{color:inherit;font:inherit;line-height:1.4;padding:9px 14px;border:1px solid var(--rule);border-radius:9px;background:var(--card);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.pair{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+#metric{font-size:clamp(21px,3.6vw,29px);font-weight:700;letter-spacing:-.015em;line-height:1.4}
+#interval{color:var(--muted);font-size:14px}
+#tiles{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:6px}
+.cell{background:color-mix(in srgb,var(--col) 15%,var(--card));color:var(--col);border:none;text-align:center;font:600 16px/1.3 Consolas,monospace;min-height:45px;min-width:0;padding:6px 0;border-radius:6px}
+.cell[aria-pressed=true]{background:var(--col);color:var(--card)}
+.cell[data-type="0"]{--col:var(--green)}
+.cell[data-type="1"]{--col:var(--red)}
+.cell[data-type="2"]{--col:var(--blue)}
+.cell[data-type="3"]{--col:var(--gold)}
+#legend{font-size:14px;gap:10px 18px}
+.key{display:inline-flex;align-items:center;gap:6px}
+.dot{width:11px;height:11px;border-radius:3px;display:inline-block;background:currentColor}
+#detail{background:var(--pale);border-radius:8px;padding:10px 12px;font-size:15px;min-height:48px}
+table{width:100%;font-size:15px;border-collapse:collapse;margin:15px 0 8px}
+td,th{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:right}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th{color:var(--muted);font-size:14px}
+td:first-child{font-weight:600}
+tr.focus{background:var(--pale)}
+blockquote{margin:16px 0;border-left:3px solid var(--green);padding:12px 18px;background:var(--pale)}
+footer{padding:22px 0 0;margin-top:32px;border-top:1px solid var(--rule)}
+details{border-bottom:1px solid var(--rule);padding:13px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:9px}
+@media(max-width:705px){#tiles{grid-template-columns:repeat(8,minmax(0,1fr))}main{width:calc(100% - 26px);padding-top:22px}body{font-size:15px}.panel{padding:15px}.lead{font-size:16px}td,th{font-size:13px;padding:8px 4px}}
+@media(max-width:480px){#tiles{grid-template-columns:repeat(6,minmax(0,1fr))}#pair{max-width:100%;width:100%;font-size:15px}.panel{gap:12px}.cell{min-height:44px}}
+@media(max-width:365px){#tiles{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media print{section,table,.panel{break-inside:avoid}body{color-scheme:light;font-size:10pt}main{padding:0;width:100%}.cell{min-height:28px}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="row split"><span class="eyebrow">COMP 4221　 /　 DetectiveQA</span><span class="muted">组内讲解 · 建议盲评后阅读</span></div>
+<h1>从一部长篇小说到五个片段</h1>
+<p class="lead">想象你只能给答题的人五张书摘。先找十张再挑五张，和先找五十张再挑五张，哪一种更能帮他答对？</p>
+<p>我们用同一个模型回答 8 本中文小说里的 44 道四选一题。扩大搜索范围后，更多线索确实进入了候选名单。然而交到模型手里的五个片段，平均只多覆盖了 <strong>0.36 个百分点</strong>的标注线索。</p>
+</header>
+<section>
+<div class="eyebrow">01　/　实验设计</div>
+<h2>每道题都答五遍，每次只换能看到的材料</h2>
+<table>
+<thead><tr><th scope="col">模型拿到什么</th><th scope="col">答对</th><th scope="col">正确率</th><th scope="col">线索齐全</th></tr></thead>
+<tbody id="table"></tbody>
+</table>
+<p class="muted">A、B、C 都读 5 个片段，每段最多 512 个检索模型的词元。B、C 使用同一个重排模型。N 强制选一个选项。D 直接拿到出题人标注的段落，看不到答案解析，也不受五段限制。</p>
+</section>
+<section>
+<div class="eyebrow">02　/　逐题比较</div>
+<h2>换一种选法，具体哪些题变了？</h2>
+<div class="panel">
+<div class="row split"><div class="row"><button id="change" aria-pressed="true">看答题变化</button><button id="trace" aria-pressed="false">看线索去向</button></div><label class="pair"><span id="pairlabel">比较</span><select id="pair"></select></label></div>
+<div aria-live="polite"><div id="metric"></div><div id="interval"></div></div>
+<div id="detail" aria-live="polite"></div>
+<div id="tiles" role="group" aria-label="按匿名记录表顺序排列的四十四道题，选择后显示该题详情"></div>
+<div id="legend" class="row"></div>
+</div>
+<p class="muted">编号沿用打乱顺序后的匿名表行号，不能对应到复核页。点每个格子可以看该题变化。区间来自整本小说一起抽样的 10,000 次重复计算。</p>
+<blockquote><b>怎么讲这个结果？</b> 把 A 换成 C，既扩大了候选范围，也加入了重排，共多答对 5 道。把 B 换成 C 才能单独看候选数量，净增 3 道，区间包含零。还有 1 道题两次拿到的正文和选项完全一样，答题结果却变了，不能把这 1 道进步算作检索的功劳。</blockquote>
+</section>
+<section>
+<div class="eyebrow">03　/　找到和选中</div>
+<h2>有 15 道题，线索已经在手边，最后却挑漏了</h2>
+<p>把搜索范围从最多 10 段扩到最多 50 段，候选里的线索覆盖率从 <strong>46.87%</strong> 升到 <strong>80.84%</strong>。挑完五段后，两组只剩 37.41% 和 37.77%。前一个数字衡量找回来了多少，后一个阶段才决定模型读到了多少。</p>
+<p>在 C 组的 44 道题中，17 道的候选池里仍缺线索，4 道的线索至少要六个片段才能放下，15 道能放下但漏选了，8 道全部选中。那 15 道中，排在最后的必要片段的排名中位数是第 24 名。</p>
+<p>漏选的 15 道里模型依然答对了 12 道。故事里可能有同样能说明问题的其他段落，模型也可能凭选项猜对。<strong>对照标准答案、查原话是否存在、判断原话能否说明结论，是三件事。</strong></p>
+</section>
+<section>
+<div class="eyebrow">04　/　为什么还要人看</div>
+<h2>纯 AI 纠正和人参与纠正有什么差别？</h2>
+<p>上次大家一起复核了 36 份旧回答。我们把当时的材料和同一份 AI 初稿交给另一个模型独立修改。它看不到你们的修改。有一条回传编号不匹配，严格比较保留了 35 条。</p>
+<table><thead><tr><th>同一份初稿上的变化</th><th>条数</th></tr></thead><tbody>
+<tr><td>两边都保留了原判断</td><td>27</td></tr>
+<tr><td>只有 AI 改了</td><td>6</td></tr>
+<tr><td>只有你们改了</td><td>2</td></tr>
+<tr><td>两边都改了</td><td>0</td></tr>
+</tbody></table>
+<p>双方改的地方完全错开了。这个结果衡量两边判断是否一致，无法决定谁更准确。把编号有误的那条按原请求配回，四项全部一致的比例为 28/36，主要观察不变。</p>
+<p><b>改题库要更小心。</b> 在开发集 20 题上，AI 提议改 3 个答案。照单全收会让同系列模型在指定证据下的成绩从 15/20 升到 18/20，核对后文却发现其中两项与后文冲突。正式抽样的另 20 题中，AI 只判定 6 题能选出唯一答案，均与原答案一致。其他 14 题中，11 题缺信息，3 题有多个合理解释。原答案都保留了。</p>
+<p><b>新的人评要独立做。</b> 预选的 20 道题中，三个系统各答对 14 道。60 份回答里，每份引用的文字都能在原段找到。AI 只认为其中 27 份的引用充分支持结论。你们会在看不到 AI 评分的情况下判断同样的材料，再比较人和 AI 的分歧。新的人评仍待回收。</p>
+</section>
+<section>
+<div class="eyebrow">05　/　答辩准备</div>
+<h2>老师可能追问什么？</h2>
+<details><summary>为什么没有跑原先计划的 100 题？</summary><p>早期试答接触了 10 本测试小说。为了避免用见过的故事冒充没见过的故事，同一本书的 56 道题全部排除。保留的 44 道题来自 8 本书。这个规则在正式检索前锁定。</p></details>
+<details><summary>为什么主比较区间为正，却只说值得继续验证？</summary><p>按题目平均，C 比 A 高 11.36 个百分点，按小说抽样的区间为 +2.27 至 +21.43。把同一本书的题合起来，只有 4 本书的净差不为零。把两组在整本书上对调，枚举 16 种有效组合，有 2 种的绝对差至少一样大。这是事后检查，提醒我们少数几本小说可能改变结论。</p></details>
+<details><summary>在其他数据集也能提高吗？</summary><p>11 月允许拒答的开发实验中，扩大重排组相对直接检索在 DetectiveQA 持平，在 MuSiQue 和 QuALITY 都各少答对 2 题。那批模型指纹、任务和拒答规则不同，不能与 12 月正式分数合并。</p></details>
+<details><summary>下一次最值得验证什么？</summary><p>试试看已经选中一个片段后，下一个片段能否补上缺的关系或时间信息。应当先在开发集试验，再换一批小说验证。当前 44 道题只保留本次结果。</p></details>
+</section>
+<footer class="muted">2026 年 12 月 15 日 · 正式实验与 AI 核查已完成 · 个人贡献与独立人评待组员确认。数据来自本项目冻结的匿名逐题表、评分和核查汇总。</footer>
+</main>
+<script type="application/json" id="data">@@ANON@@</script>
+<script>
+'use strict';
+const el=k=>document.getElementById(k),{rows,intervals}=JSON.parse(el('data').textContent);
+const methods={A:'直接找五段',B:'最多 10 段中挑五段',C:'最多 50 段中挑五段',N:'不提供原文',D:'直接给标注段落'};
+const pairs={'C-A':'A → C　整套方法','C-B':'B → C　只扩大候选池','B-A':'A → B　加入小池重排','A-N':'N → A　增加直接检索','D-C':'C → D　改用标注段落'};
+const groups={C:'C　最多 50 段',B:'B　最多 10 段'};
+const node=(tag,s)=>{const e=document.createElement(tag);e.textContent=s;return e};
+const sum=(f)=>rows.reduce((n,x)=>n+Number(f(x)),0);
+const signed=x=>(x>0?'+':'')+(100*x).toFixed(2);
+const count=rows.length;
+let mode='change',index=0,current=[],pair='C-A',group='C';
+for(const k of Object.keys(methods)){
+ const h=sum(r=>r.hit[k]),t=node('tr','');
+ if(k==='C')t.className='focus';
+ t.append(node('td',k+'　'+methods[k]),node('td',h+'/'+count),node('td',(100*h/count).toFixed(1)+'%'),node('td','ABC'.includes(k)?sum(r=>r.covered[k]===r.clues)+' 题':'—'));el('table').append(t)
+}
+const code=i=>String(i+1).padStart(2,'0');
+function select(i){
+ index=i;
+ [...el('tiles').children].forEach((e,n)=>e.setAttribute('aria-pressed',String(i===n)));
+ el('detail').textContent=code(i)+' · 第 '+rows[i].novel+' 本　'+current[i].description;
+}
+function render(reset){
+ const changed=mode==='change';
+ const [a,b]=pair.split('-'),k=group,source=k==='C'?'pool50':'pool10';
+ const key=changed?['由错变对','由对变错','两次都对','两次都错']:['最后选齐','装得下却漏选','候选里缺线索','五段装不下'];
+ const counts=[0,0,0,0];
+ current=rows.map(r=>{
+  let type,description;
+  if(changed){
+   const offset=m=>m+(r.hit[m]?' 对':' 错')+('ABC'.includes(m)?'（覆盖 '+r.covered[m]+'/'+r.clues+'）':'');
+   type=r.hit[a]?(r.hit[b]?2:0):(r.hit[b]?1:3);
+   description=offset(b)+' → '+offset(a)+'　'+key[type];
+  }else{
+   type=r.covered[k]===r.clues?0:r.covered[source]<r.clues?2:r.required_blocks>5?3:1;
+   description='候选覆盖 '+r.covered[source]+'/'+r.clues+'，最终 '+r.covered[k]+'/'+r.clues+'，全部至少需 '+r.required_blocks+' 段。'+key[type]+'。';
+  }
+  counts[type]++;return {type,description};
+ });
+ if(changed){
+  const d=counts[0]-counts[1];
+  el('metric').textContent=counts[0]+' 题进步，'+counts[1]+' 题退步，净'+(d>=0?'增 ':'减 ')+Math.abs(d)+' 题';
+  el('interval').textContent='正确率变化 '+signed(d/count)+' 个百分点，95% 区间为 '+intervals[pair].map(signed).join(' 至 ')+'。';
+ }else{
+  el('metric').textContent=(count-counts[2])+' 题候选里找齐，最终保留 '+counts[0]+' 题';
+  el('interval').textContent='先看候选是否齐全，再看能否装进五段。每道题只归入一类。'
+ }
+ const grid=el('tiles');grid.replaceChildren();el('legend').replaceChildren();
+ current.forEach(({type,description},i)=>{
+  const b=node('button',code(i));b.type='button';b.className='cell';b.dataset.type=type;b.setAttribute('aria-label','匿名题 '+code(i)+'，'+description);b.onclick=()=>select(i);grid.append(b)
+ });
+ key.forEach((s,i)=>{
+  const e=node('span','');e.className='key';const dot=node('span','');dot.className='dot';dot.style.color='var(--'+['green','red','blue','gold'][i]+')';
+  e.append(dot,node('span',s+' '+counts[i]));el('legend').append(e)
+ });
+ const preferred=current.findIndex(x=>x.type===(changed?0:1));
+ select(reset?Math.max(0,preferred):index);
+}
+function switchMode(m){
+ mode=m;
+ for(const id of ['change','trace'])el(id).setAttribute('aria-pressed',String(m===id));
+ const opt=el('pair');opt.replaceChildren();
+ el('pairlabel').textContent=m==='change'?'比较':'方法';
+ for(const [v,s] of Object.entries(m==='change'?pairs:groups)){
+  const o=node('option',s);o.value=v;opt.append(o)
+ }
+ opt.value=m==='change'?pair:group;render(true);
+}
+el('pair').onchange=e=>{if(mode==='change')pair=e.target.value;else group=e.target.value;render(false)};
+for(const m of ['change','trace'])el(m).onclick=()=>switchMode(m);
+switchMode('change');
+</script>
+</body>
+</html>
