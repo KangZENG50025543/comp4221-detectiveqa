@@ -1,0 +1,855 @@
+{
+  "queue_sha256": "ebaeb982c7170ead32400dc99a21cf6929ac8bb53fee10aadf30e164b8acce71",
+  "outputs_sha256": "132bc8bb30f5a9ec0ee28e561d297c50c1596a2053963c6a54867882dae6b1f3",
+  "design": {
+    "status": "Development diagnostic motivated by the completed assisted review. No formal items re-evaluated. Frozen before local inference.",
+    "population": "All 56 fixed November development C outputs, excluding abstentions, missing or non-verbatim quotations. One response per question. Counts by dataset and pooled for this particular mix only.",
+    "primary": "Difference in local full-support rate for the original quotations with all original background vs quotations alone. Answer, explanation, actual quotations, options, question and system are unchanged. Two-sided exact sign test on discordant valid pairs. Seed 422119, 10000 stratified paired bootstrap draws.",
+    "secondary": [
+      "Repeat after matching count and Unicode character length with verbatim spans from other uncited paragraphs of the same five blocks.",
+      "Compare the original full set with just its first quote in cases with two or more citations. Report quote-only and context-visible results separately.",
+      "First-only changes available length. The substitute may contain relevant evidence, and may cut a sentence. It is not a human-labeled negative."
+    ],
+    "limits": "No initial ratings or human judgments enter any prompt. Only exact full, partial, none or unclear after trimming are valid. Invalid outputs stay missing. No repairs. Do not equate full-support rate with accuracy."
+  },
+  "model": "Qwen3.5-9B-Q4_K_M.gguf",
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "unique_prompts": 256,
+  "invalid_unique": 0,
+  "excluded_counts": {
+    "abstained": 12
+  },
+  "anonymous": [
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "partial",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 4,
+      "labels": {
+        "original_visible": "partial",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 1,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "partial"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "partial",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 4,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 4,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "partial",
+        "first_visible": "partial",
+        "first_quotes": "none",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "partial",
+        "original_quotes": "partial",
+        "first_visible": "partial",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "partial"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 4,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "full",
+        "control_quotes": "partial"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "partial"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "partial",
+        "first_visible": "full",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "full"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "partial",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "partial",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "partial"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "partial",
+        "original_quotes": "partial",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 1,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 4,
+      "labels": {
+        "original_visible": "partial",
+        "original_quotes": "partial",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 4,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "partial"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 1,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 2,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "detectiveqa",
+      "n_cites": 1,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "partial",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "musique",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "full",
+        "first_visible": "full",
+        "first_quotes": "full",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    },
+    {
+      "dataset": "quality",
+      "n_cites": 3,
+      "labels": {
+        "original_visible": "full",
+        "original_quotes": "partial",
+        "first_visible": "partial",
+        "first_quotes": "partial",
+        "control_visible": "none",
+        "control_quotes": "none"
+      }
+    }
+  ],
+  "summary": {
+    "combined": {
+      "background": {
+        "eligible": 44,
+        "paired": 44,
+        "first_full": 39,
+        "second_full": 35,
+        "first_only": 6,
+        "second_only": 2,
+        "both_full": 33,
+        "neither_full": 3,
+        "full_rate_difference": 0.09090909,
+        "same_label": 36,
+        "paired_95": [
+          -0.02272727,
+          0.22727273
+        ],
+        "exact_two_sided_p": 0.2890625
+      },
+      "control_background": {
+        "eligible": 44,
+        "paired": 44,
+        "first_full": 1,
+        "second_full": 1,
+        "first_only": 1,
+        "second_only": 1,
+        "both_full": 0,
+        "neither_full": 42,
+        "full_rate_difference": 0.0,
+        "same_label": 25
+      },
+      "original_vs_control_quoted": {
+        "eligible": 44,
+        "paired": 44,
+        "first_full": 35,
+        "second_full": 1,
+        "first_only": 34,
+        "second_only": 0,
+        "both_full": 1,
+        "neither_full": 9,
+        "full_rate_difference": 0.77272727,
+        "same_label": 2
+      },
+      "original_vs_control_visible": {
+        "eligible": 44,
+        "paired": 44,
+        "first_full": 39,
+        "second_full": 1,
+        "first_only": 38,
+        "second_only": 0,
+        "both_full": 1,
+        "neither_full": 5,
+        "full_rate_difference": 0.86363636,
+        "same_label": 2
+      },
+      "multi_vs_first_quoted": {
+        "eligible": 40,
+        "paired": 40,
+        "first_full": 31,
+        "second_full": 17,
+        "first_only": 15,
+        "second_only": 1,
+        "both_full": 16,
+        "neither_full": 8,
+        "full_rate_difference": 0.35,
+        "same_label": 23
+      },
+      "multi_vs_first_visible": {
+        "eligible": 40,
+        "paired": 40,
+        "first_full": 35,
+        "second_full": 23,
+        "first_only": 13,
+        "second_only": 1,
+        "both_full": 22,
+        "neither_full": 4,
+        "full_rate_difference": 0.3,
+        "same_label": 26
+      }
+    },
+    "detectiveqa": {
+      "background": {
+        "eligible": 18,
+        "paired": 18,
+        "first_full": 16,
+        "second_full": 14,
+        "first_only": 2,
+        "second_only": 0,
+        "both_full": 14,
+        "neither_full": 2,
+        "full_rate_difference": 0.11111111,
+        "same_label": 16
+      },
+      "control_background": {
+        "eligible": 18,
+        "paired": 18,
+        "first_full": 1,
+        "second_full": 1,
+        "first_only": 1,
+        "second_only": 1,
+        "both_full": 0,
+        "neither_full": 16,
+        "full_rate_difference": 0.0,
+        "same_label": 4
+      },
+      "original_vs_control_quoted": {
+        "eligible": 18,
+        "paired": 18,
+        "first_full": 14,
+        "second_full": 1,
+        "first_only": 13,
+        "second_only": 0,
+        "both_full": 1,
+        "neither_full": 4,
+        "full_rate_difference": 0.72222222,
+        "same_label": 2
+      },
+      "original_vs_control_visible": {
+        "eligible": 18,
+        "paired": 18,
+        "first_full": 16,
+        "second_full": 1,
+        "first_only": 15,
+        "second_only": 0,
+        "both_full": 1,
+        "neither_full": 2,
+        "full_rate_difference": 0.83333333,
+        "same_label": 2
+      },
+      "multi_vs_first_quoted": {
+        "eligible": 16,
+        "paired": 16,
+        "first_full": 12,
+        "second_full": 5,
+        "first_only": 7,
+        "second_only": 0,
+        "both_full": 5,
+        "neither_full": 4,
+        "full_rate_difference": 0.4375,
+        "same_label": 8
+      },
+      "multi_vs_first_visible": {
+        "eligible": 16,
+        "paired": 16,
+        "first_full": 14,
+        "second_full": 8,
+        "first_only": 6,
+        "second_only": 0,
+        "both_full": 8,
+        "neither_full": 2,
+        "full_rate_difference": 0.375,
+        "same_label": 10
+      }
+    },
+    "musique": {
+      "background": {
+        "eligible": 16,
+        "paired": 16,
+        "first_full": 14,
+        "second_full": 13,
+        "first_only": 3,
+        "second_only": 2,
+        "both_full": 11,
+        "neither_full": 0,
+        "full_rate_difference": 0.0625,
+        "same_label": 11
+      },
+      "control_background": {
+        "eligible": 16,
+        "paired": 16,
+        "first_full": 0,
+        "second_full": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "both_full": 0,
+        "neither_full": 16,
+        "full_rate_difference": 0.0,
+        "same_label": 15
+      },
+      "original_vs_control_quoted": {
+        "eligible": 16,
+        "paired": 16,
+        "first_full": 13,
+        "second_full": 0,
+        "first_only": 13,
+        "second_only": 0,
+        "both_full": 0,
+        "neither_full": 3,
+        "full_rate_difference": 0.8125,
+        "same_label": 0
+      },
+      "original_vs_control_visible": {
+        "eligible": 16,
+        "paired": 16,
+        "first_full": 14,
+        "second_full": 0,
+        "first_only": 14,
+        "second_only": 0,
+        "both_full": 0,
+        "neither_full": 2,
+        "full_rate_difference": 0.875,
+        "same_label": 0
+      },
+      "multi_vs_first_quoted": {
+        "eligible": 16,
+        "paired": 16,
+        "first_full": 13,
+        "second_full": 8,
+        "first_only": 5,
+        "second_only": 0,
+        "both_full": 8,
+        "neither_full": 3,
+        "full_rate_difference": 0.3125,
+        "same_label": 11
+      },
+      "multi_vs_first_visible": {
+        "eligible": 16,
+        "paired": 16,
+        "first_full": 14,
+        "second_full": 12,
+        "first_only": 3,
+        "second_only": 1,
+        "both_full": 11,
+        "neither_full": 1,
+        "full_rate_difference": 0.125,
+        "same_label": 12
+      }
+    },
+    "quality": {
+      "background": {
+        "eligible": 10,
+        "paired": 10,
+        "first_full": 9,
+        "second_full": 8,
+        "first_only": 1,
+        "second_only": 0,
+        "both_full": 8,
+        "neither_full": 1,
+        "full_rate_difference": 0.1,
+        "same_label": 9
+      },
+      "control_background": {
+        "eligible": 10,
+        "paired": 10,
+        "first_full": 0,
+        "second_full": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "both_full": 0,
+        "neither_full": 10,
+        "full_rate_difference": 0.0,
+        "same_label": 6
+      },
+      "original_vs_control_quoted": {
+        "eligible": 10,
+        "paired": 10,
+        "first_full": 8,
+        "second_full": 0,
+        "first_only": 8,
+        "second_only": 0,
+        "both_full": 0,
+        "neither_full": 2,
+        "full_rate_difference": 0.8,
+        "same_label": 0
+      },
+      "original_vs_control_visible": {
+        "eligible": 10,
+        "paired": 10,
+        "first_full": 9,
+        "second_full": 0,
+        "first_only": 9,
+        "second_only": 0,
+        "both_full": 0,
+        "neither_full": 1,
+        "full_rate_difference": 0.9,
+        "same_label": 0
+      },
+      "multi_vs_first_quoted": {
+        "eligible": 8,
+        "paired": 8,
+        "first_full": 6,
+        "second_full": 4,
+        "first_only": 3,
+        "second_only": 1,
+        "both_full": 3,
+        "neither_full": 1,
+        "full_rate_difference": 0.25,
+        "same_label": 4
+      },
+      "multi_vs_first_visible": {
+        "eligible": 8,
+        "paired": 8,
+        "first_full": 7,
+        "second_full": 3,
+        "first_only": 4,
+        "second_only": 0,
+        "both_full": 3,
+        "neither_full": 1,
+        "full_rate_difference": 0.5,
+        "same_label": 4
+      }
+    }
+  }
+}

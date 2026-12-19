@@ -129,8 +129,32 @@ def append_local(data,payload,links,plan,exports,arms):
               'local_fields_historical_four':changes(drafts,primary,local,FIELDS[:-1])})
     return data
 
-def load_exports(files):
-    return [json.loads(f.read_text(encoding='utf-8-sig'),object_pairs_hook=unique_fields) for f in files]
+def load_exports(files,payload=None,originals=None):
+    """Accept both individual JSON exports and marked Markdown in a single batch."""
+    result=[]
+    for f in files:
+        if f.suffix.lower() in ('.md','.markdown') or f.name.lower().endswith('.md.txt'):
+            from team_markdown import load_markdown
+            if payload is None:payload=packet()[0]
+            content=f.read_bytes()
+            obj=load_markdown(f,payload)
+            ensure(content==f.read_bytes(),'复核表正在修改，请保存后再汇总。')
+            if originals is not None:originals.append((obj['reviewer'],content))
+        else:
+            obj=json.loads(f.read_text(encoding='utf-8-sig'),object_pairs_hook=unique_fields)
+        result.append(obj)
+    return result
+
+def retain_markdown(dest,originals):
+    from hashlib import sha256
+    if not originals:return
+    folder=dest/'markdown'
+    folder.mkdir(exist_ok=True)
+    for slot,content in originals:
+        path=folder/(slot+'_'+sha256(content).hexdigest()+'.md')
+        if not path.exists():
+            with path.open('xb') as f:f.write(content)
+        ensure(path.read_bytes()==content,'原始 Markdown 归档冲突。')
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -139,15 +163,19 @@ def main():
     p.add_argument('--complete',action='store_true',help='Fail unless all 72 confirmations are present')
     args=p.parse_args()
     payload,links,d=packet()
-    exports=validated_exports(load_exports(args.files),payload,links)
+    originals=[]
+    exports=validated_exports(load_exports(args.files,payload,originals),payload,links)
     arms=verify_arms(payload,links,d)
     data=append_local(summary(d,exports,*arms),payload,links,d,exports,arms)
-    if args.complete:ensure(data['received']['complete'],'Incomplete. Supply the final 24 confirmations for all three slots.')
+    if args.complete and not data['received']['complete']:
+        counts=', '.join(f'{s} {len(exports[s][1]) if s in exports else 0}/24' for s in SLOTS)
+        raise ValueError('Incomplete. 请核对未勾选的条目。'+counts)
     if args.archive:
         ensure(exports and data['received']['confirmed']>0,'Refusing to archive an empty human run')
         distinct={s:obj for s,(obj,_,_) in exports.items()}
         dest=BASE/'human'/hash_obj(distinct)[:24]
         dest.mkdir(exist_ok=True,parents=True)
+        retain_markdown(dest,originals)
         for s,obj in distinct.items():unchanged_or_new(dest/(s+'.json'),obj)
         unchanged_or_new(dest/'summary.json',data)
         from team_review_report import save

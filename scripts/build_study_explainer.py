@@ -36,6 +36,20 @@ def build():
         'Revisit matched diagnostic')
     export['routes']={k:{a:v for a,v in d.items() if a in ('n','conditions','comparisons','changed_sets','primary_interval')}
                       for k,d in alternatives.items()}
+    current=report('team_aggregate_20261219.json')
+    q=report('quote_reading_20261219.json')
+    s=report('quote_singletons_20261219.json')
+    x=report('citation_scope_20261219.json')
+    require(current['received']['complete'] and current['support_by_correctness']['correct']['ratings']==
+            {'full':15,'partial':22,'none':5} and current['all']['local']['full']==52,'Review snapshot changed')
+    require([current['matched'][k]['full'] for k in ('team','Pro_revision','local')]==[8,7,17] and
+            current['all_fields_unanimous_triples']==4,'Check reviewer analysis')
+    require(q['summary']['musique_new']['links_minus_rank']['paired_95']==[-.03,.05] and
+            s['summary']['archived']['combined']['first_missed_other_single_available']==8,'Check quotation probe')
+    require(x['summary']['combined']['background']['first_full']==39 and
+            x['summary']['combined']['background']['second_full']==35,'Check background analysis')
+    export['team']=current['support_by_correctness']
+    export['singleCases']=s['summary']['archived']
     text=json.dumps(export,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     page=Path(__file__).with_name('study_explainer.html').read_text(encoding='utf8')
     require(page.count('@@ANON@@')==1,'Missing data location')

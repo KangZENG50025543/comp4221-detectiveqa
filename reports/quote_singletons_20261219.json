@@ -1,0 +1,5349 @@
+{
+  "protocol_sha256": "1a69b8349736ad4a81390b89f3a7edd1fdc64fa1bbe7877b13c18198a51bbbdd",
+  "output_lock_sha256": "00e8e20cbe4ae0eaca1616eee082d322052ac3549bcd7e76ce80793e7bc4e06b",
+  "model": "Qwen3.5-9B-Q4_K_M.gguf",
+  "design": {
+    "stage": "Post-hoc follow-up after first-versus-set outcomes. Fixed passages, same local reader. No answers or ratings supplied.",
+    "main": "All archived quotations vs every singleton on 40 November development answers with at least two verbatim citations. Test reversed order as a sensitivity.",
+    "other": "Repeat on all 155 valid relevance-ranked three-extract sets. One invalid QuALITY selection is excluded and remains a failure in the earlier full-denominator study.",
+    "interpretation": "Any singleton correct is hindsight, not a usable selector. All-correct while every single fails does not prove reasoning. Guessing and answer-bearing text remain possible. First refers to the first archived citation or highest-ranked extract. Combined ranked extracts follow source order. No pooling between families."
+  },
+  "new_calls": 571,
+  "anonymous": [
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 2,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 2,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 2,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": false
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": false
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": false
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 2,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 1,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "quality",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 2,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 0,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 0,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 2,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "archived",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_pilot",
+      "top": 0,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "detectiveqa",
+      "top": 1,
+      "single": [
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    },
+    {
+      "selection": "ranked",
+      "group": "musique_new",
+      "top": 0,
+      "single": [
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 0,
+          "valid": true
+        },
+        {
+          "hit": 1,
+          "valid": true
+        }
+      ],
+      "all": {
+        "hit": 1,
+        "valid": true
+      },
+      "reverse": {
+        "hit": 1,
+        "valid": true
+      }
+    }
+  ],
+  "summary": {
+    "archived": {
+      "detectiveqa": {
+        "n": 16,
+        "first": 6,
+        "all": 9,
+        "any_single": 8,
+        "expected_uniform_one": 0.44791667,
+        "first_missed_other_single_available": 2,
+        "only_combined": 1,
+        "only_combined_both_orders": 1,
+        "some_single_but_combined_wrong": 0,
+        "reverse_correct": 9,
+        "order_correctness_flips": 0,
+        "invalid_cells": 0
+      },
+      "musique_pilot": {
+        "n": 16,
+        "first": 5,
+        "all": 10,
+        "any_single": 11,
+        "expected_uniform_one": 0.35416667,
+        "first_missed_other_single_available": 5,
+        "only_combined": 0,
+        "only_combined_both_orders": 0,
+        "some_single_but_combined_wrong": 1,
+        "reverse_correct": 12,
+        "order_correctness_flips": 2,
+        "invalid_cells": 0
+      },
+      "quality": {
+        "n": 8,
+        "first": 7,
+        "all": 8,
+        "any_single": 8,
+        "expected_uniform_one": 0.89583333,
+        "first_missed_other_single_available": 1,
+        "only_combined": 0,
+        "only_combined_both_orders": 0,
+        "some_single_but_combined_wrong": 0,
+        "reverse_correct": 8,
+        "order_correctness_flips": 0,
+        "invalid_cells": 0
+      },
+      "combined": {
+        "n": 40,
+        "first": 18,
+        "all": 27,
+        "any_single": 27,
+        "expected_uniform_one": 0.5,
+        "first_missed_other_single_available": 8,
+        "only_combined": 1,
+        "only_combined_both_orders": 1,
+        "some_single_but_combined_wrong": 1,
+        "reverse_correct": 29,
+        "order_correctness_flips": 2,
+        "invalid_cells": 0
+      }
+    },
+    "ranked": {
+      "detectiveqa": {
+        "n": 20,
+        "first": 8,
+        "all": 10,
+        "any_single": 13,
+        "expected_uniform_one": 0.46666667,
+        "first_missed_other_single_available": 3,
+        "only_combined": 0,
+        "only_combined_both_orders": 0,
+        "some_single_but_combined_wrong": 3,
+        "reverse_correct": 9,
+        "order_correctness_flips": 1,
+        "invalid_cells": 0
+      },
+      "musique_new": {
+        "n": 100,
+        "first": 18,
+        "all": 37,
+        "any_single": 46,
+        "expected_uniform_one": 0.18666667,
+        "first_missed_other_single_available": 21,
+        "only_combined": 2,
+        "only_combined_both_orders": 0,
+        "some_single_but_combined_wrong": 11,
+        "reverse_correct": 37,
+        "order_correctness_flips": 6,
+        "invalid_cells": 3
+      },
+      "musique_pilot": {
+        "n": 24,
+        "first": 4,
+        "all": 15,
+        "any_single": 15,
+        "expected_uniform_one": 0.23611111,
+        "first_missed_other_single_available": 11,
+        "only_combined": 0,
+        "only_combined_both_orders": 0,
+        "some_single_but_combined_wrong": 0,
+        "reverse_correct": 13,
+        "order_correctness_flips": 2,
+        "invalid_cells": 0
+      },
+      "quality": {
+        "n": 11,
+        "first": 10,
+        "all": 9,
+        "any_single": 11,
+        "expected_uniform_one": 0.81818182,
+        "first_missed_other_single_available": 1,
+        "only_combined": 0,
+        "only_combined_both_orders": 0,
+        "some_single_but_combined_wrong": 2,
+        "reverse_correct": 9,
+        "order_correctness_flips": 2,
+        "invalid_cells": 0
+      }
+    }
+  }
+}

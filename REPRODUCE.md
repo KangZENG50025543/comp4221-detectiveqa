@@ -1,8 +1,8 @@
 # Evidence Retrieval and Reranking for DetectiveQA
 
-COMP 4221 · Reproducibility package · 15 December 2026
+COMP 4221 · Reproducibility package · 19 December 2026
 
-The primary question is whether a frozen reranker operating over a larger candidate pool improves exact option accuracy and retains more annotated evidence when the reader receives five blocks. This release covers the original experiment, AI checks and subsequent development probes. **The new assisted team ratings and individual contribution statements are pending.** No prior joint verification has been substituted for them.
+The primary question is whether a frozen reranker operating over a larger candidate pool improves exact option accuracy and retains more annotated evidence when the reader receives five blocks. This release covers the original experiment, AI checks and subsequent development probes. **All three team members completed the assisted study.** Additional individual contributions have not been verified. No prior joint verification has been substituted for them.
 
 ## 1. Recalculate the main results without an API
 
@@ -13,6 +13,7 @@ python -I scripts/replay_study.py
 python -I scripts/verify_release.py
 python -I scripts/replay_study.py --full
 python -I scripts/verify_followup.py
+python -I scripts/verify_citations.py
 python -I scripts/build_study_explainer.py
 ```
 
@@ -111,7 +112,19 @@ The full run scripts document the stages and require the original workspace, its
 3. `prepare_option_dev.py`, `route_options.py`, `offline_probe.py` and `score_options.py` implement the separate multiple-choice study. The per-option reranker requires extra scoring passes. The five-block limit is shared. Compute and token counts can differ.
 4. `assisted_allocation.py` fixes assignments, shared cases and the Pro subset. A separate AI agent assessed masked visible evidence. `assisted_revision.py` checks its judgments and prepares the masked Pro revision requests. `local_assisted_revision.py` adds an all-item local comparator after seeing those Pro results. `build_fast_review.py` generates the offline human page. `import_assisted_team.py` rejects wrong assignments, incomplete confirmations and conflicting versions and never fills a missing rating. Its optional archive is private. The archived unassisted workflow stays separate.
 
-## 6. Sources and responsible use
+## 6. Completed review and citation experiments
+
+Use `python -I scripts/verify_citations.py` for the score replay. Only the Python standard library is required. `verify_team_results.py` checks arithmetic across the anonymized human tables. The raw private decisions cannot be reconstructed from those tables. `team_results.py` requires the original private artifacts and performs the source join.
+
+The assisted protocol produced 72 confirmed reviews across 60 responses on 20 questions. Each person checked 20 designated items and four additional items. The main comparisons count each response once. The overlapping six responses support descriptive concordance checks. Two initially blank entries were confirmed separately in a follow-up and recorded in the order requested. No ratings have been imputed. Members saw shared suggestions. The initial review was fully retained on 48 of the 60 primary items, so agreement cannot establish independent reviewer accuracy. The results in [the aggregate](reports/team_aggregate_20261219.json) cover 160 verified quotations. The three alternative reading arms use separate development data.
+
+- [Scope](reports/citation_scope_20261219.json) includes 44 of the 56 November C outputs. Twelve were abstentions. Vary the visibility of additional context while keeping the question, exact citations, answer and reason fixed. In another condition, substitute equally many character-length-matched excerpts from other visible paragraphs. The estimates describe this sample mix. The substitutes are not labeled negatives.
+- [Re-reading](reports/quote_reading_20261219.json) removes the original reason and answer. The first-versus-all comparison concerns 40 multiple-citation answers. The pre-answer extract comparison covers 156 development items. The primary 100-item comparison is between three individually ranked extracts and three complementary extracts. Both arms use the same source order. One invalid QuALITY selection counts as a failure in both relevance-based arms.
+- [Singletons](reports/quote_singletons_20261219.json) and [the order diagnostic](reports/quote_case_20261219.json) are post-hoc checks. Any-single accuracy is a retrospective diagnostic. It does not provide a method to select that single excerpt. Three secondary singleton completions on the 100-item MuSiQue sample reached the output limit and were scored as failures. All 40 historical cases had valid outputs.
+- `citation_scope_dev.py`, `quote_reading_dev.py`, `score_quote_reading.py`, `quote_singletons.py` and `quote_case_check.py` document the locked local inference stages. The private historical archive is necessary to repeat generation. The same local reader processed 256, 312, 457, 571 and 14 additional inputs respectively across rating, selection, reading, isolation and case checks. No further DeepSeek call was made.
+- `team_markdown.py` can generate or check private Markdown forms from the original study. The importer supports the original JSON export and marked Markdown. `normalize_numbered_review.py` validates alternate numbered responses against each assigned item and the initial ratings. Unmarked entries are missing. The published repository includes no completed forms or messages.
+
+## 7. Sources and responsible use
 
 The pinned [DetectiveQA release](https://huggingface.co/datasets/Phospheneser/DetectiveQA) accompanies [Xu et al.](https://arxiv.org/abs/2409.02465v2). Retrieval uses [BGE-M3](https://huggingface.co/BAAI/bge-m3) and [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3). See the [official DeepSeek pricing page](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) for provider context. The technical report freezes the rates and fingerprints observed for the run.
 

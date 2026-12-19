@@ -1,0 +1,7350 @@
+{
+  "design": {
+    "utc": "2026-12-19T12:25:00.832411+00:00",
+    "stage": "Development-only follow-up. Chosen after observing the assisted-review and scope results. No new evaluation of the formal 44.",
+    "main": "Local normalized exact match for link-oriented three extracts minus individually ranked three on the 100 MuSiQue development items selected earlier. Full denominator. Paired within-hop bootstrap (10000, seed 422120) and exact two-sided discordance test. No performance tuning.",
+    "second": "Read only the first historical quotation, or all historical quotations, with no answer or explanation. Only multiple-quotation non-abstentions with exact excerpts in the earlier C sample enter this contrast. Report separately for each dataset and descriptively for their fixed mix.",
+    "other": "Relevance first vs three, C and no text from prior reader. Count touched reference paragraphs after output lock. Touching a paragraph does not establish entailment. Passage titles retained on MuSiQue. English sentence splitting uses punctuation heuristics.",
+    "limitations": "Equal excerpt count does not mean equal tokens. Historical citations are selected after answer generation and may cue the answer. Selection and reading use the same local model in separate reset calls. Invalid selections and completions count as failures. Show a paired-valid sensitivity.",
+    "order": "Chosen extracts in source order. Rank-one uses first index returned. Historic quotes retain supplied order. Prior reader exact scoring with same weights. No gold in selection or reader prompts.",
+    "eligible": {
+      "detectiveqa": 20,
+      "musique_pilot": 24,
+      "quality": 12,
+      "musique_new": 100
+    },
+    "source": "6d6a205d5b976f97707db90e680f24dfe27adfbc30eff53a73f80f16455425fd"
+  },
+  "protocol_sha256": "58b737dc2bb2c345ed509f8e15462b94a1ac8acb2e09db7a1dace89dfd700225",
+  "selection_lock": "ccfc74a1535b4a3718ac5cb2d0c7b7e9f52cda7f0e6f74b1b2e2d337cb564339",
+  "reader_lock": "eef3221356dab2471571df0bcb79e7c03e792847f783a55b12a7a5738fd7d094",
+  "model": "Qwen3.5-9B-Q4_K_M.gguf",
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "selector_runs": 312,
+  "reader_runs": 457,
+  "invalid_selections": {
+    "rank": 1
+  },
+  "anonymous": [
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 188,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 117,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 196,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 833
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 84
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 254,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 194,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.4,
+          "valid": true,
+          "tokens": 247,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 888
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 115
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 250,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 128,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 250,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 629
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 6,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 234,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 148,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 201,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 136,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 164,
+          "touched": 0
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2472
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 116
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 155,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 128,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 155,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 936
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 91
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 272,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 169,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 272,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 101,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 113,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 930
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 86
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 271,
+          "touched": null
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 209,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 268,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 204,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 234,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2189
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 175
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 191,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 133,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 207,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 108,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 132,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 804
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.72727273,
+          "valid": true,
+          "tokens": 95
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 220,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 130,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 220,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 994
+        },
+        "none": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 101
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 265,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.33333333,
+          "valid": true,
+          "tokens": 156,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 265,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 879
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 95
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 281,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 216,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 269,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 207,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 243,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2325
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 184
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 160,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 124,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 160,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 120,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 126,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2766
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 105
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 203,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 146,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 189,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 145,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 173,
+          "touched": 0
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2480
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 118
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 163,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 112,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 163,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 705
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 86
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 224,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 164,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 224,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 728
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 93
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 214,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 129,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 214,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 740
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 95
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 219,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 132,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 219,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 591
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 84
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 294,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 128,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 294,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 770
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 86
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 233,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 119,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 233,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 807
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 171,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 112,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 201,
+          "touched": 1
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 972
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 83
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 262,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 149,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 262,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 109,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 137,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 714
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.33333333,
+          "valid": true,
+          "tokens": 201,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 146,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.33333333,
+          "valid": true,
+          "tokens": 201,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.33333333,
+          "valid": true,
+          "tokens": 931
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 93
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 251,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 166,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 251,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 667
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 109
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 280,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 173,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 253,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 646
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 90
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 203,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 146,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 203,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 840
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 103
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 264,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 171,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 264,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1165
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 93
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 196,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 119,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 182,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 969
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.4,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 267,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 128,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 203,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1148
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 233,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 134,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 219,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 848
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 279,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 153,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 279,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 703
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 93
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 233,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 150,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 233,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 641
+        },
+        "none": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 92
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 248,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 140,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 248,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 98,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 114,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 766
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 90
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 1,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 158,
+          "touched": 0
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 129,
+          "touched": 0
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 155,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 127,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 127,
+          "touched": 0
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2517
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 101
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 328,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 157,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 328,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1082
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 234,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 151,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 234,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 847
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 7,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 168,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 126,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 171,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 115,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 138,
+          "touched": 0
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2232
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 94
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 364,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 175,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 293,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1025
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 92
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 237,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 146,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 237,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 144,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 207,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 858
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 104
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 198,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 119,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 198,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 102,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 118,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 772
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 275,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 133,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 259,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 822
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 99
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 205,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 114,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 205,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 455
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 83
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.90909091,
+          "valid": true,
+          "tokens": 237,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.90909091,
+          "valid": true,
+          "tokens": 122,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.90909091,
+          "valid": true,
+          "tokens": 237,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.90909091,
+          "valid": true,
+          "tokens": 105,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": 0.90909091,
+          "valid": true,
+          "tokens": 119,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.90909091,
+          "valid": true,
+          "tokens": 820
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.22222222,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 198,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 169,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 216,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 921
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 97
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 220,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 131,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 220,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 645
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 90
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 240,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 161,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 249,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 603
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 92
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 221,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 127,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 189,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 791
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 101
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 240,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 153,
+          "touched": 0
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 216,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 169,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 194,
+          "touched": 1
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2398
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 139
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 276,
+          "touched": 3
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 165,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 276,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 739
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 106
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 318,
+          "touched": 3
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 203,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 318,
+          "touched": 3
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 116,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 177,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 743
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 102
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 271,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 176,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 288,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.75,
+          "valid": true,
+          "tokens": 1116
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.28571429,
+          "valid": true,
+          "tokens": 116
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 213,
+          "touched": 3
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 139,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 213,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 569
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 108
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 317,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 153,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 317,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 607
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 90
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 308,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 235,
+          "touched": 0
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 308,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 934
+        },
+        "none": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 83
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 228,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 145,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 211,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 579
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 86
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 268,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 163,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 224,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 110,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 142,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 856
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 92
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 215,
+          "touched": 3
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 137,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 215,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 579
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 218,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 139,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 226,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 684
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 91
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 181,
+          "touched": 0
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 120,
+          "touched": 0
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 190,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 120,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 149,
+          "touched": 1
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2218
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 101
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 234,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 126,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 234,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 691
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 271,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 142,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 250,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 800
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 217,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 131,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 217,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 758
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 190,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 130,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 190,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 786
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 101
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 276,
+          "touched": 3
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 166,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 276,
+          "touched": 3
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 127,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 169,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 646
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 99
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 1,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 280,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 169,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 349,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 155,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 155,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 1674
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 122
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.28571429,
+          "valid": true,
+          "tokens": 253,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.28571429,
+          "valid": true,
+          "tokens": 163,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.28571429,
+          "valid": true,
+          "tokens": 253,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.28571429,
+          "valid": true,
+          "tokens": 542
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 91
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 294,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 152,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 294,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 825
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 168,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 121,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 168,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 736
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 90
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 335,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 129,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 335,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 866
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 84
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 229,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 139,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 192,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 139,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 152,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 1956
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 118
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 133,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 114,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 158,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 114,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 178,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2369
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 98
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 199,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 118,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 199,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 942
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 94
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 206,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 137,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 206,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 612
+        },
+        "none": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 208,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 141,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.25,
+          "valid": true,
+          "tokens": 207,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 604
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 94
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 263,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 163,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 250,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 796
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 111
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.88888889,
+          "valid": true,
+          "tokens": 274,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 177,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.88888889,
+          "valid": true,
+          "tokens": 274,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 729
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.33333333,
+          "valid": true,
+          "tokens": 85
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 199,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 128,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 301,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 604
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 206,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 117,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 206,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 708
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 4,
+      "gold_count": 16,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 182,
+          "touched": 0
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 142,
+          "touched": 0
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 182,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 109,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 168,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2228
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 92
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 256,
+          "touched": 3
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 159,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 256,
+          "touched": 3
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 833
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 122
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 193,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 120,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 193,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 788
+        },
+        "none": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 85
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 1,
+      "gold_count": 6,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 170,
+          "touched": 0
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 127,
+          "touched": 0
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 157,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 122,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 122,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2515
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 108
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 202,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 114,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 203,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 109,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 128,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 1082
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 178,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 125,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 178,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 880
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 93
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 8,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 169,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 128,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 178,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2422
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 98
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 272,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 158,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 264,
+          "touched": 3
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 1419
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 94
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 225,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 121,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 192,
+          "touched": 1
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 858
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 84
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 193,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 126,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 193,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 510
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 234,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 148,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 234,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 935
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 93
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 202,
+          "touched": 3
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 127,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 202,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 770
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 98
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 224,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 114,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 249,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 880
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 97
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 197,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 115,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 197,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 612
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 212,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 140,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 217,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 907
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 86
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 229,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 138,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 223,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1202
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 102
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 206,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 135,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 206,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1002
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 98
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 201,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 123,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 201,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 608
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 95
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.18181818,
+          "valid": true,
+          "tokens": 185,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 117,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.33333333,
+          "valid": true,
+          "tokens": 220,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.18181818,
+          "valid": true,
+          "tokens": 970
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 92
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 231,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 135,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 231,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 820
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 97
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 236,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 108,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 197,
+          "touched": 0
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 767
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 93
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 207,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 124,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 205,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 965
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 240,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 147,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 240,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 1006
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 188,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 121,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 225,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 962
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 84
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 6,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 146,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 101,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 133,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2489
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 1,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 247,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 178,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 231,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 140,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 140,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2511
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 122
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 257,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 134,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 257,
+          "touched": 1
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 985
+        },
+        "none": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 196,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 138,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 196,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 972
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 233,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 152,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 233,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 862
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 104
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 163,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 130,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 166,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 129,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 164,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2196
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 111
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 227,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 152,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 258,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 798
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 264,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 142,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 248,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 807
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 90
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 191,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 136,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 191,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 791
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 4,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 142,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 119,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 168,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 130,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 157,
+          "touched": 1
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2283
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 110
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 215,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 143,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 215,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.57142857,
+          "valid": true,
+          "tokens": 1106
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 106
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 4,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 150,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 123,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 143,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 123,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 165,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2673
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 108
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 294,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 135,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 294,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 1165
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 101
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 276,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 190,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 276,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 748
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 94
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 208,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 119,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 216,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 1150
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 143,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 117,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 143,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 117,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 128,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2708
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 98
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 296,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 157,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 296,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 670
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 86
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 214,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 140,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 233,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1094
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 214,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 132,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 214,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 714
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 94
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 258,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 166,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 258,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 732
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 4,
+      "gold_count": 6,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 182,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 119,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 166,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 119,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 186,
+          "touched": 0
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2350
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 106
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 253,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": false,
+          "tokens": 143,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 253,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 697
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 99
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 217,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 127,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 217,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 461
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 212,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 135,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 212,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 136,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 175,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2466
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 114
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 171,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 122,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 191,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 451
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 250,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 185,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 277,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 117,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 133,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 806
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 7,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 146,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 103,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 146,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 103,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 121,
+          "touched": 0
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2290
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 86
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 136,
+          "touched": 0
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 104,
+          "touched": 0
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 133,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 107,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 120,
+          "touched": 0
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2418
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 93
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 4,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 253,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 146,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 253,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1031
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.4,
+          "valid": true,
+          "tokens": 107
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 277,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 191,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 277,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1084
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 213,
+          "touched": 3
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 125,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 213,
+          "touched": 3
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.8,
+          "valid": true,
+          "tokens": 722
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.4,
+          "valid": true,
+          "tokens": 101
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "valid": false,
+          "em": 0,
+          "f1": null,
+          "tokens": null,
+          "touched": null
+        },
+        "one": {
+          "valid": false,
+          "em": 0,
+          "f1": null,
+          "tokens": null,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 169,
+          "touched": null
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 3083
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 136
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 4,
+      "gold_count": 5,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 130,
+          "touched": 1
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 100,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 165,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 107,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 148,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2516
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 91
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 139,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 109,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 141,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 108,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 128,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2722
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 234,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 203,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 234,
+          "touched": null
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2734
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 184
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.4,
+          "valid": true,
+          "tokens": 245,
+          "touched": 3
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 145,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 231,
+          "touched": 3
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.4,
+          "valid": true,
+          "tokens": 725
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 108
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 180,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 105,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 180,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 507
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 89
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 208,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 111,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 164,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 821
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 97
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 214,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 163,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 214,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 113,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 147,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 420
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 92
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 654,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 177,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 654,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1118
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 101
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 292,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 171,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 292,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 1071
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 111
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 4,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 237,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.21052632,
+          "valid": true,
+          "tokens": 131,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 237,
+          "touched": 2
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 118,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 138,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.17391304,
+          "valid": true,
+          "tokens": 793
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.11764706,
+          "valid": true,
+          "tokens": 98
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 5,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 136,
+          "touched": 1
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 109,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 136,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 111,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 137,
+          "touched": 3
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2532
+        },
+        "none": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 98
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 197,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 120,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 197,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 534
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.4,
+          "valid": true,
+          "tokens": 83
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.44444444,
+          "valid": true,
+          "tokens": 217,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 140,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.44444444,
+          "valid": true,
+          "tokens": 217,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 781
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 84
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 209,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 138,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 213,
+          "touched": 1
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 753
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "detectiveqa",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 9,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 272,
+          "touched": 0
+        },
+        "one": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 139,
+          "touched": 0
+        },
+        "links": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 272,
+          "touched": 0
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 116,
+          "touched": 0
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 149,
+          "touched": 0
+        },
+        "C": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 2313
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 254,
+          "touched": 2
+        },
+        "one": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 131,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 254,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.75,
+          "valid": true,
+          "tokens": 811
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.22222222,
+          "valid": true,
+          "tokens": 88
+        }
+      }
+    },
+    {
+      "group": "quality",
+      "hops": null,
+      "historic_count": 2,
+      "gold_count": 0,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 172,
+          "touched": null
+        },
+        "one": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 139,
+          "touched": null
+        },
+        "links": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 172,
+          "touched": null
+        },
+        "actual_first": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 139,
+          "touched": null
+        },
+        "actual_all": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 153,
+          "touched": null
+        },
+        "C": {
+          "em": 1,
+          "f1": null,
+          "valid": true,
+          "tokens": 2379
+        },
+        "none": {
+          "em": 0,
+          "f1": null,
+          "valid": true,
+          "tokens": 125
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 195,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 135,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 191,
+          "touched": 1
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 108,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 136,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 809
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 94
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 252,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 169,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 252,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 652
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 83
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 215,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 140,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 221,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 1093
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 94
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 2,
+      "historic_count": 0,
+      "gold_count": 2,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 222,
+          "touched": 2
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 118,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 244,
+          "touched": 2
+        },
+        "C": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 633
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "musique_new",
+      "hops": 3,
+      "historic_count": 0,
+      "gold_count": 3,
+      "arms": {
+        "rank": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 211,
+          "touched": 3
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 114,
+          "touched": 1
+        },
+        "links": {
+          "em": 1,
+          "f1": 1.0,
+          "valid": true,
+          "tokens": 211,
+          "touched": 3
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 817
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 87
+        }
+      }
+    },
+    {
+      "group": "musique_pilot",
+      "hops": null,
+      "historic_count": 3,
+      "gold_count": 4,
+      "arms": {
+        "rank": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 217,
+          "touched": 3
+        },
+        "one": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 145,
+          "touched": 1
+        },
+        "links": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 217,
+          "touched": 3
+        },
+        "actual_first": {
+          "em": 0,
+          "f1": 0.0,
+          "valid": true,
+          "tokens": 128,
+          "touched": 1
+        },
+        "actual_all": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 162,
+          "touched": 2
+        },
+        "C": {
+          "em": 0,
+          "f1": 0.66666667,
+          "valid": true,
+          "tokens": 609
+        },
+        "none": {
+          "em": 0,
+          "f1": 0.5,
+          "valid": true,
+          "tokens": 96
+        }
+      }
+    }
+  ],
+  "summary": {
+    "musique_new": {
+      "n": 100,
+      "arms": {
+        "none": {
+          "correct": 6,
+          "n": 100,
+          "invalid": 0,
+          "mean_prompt_tokens": 93.15,
+          "mean_f1": 0.13979365
+        },
+        "C": {
+          "correct": 37,
+          "n": 100,
+          "invalid": 0,
+          "mean_prompt_tokens": 815.03,
+          "mean_f1": 0.47453247
+        },
+        "one": {
+          "correct": 18,
+          "n": 100,
+          "invalid": 1,
+          "mean_prompt_tokens": 141.18,
+          "mean_f1": 0.27861905,
+          "mean_paragraph_touch": 0.37833333,
+          "all_touched": 0
+        },
+        "rank": {
+          "correct": 37,
+          "n": 100,
+          "invalid": 0,
+          "mean_prompt_tokens": 236.88,
+          "mean_f1": 0.4691039,
+          "mean_paragraph_touch": 0.67,
+          "all_touched": 38
+        },
+        "links": {
+          "correct": 38,
+          "n": 100,
+          "invalid": 0,
+          "mean_prompt_tokens": 236.44,
+          "mean_f1": 0.4807381,
+          "mean_paragraph_touch": 0.68833333,
+          "all_touched": 41
+        }
+      },
+      "links_minus_rank": {
+        "n": 100,
+        "first_correct": 38,
+        "second_correct": 37,
+        "gain": 3,
+        "loss": 2,
+        "tie": 95,
+        "delta": 0.01,
+        "valid_pairs": 100,
+        "valid_delta": 0.01,
+        "paired_95": [
+          -0.03,
+          0.05
+        ],
+        "exact_two_sided_p": 1
+      },
+      "rank_minus_one": {
+        "n": 100,
+        "first_correct": 37,
+        "second_correct": 18,
+        "gain": 23,
+        "loss": 4,
+        "tie": 73,
+        "delta": 0.19,
+        "valid_pairs": 99,
+        "valid_delta": 0.19191919
+      },
+      "all_minus_first": null
+    },
+    "musique_pilot": {
+      "n": 24,
+      "arms": {
+        "none": {
+          "correct": 0,
+          "n": 24,
+          "invalid": 0,
+          "mean_prompt_tokens": 94.33333333,
+          "mean_f1": 0.06529758
+        },
+        "C": {
+          "correct": 15,
+          "n": 24,
+          "invalid": 0,
+          "mean_prompt_tokens": 791.75,
+          "mean_f1": 0.71873628
+        },
+        "one": {
+          "correct": 4,
+          "n": 24,
+          "invalid": 0,
+          "mean_prompt_tokens": 143.83333333,
+          "mean_f1": 0.27581738,
+          "mean_paragraph_touch": 0.35069444,
+          "all_touched": 0
+        },
+        "rank": {
+          "correct": 15,
+          "n": 24,
+          "invalid": 0,
+          "mean_prompt_tokens": 234.625,
+          "mean_f1": 0.71843434,
+          "mean_paragraph_touch": 0.70486111,
+          "all_touched": 8
+        },
+        "links": {
+          "correct": 14,
+          "n": 24,
+          "invalid": 0,
+          "mean_prompt_tokens": 234,
+          "mean_f1": 0.67676768,
+          "mean_paragraph_touch": 0.71527778,
+          "all_touched": 8
+        }
+      },
+      "links_minus_rank": {
+        "n": 24,
+        "first_correct": 14,
+        "second_correct": 15,
+        "gain": 1,
+        "loss": 2,
+        "tie": 21,
+        "delta": -0.04166667,
+        "valid_pairs": 24,
+        "valid_delta": -0.04166667
+      },
+      "rank_minus_one": {
+        "n": 24,
+        "first_correct": 15,
+        "second_correct": 4,
+        "gain": 11,
+        "loss": 0,
+        "tie": 13,
+        "delta": 0.45833333,
+        "valid_pairs": 24,
+        "valid_delta": 0.45833333
+      },
+      "all_minus_first": {
+        "n": 16,
+        "first_correct": 10,
+        "second_correct": 5,
+        "gain": 5,
+        "loss": 0,
+        "tie": 11,
+        "delta": 0.3125,
+        "valid_pairs": 16,
+        "valid_delta": 0.3125
+      }
+    },
+    "detectiveqa": {
+      "n": 20,
+      "arms": {
+        "none": {
+          "correct": 9,
+          "n": 20,
+          "invalid": 0,
+          "mean_prompt_tokens": 102.9
+        },
+        "C": {
+          "correct": 12,
+          "n": 20,
+          "invalid": 0,
+          "mean_prompt_tokens": 2385.2
+        },
+        "one": {
+          "correct": 8,
+          "n": 20,
+          "invalid": 0,
+          "mean_prompt_tokens": 124.6,
+          "mean_paragraph_touch": 0.0225,
+          "all_touched": 0
+        },
+        "rank": {
+          "correct": 10,
+          "n": 20,
+          "invalid": 0,
+          "mean_prompt_tokens": 175.15,
+          "mean_paragraph_touch": 0.10333333,
+          "all_touched": 0
+        },
+        "links": {
+          "correct": 7,
+          "n": 20,
+          "invalid": 0,
+          "mean_prompt_tokens": 174.7,
+          "mean_paragraph_touch": 0.10333333,
+          "all_touched": 0
+        }
+      },
+      "links_minus_rank": {
+        "n": 20,
+        "first_correct": 7,
+        "second_correct": 10,
+        "gain": 0,
+        "loss": 3,
+        "tie": 17,
+        "delta": -0.15,
+        "valid_pairs": 20,
+        "valid_delta": -0.15
+      },
+      "rank_minus_one": {
+        "n": 20,
+        "first_correct": 10,
+        "second_correct": 8,
+        "gain": 3,
+        "loss": 1,
+        "tie": 16,
+        "delta": 0.1,
+        "valid_pairs": 20,
+        "valid_delta": 0.1
+      },
+      "all_minus_first": {
+        "n": 16,
+        "first_correct": 9,
+        "second_correct": 6,
+        "gain": 3,
+        "loss": 0,
+        "tie": 13,
+        "delta": 0.1875,
+        "valid_pairs": 16,
+        "valid_delta": 0.1875
+      }
+    },
+    "quality": {
+      "n": 12,
+      "arms": {
+        "none": {
+          "correct": 8,
+          "n": 12,
+          "invalid": 0,
+          "mean_prompt_tokens": 131.08333333
+        },
+        "C": {
+          "correct": 10,
+          "n": 12,
+          "invalid": 0,
+          "mean_prompt_tokens": 2476.66666667
+        },
+        "one": {
+          "correct": 10,
+          "n": 12,
+          "invalid": 1,
+          "mean_prompt_tokens": 156.90909091
+        },
+        "rank": {
+          "correct": 9,
+          "n": 12,
+          "invalid": 1,
+          "mean_prompt_tokens": 209.63636364
+        },
+        "links": {
+          "correct": 12,
+          "n": 12,
+          "invalid": 0,
+          "mean_prompt_tokens": 205.91666667
+        }
+      },
+      "links_minus_rank": {
+        "n": 12,
+        "first_correct": 12,
+        "second_correct": 9,
+        "gain": 3,
+        "loss": 0,
+        "tie": 9,
+        "delta": 0.25,
+        "valid_pairs": 11,
+        "valid_delta": 0.18181818
+      },
+      "rank_minus_one": {
+        "n": 12,
+        "first_correct": 9,
+        "second_correct": 10,
+        "gain": 1,
+        "loss": 2,
+        "tie": 9,
+        "delta": -0.08333333,
+        "valid_pairs": 11,
+        "valid_delta": -0.09090909
+      },
+      "all_minus_first": {
+        "n": 8,
+        "first_correct": 8,
+        "second_correct": 7,
+        "gain": 1,
+        "loss": 0,
+        "tie": 7,
+        "delta": 0.125,
+        "valid_pairs": 8,
+        "valid_delta": 0.125
+      }
+    },
+    "archived_multi": {
+      "n": 40,
+      "first_correct": 27,
+      "second_correct": 18,
+      "gain": 9,
+      "loss": 0,
+      "tie": 31,
+      "delta": 0.225,
+      "valid_pairs": 40,
+      "valid_delta": 0.225
+    }
+  }
+}

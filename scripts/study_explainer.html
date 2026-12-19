@@ -53,12 +53,16 @@ details p{margin-top:9px}
 .trialrow .volume{background:var(--muted);height:100%}.trialrow:last-child .volume{background:var(--green)}
 .trialrow b{text-align:right}.trialrow:last-child{color:var(--green)}
 @media(max-width:500px){.trial{padding:14px}.trial td,.trial th{padding:6px 3px;font-size:13px;white-space:normal}.trialrow{grid-template-columns:76px minmax(25px,1fr) 55px;gap:7px;font-size:13px}}
+#teamBars .trialrow:last-child,#quoteBars .trialrow:last-child{color:var(--ink)}
+#teamBars .trialrow:last-child .volume,#quoteBars .trialrow:last-child .volume{background:var(--muted)}
+#teamBars .trialrow:first-child,#quoteBars .trialrow:nth-child(2){color:var(--green)}
+#teamBars .trialrow:first-child .volume,#quoteBars .trialrow:nth-child(2) .volume{background:var(--green)}
 </style>
 </head>
 <body>
 <main>
 <header>
-<div class="row split"><span class="eyebrow">COMP 4221　 /　 DetectiveQA</span><span class="muted">组内讲解 · 请在辅助复核后阅读</span></div>
+<div class="row split"><span class="eyebrow">COMP 4221　 /　 DetectiveQA</span><span class="muted">组内讲解 · 复核已完成</span></div>
 <h1>从一部长篇小说到五个片段</h1>
 <p class="lead">想象你只能给答题的人五张书摘。先找十张再挑五张，和先找五十张再挑五张，哪一种更能帮他答对？</p>
 <p>我们用同一个模型回答 8 本中文小说里的 44 道四选一题。扩大搜索范围后，更多线索确实进入了候选名单。然而交到模型手里的五个片段，平均只多覆盖了 <strong>0.36 个百分点</strong>的标注线索。</p>
@@ -93,25 +97,36 @@ details p{margin-top:9px}
 <p>漏选的 15 道里模型依然答对了 12 道。故事里可能有同样能说明问题的其他段落，模型也可能凭选项猜对。<strong>对照标准答案、查原话是否存在、判断原话能否说明结论，是三件事。</strong></p>
 </section>
 <section>
-<div class="eyebrow">04　/　为什么还要人看</div>
-<h2>纯 AI 纠正和人参与纠正有什么差别？</h2>
-<p>上次大家一起复核了 36 份旧回答。我们把当时的材料和同一份 AI 初稿交给另一个模型独立修改。它看不到你们的修改。有一条回传编号不匹配，严格比较保留了 35 条。</p>
-<table><thead><tr><th>同一份初稿上的变化</th><th>条数</th></tr></thead><tbody>
-<tr><td>两边都保留了原判断</td><td>27</td></tr>
-<tr><td>只有 AI 改了</td><td>6</td></tr>
-<tr><td>只有你们改了</td><td>2</td></tr>
-<tr><td>两边都改了</td><td>0</td></tr>
-</tbody></table>
-<p>双方改的地方完全错开了。这个结果衡量两边判断是否一致，无法决定谁更准确。把编号有误的那条按原请求配回，四项全部一致的比例为 28/36，主要观察不变。</p>
-<p><b>改题库要更小心。</b> 在开发集 20 题上，AI 提议改 3 个答案。照单全收会让同系列模型在指定证据下的成绩从 15/20 升到 18/20，核对后文却发现其中两项与后文冲突。正式抽样的另 20 题中，AI 只判定 6 题能选出唯一答案，均与原答案一致。其他 14 题中，11 题缺信息，3 题有多个合理解释。原答案都保留了。</p>
-<p><b>这一批复核的是回答。</b> 预选 20 题，A、B、C 各有一份回答。60 份回答里的引用都能在原文找到，但独立 AI 评审认为只有 27 份引用充分支撑了结论。即使能逐字找到一句原话，也要看它能否证明答案。</p>
-<p>新安排由一个 Agent 先评 60 条，再把同一份初评交给人和模型分别核查。三个人各负责 20 条，再看 4 条交叉题。总共 60 个主复核结果，另外 12 次确认只用于了解 6 份共同材料上的分歧。<strong>这是 AI 辅助复核，改变了原提案的独立盲评安排。</strong></p>
-<details><summary>复核完再打开 · 两个 AI 复核者的表现</summary>
-<p>本地 Qwen 重看 60 条，21 条的五项判断全部保留。DeepSeek Pro 在事先抽取的 20 条里有 17 条全保留。两者在同一批 20 条上的最终判断只有 9 条五项全相同。判断谁更好，需要独立证据。</p>
-<p>同样这 20 条，未看到初评的 Pro 判断与初评有 9 条完全一致，看到初评的 Pro 有 17 条。初评可能影响判断，两次提示方式也不同。等收到你们的文件后，再统计双方都没改、仅人改、仅 AI 改、双方同改和双方改向不同。</p></details>
+<div class="eyebrow">04　/　三人复核 · 72 次确认</div>
+<h2>引用都能在原文找到，为什么还要人看？</h2>
+<p>在预选的 20 道题里，三个方法各答对 14 道。60 份回答共引用 160 处，全部能逐字找到。判断引用能否证明结论时，我们还看它有没有漏掉时间、人物或因果关系。</p>
+<div class="panel trial" id="teamResults">
+<div class="row split"><label for="filterreview">切换回答范围</label><select id="filterreview"><option value="correct">只看选对的回答</option><option value="incorrect">只看选错的回答</option><option value="all">看全部回答</option></select></div>
+<h3 id="teamCount" aria-live="polite"></h3><div id="teamBars"></div>
+<p class="muted" id="supportText"></p>
+</div>
+<p>大家各负责 20 份回答，另看 4 份交叉题。每份回答只计指定主复核人的判断。6 份共同材料中，4 份得到三人完全相同的五项判断。把共同题改为采用多数意见做一次检查，引用充分的份数仍是 19。</p>
+<p>三人看到的是 AI 初评。共 48/60 条完全保留初评，300 个单项中改动了 16 个。3 条被评为引用充分，但对所有材料能否支持答案的评价较弱。若要求答案、理由、引用同时获评充分，则有 16 条。这项补充检查不改原评分。</p>
+<h3>同一批 20 份回答，两种模型复核结果相差很大</h3>
+<table><thead><tr><th>复核者</th><th>引用充分</th><th>五项与人相同</th></tr></thead>
+<tbody><tr><td>组员</td><td>8</td><td>—</td></tr><tr><td>DeepSeek Pro</td><td>7</td><td>12</td></tr><tr><td>Qwen</td><td>17</td><td>8</td></tr></tbody></table>
+<p>三方看相同的初评。另看全批 60 份，组员有 19 份判引用充分，Qwen 有 52 份。没有看到初评的 Pro 判了 27 份。评审模型、可见提示和输出格式都可能影响结果。不能用一致率直接判定谁更准确。</p>
+<details><summary>以前的 36 份联合复核算到哪里去了？</summary><p>上次共同复核的 36 份是早期开发数据。排除一条编号不匹配的回复，35 条中有 27 条人和 AI 四项都相同，6 条只有 AI 改，2 条只有人改。没有混入这次的 60 份。</p></details>
 </section>
 <section>
-<div class="eyebrow">05　/　扩展实验 · 本地 Qwen3.5-9B</div>
+<div class="eyebrow">05　/　拆开引用重新做题</div>
+<h2>多给几句能答对，就说明模型把线索串起来了吗？</h2>
+<p>在另一批开发题里，先把题目、回答、理由和引用固定，再切换评审能否看到周围材料。Qwen 能看背景时判充分 39/44，只看引用时为 35/44。区间跨过零，这批结果不足以解释正式样本里的人机差异。</p>
+<p>我们接着藏起原答案和解释，把引用直接交给本地模型重新答题。这里只有原本就有多条引用的 40 道开发题。</p>
+<div class="panel trial" id="quoteResults">
+<div class="row split"><label for="chooseQuotes">切换数据集</label><select id="chooseQuotes"><option value="combined">本批全部</option><option value="detectiveqa">中文侦探题</option><option value="musique_pilot">英文多跳题</option><option value="quality">英文长文题</option></select></div>
+<h3 id="quoteCount" aria-live="polite"></h3><div id="quoteBars"></div><p id="quoteText"></p>
+</div>
+<p>最后一行是事后把每一条都单独试一遍，只要其中有一次答对就计入。真正答题前没有办法知道哪条最管用。新增答对的 9 道里有 8 道单靠另一句就能答对。另 1 道涉及国籍和化名，三句单独看都答错，三句合起来换遍 6 种顺序，有 5 种答对。</p>
+<p>再固定给三句，试着把选择方式从按相关性排序换成强调线索互补。100 道英文多跳题由 37 道答对变为 38 道，中文开发题由 10/20 变为 7/20。这两组没有显示稳定优势。</p>
+</section>
+<section>
+<div class="eyebrow">06　/　扩展实验 · 本地 Qwen3.5-9B</div>
 <h2>如果替模型补回遗漏的线索，会多答对几题？</h2>
 <p>先从以前没用过的 100 道 MuSiQue 英文多跳开发题开始。这些题的证据都进了候选池，也都能放进五个片段。我们试了四种挑法，保持候选池和模型不变。</p>
 <table><thead><tr><th>挑五段的规则</th><th>证据选全</th><th>答对</th></tr></thead>
@@ -127,7 +142,7 @@ details p{margin-top:9px}
 <p>28 道新英文题即使补回证据仍未答对。换成只看标注段落，这 42 题能答对 20 道。模型可能还会受干扰段落影响。实验用到了标注位置，只能诊断潜在收益，真实检索时拿不到这些位置。</p>
 </section>
 <section>
-<div class="eyebrow">06　/　不看标注的选段方法</div>
+<div class="eyebrow">07　/　不看标注的选段方法</div>
 <h2>让四个选项分别找证据，会更可靠吗？</h2>
 <p>把同一问题分别配上每个选项，给每个选项留一个最相关的片段。如果重合，剩余位置按原方法补足。我们从 QuALITY 中排除接触过的 17 篇文章，剩下 98 篇各选一题。每题把选项轮换四次，文字材料不变，核对模型是否仍然选同一项内容。</p>
 <div class="panel trial">
@@ -139,14 +154,14 @@ details p{margin-top:9px}
 <p>答题稳定和答题正确要分开。四次都选错同一个人物也很稳定。只看原顺序的结果可能混入位置偏好，轮换后先按题取平均，每题仍然只算一次。原来的 44 道正式题没有参加这一轮。</p>
 </section>
 <section>
-<div class="eyebrow">07　/　答辩准备</div>
+<div class="eyebrow">08　/　答辩准备</div>
 <h2>老师可能追问什么？</h2>
 <details><summary>为什么没有跑原先计划的 100 题？</summary><p>早期试答接触了 10 本测试小说。为了避免用见过的故事冒充没见过的故事，同一本书的 56 道题全部排除。保留的 44 道题来自 8 本书。这个规则在正式检索前锁定。</p></details>
 <details><summary>为什么主比较区间为正，却只说值得继续验证？</summary><p>按题目平均，C 比 A 高 11.36 个百分点，按小说抽样的区间为 +2.27 至 +21.43。把同一本书的题合起来，只有 4 本书的净差不为零。把两组在整本书上对调，枚举 16 种有效组合，有 2 种的绝对差至少一样大。这是事后检查，提醒我们少数几本小说可能改变结论。</p></details>
 <details><summary>在其他数据集也能提高吗？</summary><p>11 月允许拒答的开发实验中，扩大重排组相对直接检索在 DetectiveQA 持平，在 MuSiQue 和 QuALITY 都各少答对 2 题。那批模型指纹、任务和拒答规则不同，不能与 12 月正式分数合并。</p></details>
-<details><summary>下一次最值得验证什么？</summary><p>先看人和两个模型究竟在哪个环节分歧最大。若主要是引用只支持一半，可试着要求模型为结论中的每个关键关系各找一句原文。若主要是题干含糊，先做题库核查。需要新材料时按整本小说分组，保留这次的 44 题成绩。</p></details>
+<details><summary>下一次最值得验证什么？</summary><p>在没有用过的新书上，能否在不知道答案时选出有用的一句？需要提前固定材料、整套计算预算和评分规则。若要评价谁打分更准，还需要没有看过初评的独立裁决。</p></details>
 </section>
-<footer class="muted">2026 年 12 月 15 日 · 正式实验与 AI 核查已完成 · 辅助复核结果和个人贡献待组员确认。数据来自本项目冻结的匿名逐题表、评分和核查汇总。</footer>
+<footer class="muted">2026 年 12 月 19 日 · 三人复核已完成 · 原正式题成绩保持不变。开发实验只作探索，不能合并成新的正式准确率。</footer>
 </main>
 <script type="application/json" id="data">@@ANON@@</script>
 <script>
@@ -220,6 +235,31 @@ function switchMode(m){
 el('pair').onchange=e=>{if(mode==='change')pair=e.target.value;else group=e.target.value;render(false)};
 for(const m of ['change','trace'])el(m).onclick=()=>switchMode(m);
 switchMode('change');
+const audit=JSON.parse(el('data').textContent);
+function displayBars(id,pairs,n){
+ const target=el(id);target.replaceChildren();
+ for(const [name,v] of pairs){
+  const r=node('div','');r.className='trialrow';
+  const t=node('div',''),bar=node('div','');t.className='track';bar.className='volume';bar.style.width=(v/n*100)+'%';t.append(bar);
+  r.append(node('span',name),t,node('b',v+' / '+n));target.append(r)
+ }
+}
+function showTeam(){
+ const x=el('filterreview').value;
+ const a=x==='all'?Object.values(audit.team):[audit.team[x]];
+ const sum=f=>a.reduce((s,r)=>s+f(r),0);
+ const n=sum(r=>r.n),f=sum(r=>r.ratings.full);
+ el('teamCount').textContent=n+' 份中有 '+f+' 份引用充分（'+(100*f/n).toFixed(1)+'%）';
+ displayBars('teamBars',[['充分',f],['部分支持',sum(r=>r.ratings.partial)],['不支持',sum(r=>r.ratings.none)]],n);
+ el('supportText').textContent=x==='correct'?'答对的 42 份里，仍有 27 份引用只能部分支持或无法支持结论。':x==='incorrect'?'有 4 份选错但引文获评充分。局部材料可能支持另一种解释，也可能存在评分尺度差异。':'统计单位是 60 份回答，额外 12 次交叉判断没有重复计入。';
+}
+function showQuotes(){
+ const t=audit.singleCases[el('chooseQuotes').value];
+ el('quoteCount').textContent='从首条到全部引用，答对数从 '+t.first+' 到 '+t.all;
+ displayBars('quoteBars',[['只给首条',t.first],['给全部引用',t.all],['任一单条',t.any_single]],t.n);
+ el('quoteText').textContent='其中 '+t.first_missed_other_single_available+' 道只看首条答错，换成另一条就能答对。另有 '+t.only_combined+' 道只有组合答对。';
+}
+el('filterreview').onchange=showTeam;el('chooseQuotes').onchange=showQuotes;showTeam();showQuotes();
 function updateTest(){
  const g=el('intervention').value,x=interventions[g];
  const net=x.restored-x.sham;

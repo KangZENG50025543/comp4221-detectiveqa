@@ -1,0 +1,384 @@
+{
+  "status": "Completed, AI-assisted and method-masked. Responses are clustered within questions and novels. One primary per answer. No independent human-as-gold claim.",
+  "received": {
+    "confirmed": 72,
+    "primary": 60,
+    "extra": 12,
+    "slots_complete": 3,
+    "complete": true
+  },
+  "metadata": {
+    "questions": 20,
+    "distinct_books": 8,
+    "verified_quotes": 160,
+    "supplemented_blank_marks": 2,
+    "overlap": 6,
+    "amended_before_human_exports": true
+  },
+  "all": {
+    "team": {
+      "n": 60,
+      "full": 19,
+      "all_same_as_initial": 48,
+      "matching_fields": 284
+    },
+    "initial": {
+      "n": 60,
+      "full": 19,
+      "all_same_as_initial": 60,
+      "matching_fields": 300
+    },
+    "local": {
+      "n": 60,
+      "full": 52,
+      "all_same_as_initial": 21,
+      "matching_fields": 209
+    },
+    "independent_Pro": {
+      "n": 60,
+      "full": 27,
+      "all_same_as_initial": 25,
+      "matching_fields": 230
+    }
+  },
+  "matched": {
+    "team": {
+      "n": 20,
+      "full": 8,
+      "all_same_as_initial": 15,
+      "matching_fields": 94
+    },
+    "initial": {
+      "n": 20,
+      "full": 8,
+      "all_same_as_initial": 20,
+      "matching_fields": 100
+    },
+    "local": {
+      "n": 20,
+      "full": 17,
+      "all_same_as_initial": 10,
+      "matching_fields": 78
+    },
+    "Pro_revision": {
+      "n": 20,
+      "full": 7,
+      "all_same_as_initial": 17,
+      "matching_fields": 93
+    },
+    "independent_Pro": {
+      "n": 20,
+      "full": 9,
+      "all_same_as_initial": 9,
+      "matching_fields": 75
+    }
+  },
+  "change_tables": {
+    "local_all": {
+      "n": 60,
+      "joint": {
+        "neither": 19,
+        "first_only": 2,
+        "second_only": 29,
+        "both_same": 0,
+        "both_different": 10
+      },
+      "same_vector": 19,
+      "field_matches": {
+        "answer_support": 36,
+        "explanation_support": 38,
+        "citation_entailment": 25,
+        "possible_question_issue": 53,
+        "consistency": 54
+      }
+    },
+    "local_matched": {
+      "n": 20,
+      "joint": {
+        "neither": 8,
+        "first_only": 2,
+        "second_only": 7,
+        "both_same": 0,
+        "both_different": 3
+      },
+      "same_vector": 8,
+      "field_matches": {
+        "answer_support": 13,
+        "explanation_support": 14,
+        "citation_entailment": 11,
+        "possible_question_issue": 18,
+        "consistency": 19
+      }
+    },
+    "pro_matched": {
+      "n": 20,
+      "joint": {
+        "neither": 12,
+        "first_only": 5,
+        "second_only": 3,
+        "both_same": 0,
+        "both_different": 0
+      },
+      "same_vector": 12,
+      "field_matches": {
+        "answer_support": 15,
+        "explanation_support": 17,
+        "citation_entailment": 16,
+        "possible_question_issue": 19,
+        "consistency": 20
+      }
+    }
+  },
+  "human_vs_independent_Pro": {
+    "all_agree": 23,
+    "field_agreements": 224,
+    "paired": 60,
+    "field_total": 300
+  },
+  "all_fields_unanimous_triples": 4,
+  "three_assisted_reviewers": {
+    "answer_support": {
+      "complete_triples": 6,
+      "unanimity": 1.0,
+      "n_unanimous": 6,
+      "pairwise_observed": 1.0,
+      "chance_from_marginals": 0.3888888888888889,
+      "fleiss_kappa": 1.0,
+      "counts": {
+        "full": 6,
+        "none": 3,
+        "partial": 9
+      }
+    },
+    "explanation_support": {
+      "complete_triples": 6,
+      "unanimity": 0.8333333333333334,
+      "n_unanimous": 5,
+      "pairwise_observed": 0.8888888888888888,
+      "chance_from_marginals": 0.4506172839506173,
+      "fleiss_kappa": 0.797752808988764,
+      "counts": {
+        "full": 9,
+        "none": 1,
+        "partial": 8
+      }
+    },
+    "citation_entailment": {
+      "complete_triples": 6,
+      "unanimity": 0.6666666666666666,
+      "n_unanimous": 4,
+      "pairwise_observed": 0.7777777777777778,
+      "chance_from_marginals": 0.5617283950617283,
+      "fleiss_kappa": 0.49295774647887336,
+      "counts": {
+        "full": 3,
+        "none": 2,
+        "partial": 13
+      }
+    },
+    "possible_question_issue": {
+      "complete_triples": 6,
+      "unanimity": 0.8333333333333334,
+      "n_unanimous": 5,
+      "pairwise_observed": 0.8888888888888888,
+      "chance_from_marginals": 0.8950617283950617,
+      "fleiss_kappa": -0.058823529411764955,
+      "counts": {
+        "no": 17,
+        "yes": 1
+      }
+    },
+    "consistency": {
+      "complete_triples": 6,
+      "unanimity": 1.0,
+      "n_unanimous": 6,
+      "pairwise_observed": 1.0,
+      "chance_from_marginals": 1.0,
+      "fleiss_kappa": null,
+      "counts": {
+        "consistent": 18
+      }
+    }
+  },
+  "support_by_correctness": {
+    "correct": {
+      "n": 42,
+      "ratings": {
+        "none": 5,
+        "partial": 22,
+        "full": 15
+      }
+    },
+    "incorrect": {
+      "n": 18,
+      "ratings": {
+        "full": 4,
+        "partial": 8,
+        "none": 6
+      }
+    }
+  },
+  "by_method": {
+    "A": {
+      "correct": {
+        "n": 14,
+        "ratings": {
+          "full": 4,
+          "partial": 8,
+          "none": 2
+        }
+      },
+      "incorrect": {
+        "n": 6,
+        "ratings": {
+          "none": 2,
+          "partial": 3,
+          "full": 1
+        }
+      }
+    },
+    "B": {
+      "correct": {
+        "n": 14,
+        "ratings": {
+          "full": 5,
+          "none": 1,
+          "partial": 8
+        }
+      },
+      "incorrect": {
+        "n": 6,
+        "ratings": {
+          "none": 2,
+          "full": 1,
+          "partial": 3
+        }
+      }
+    },
+    "C": {
+      "correct": {
+        "n": 14,
+        "ratings": {
+          "partial": 6,
+          "full": 6,
+          "none": 2
+        }
+      },
+      "incorrect": {
+        "n": 6,
+        "ratings": {
+          "full": 2,
+          "none": 2,
+          "partial": 2
+        }
+      }
+    }
+  },
+  "citation_local_vs_human": [
+    {
+      "human": "full",
+      "local": "full",
+      "n": 19
+    },
+    {
+      "human": "none",
+      "local": "full",
+      "n": 7
+    },
+    {
+      "human": "none",
+      "local": "none",
+      "n": 4
+    },
+    {
+      "human": "partial",
+      "local": "full",
+      "n": 26
+    },
+    {
+      "human": "partial",
+      "local": "none",
+      "n": 2
+    },
+    {
+      "human": "partial",
+      "local": "partial",
+      "n": 2
+    }
+  ],
+  "sensitivity": {
+    "all_three_support_dimensions_full": 16,
+    "also_correct": 14,
+    "full_citation_after_majority_on_overlap_only": 19,
+    "unsupported_answers_but_internally_consistent": 5,
+    "full_without_answer_full": 3,
+    "local_minus_team_full": {
+      "n": 60,
+      "novels": 8,
+      "mean": 0.55,
+      "improved": 33,
+      "tied": 27,
+      "worsened": 0,
+      "cluster_95_percentile": [
+        0.4126984126984127,
+        0.7
+      ],
+      "equal_novel_mean": 0.5486111111111112
+    },
+    "anonymous_book_counts": [
+      {
+        "responses": 6,
+        "human_full": 0,
+        "local_full": 6,
+        "human_and_local_full": 0
+      },
+      {
+        "responses": 6,
+        "human_full": 1,
+        "local_full": 3,
+        "human_and_local_full": 1
+      },
+      {
+        "responses": 6,
+        "human_full": 1,
+        "local_full": 4,
+        "human_and_local_full": 1
+      },
+      {
+        "responses": 6,
+        "human_full": 4,
+        "local_full": 6,
+        "human_and_local_full": 4
+      },
+      {
+        "responses": 9,
+        "human_full": 1,
+        "local_full": 8,
+        "human_and_local_full": 1
+      },
+      {
+        "responses": 9,
+        "human_full": 2,
+        "local_full": 7,
+        "human_and_local_full": 2
+      },
+      {
+        "responses": 9,
+        "human_full": 4,
+        "local_full": 9,
+        "human_and_local_full": 4
+      },
+      {
+        "responses": 9,
+        "human_full": 6,
+        "local_full": 9,
+        "human_and_local_full": 6
+      }
+    ]
+  },
+  "limits": [
+    "All human decisions began with an AI suggestion. Agreement is not judgment accuracy. Shared suggestions and a small overlap limit interrater interpretation.",
+    "The majority-on-overlap and joint three-dimension checks are post-hoc sensitivities only. No original rating or answer was changed.",
+    "Pro revision has one response per question. Only the matched subset compares both AI correction systems on the same inputs."
+  ]
+}

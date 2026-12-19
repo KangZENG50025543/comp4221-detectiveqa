@@ -185,3 +185,26 @@
 !/reports/reader_dev_20261215.json
 !/reports/options_dev_20261215.json
 !/scripts/team_review_report.py
+
+# Completed assisted study. Allow only code, tests and the five anonymous reports.
+!/scripts/team_markdown.py
+!/scripts/normalize_numbered_review.py
+!/scripts/team_results.py
+!/scripts/verify_team_results.py
+!/scripts/citation_scope_dev.py
+!/scripts/scope_summary.py
+!/scripts/quote_reading_dev.py
+!/scripts/score_quote_reading.py
+!/scripts/quote_summary.py
+!/scripts/quote_singletons.py
+!/scripts/single_summary.py
+!/scripts/quote_case_check.py
+!/scripts/verify_citations.py
+!/tests/test_team_markdown.py
+!/tests/test_numbered_review.py
+!/tests/test_citation_replay.py
+!/reports/team_aggregate_20261219.json
+!/reports/citation_scope_20261219.json
+!/reports/quote_reading_20261219.json
+!/reports/quote_singletons_20261219.json
+!/reports/quote_case_20261219.json

@@ -1,0 +1,165 @@
+{
+  "design": {
+    "status": "One selected development case. Post-hoc diagnostic, no tuning.",
+    "design": "Try all ordered non-empty subsets of three verbatim quotations and all ordered subsets of the two full visible source paragraphs. Reuse previously sealed identical prompts."
+  },
+  "new_calls": 14,
+  "output_lock": "278e77c5fa5e4f4aa0dac39b415c48d5895295da3fdc6ac0a9aa9db775deb3e8",
+  "no_evidence_correct": 0,
+  "C_correct": 0,
+  "conditions": [
+    {
+      "form": "quote",
+      "order": [
+        1
+      ],
+      "correct": 0
+    },
+    {
+      "form": "quote",
+      "order": [
+        2
+      ],
+      "correct": 0
+    },
+    {
+      "form": "quote",
+      "order": [
+        3
+      ],
+      "correct": 0
+    },
+    {
+      "form": "quote",
+      "order": [
+        1,
+        2
+      ],
+      "correct": 0
+    },
+    {
+      "form": "quote",
+      "order": [
+        1,
+        3
+      ],
+      "correct": 0
+    },
+    {
+      "form": "quote",
+      "order": [
+        2,
+        1
+      ],
+      "correct": 0
+    },
+    {
+      "form": "quote",
+      "order": [
+        2,
+        3
+      ],
+      "correct": 1
+    },
+    {
+      "form": "quote",
+      "order": [
+        3,
+        1
+      ],
+      "correct": 1
+    },
+    {
+      "form": "quote",
+      "order": [
+        3,
+        2
+      ],
+      "correct": 1
+    },
+    {
+      "form": "quote",
+      "order": [
+        1,
+        2,
+        3
+      ],
+      "correct": 1
+    },
+    {
+      "form": "quote",
+      "order": [
+        1,
+        3,
+        2
+      ],
+      "correct": 0
+    },
+    {
+      "form": "quote",
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "correct": 1
+    },
+    {
+      "form": "quote",
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "correct": 1
+    },
+    {
+      "form": "quote",
+      "order": [
+        3,
+        1,
+        2
+      ],
+      "correct": 1
+    },
+    {
+      "form": "quote",
+      "order": [
+        3,
+        2,
+        1
+      ],
+      "correct": 1
+    },
+    {
+      "form": "source",
+      "order": [
+        1
+      ],
+      "correct": 0
+    },
+    {
+      "form": "source",
+      "order": [
+        2
+      ],
+      "correct": 0
+    },
+    {
+      "form": "source",
+      "order": [
+        1,
+        2
+      ],
+      "correct": 1
+    },
+    {
+      "form": "source",
+      "order": [
+        2,
+        1
+      ],
+      "correct": 1
+    }
+  ]
+}
